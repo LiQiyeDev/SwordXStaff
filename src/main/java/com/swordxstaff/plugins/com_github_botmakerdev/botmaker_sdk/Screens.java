@@ -631,7 +631,7 @@ public final class Screens {
                             Tap to Continue closes it; in the tutorial Akane's dialogue follows.\
                             """)
                     .reached(Reached.TRIED)
-                    .at(new Point(320, 594))
+                    .at(new Point(55, 247))
                     .takes(Duration.ofMillis(7200L))
                     .shot("screens/CART_UNLOCKED.png")
                     .from(Screens.UNLOCK_FURNITURE.unlockButton);

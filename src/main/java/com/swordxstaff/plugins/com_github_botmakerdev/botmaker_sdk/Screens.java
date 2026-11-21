@@ -1096,7 +1096,7 @@ public final class Screens {
                     .named("Quit confirm")
                     .back(Screens.QUIT_CONFIRM.resetConfirmCancel)
                     .popup()
-                    .at(new Point(1229, 621))
+                    .at(new Point(2096, 686))
                     .shot("screens/QUIT_CONFIRM.png")
                     .from(Screens.TITLE.keyEsc);
         }

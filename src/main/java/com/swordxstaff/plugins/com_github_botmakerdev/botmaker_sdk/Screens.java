@@ -588,7 +588,7 @@ public final class Screens {
                             Tapping the card opens Unlock cart.\
                             """)
                     .reached(Reached.TRIED)
-                    .at(new Point(320, 594))
+                    .at(new Point(261, 408))
                     .shot("screens/CART_BLUEPRINT.png")
                     .from(Screens.TUTORIAL_DIALOGUE.dialogueNextArrow);
         }

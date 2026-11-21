@@ -493,7 +493,7 @@ public final class Screens {
                             Cancel closed it and kept the look. OK closed it too: the screen below came back (the look was not checked to have changed).\
                             """)
                     .reached(Reached.TRIED)
-                    .at(new Point(25, 387))
+                    .at(new Point(-57, 849))
                     .shot("screens/RESET_CONFIRM.png")
                     .from(Screens.CHARACTER_CUSTOMIZATION.customizationReset);
         }

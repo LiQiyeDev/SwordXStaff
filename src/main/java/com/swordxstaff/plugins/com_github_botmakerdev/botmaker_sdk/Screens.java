@@ -739,7 +739,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("House")
-                    .at(new Point(320, 594))
+                    .at(new Point(254, 95))
                     .shot("screens/HOUSE.png")
                     .from(Screens.TUTORIAL_DIALOGUE.dialogueNextArrow);
         }

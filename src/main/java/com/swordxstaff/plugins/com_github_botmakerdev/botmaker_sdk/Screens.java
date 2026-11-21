@@ -765,7 +765,7 @@ public final class Screens {
                             .of(
                                     "marker — the tutorial dimmed the screen; cut the Type filter or the bag tab when it is not",
                                     "inputs — Type filter and the bottom tabs, untried"))
-                    .at(new Point(320, 594))
+                    .at(new Point(409, 185))
                     .takes(Duration.ofMillis(12100L))
                     .shot("screens/STORAGE_CHEST.png")
                     .from(Screens.HOUSE.houseStorageChest);

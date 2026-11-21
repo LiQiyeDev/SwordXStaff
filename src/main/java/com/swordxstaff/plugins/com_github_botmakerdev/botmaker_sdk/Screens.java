@@ -1729,6 +1729,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Stamina info")
+                    .at(new Point(568, 376))
                     .takes(Duration.ofMillis(8100L))
                     .shot("screens/ENERGY_ICON.png")
                     .from(Screens.HOME.energyIcon);

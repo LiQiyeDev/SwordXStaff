@@ -610,7 +610,7 @@ public final class Screens {
                             Unlock opens Feature unlocked.\
                             """)
                     .reached(Reached.TRIED)
-                    .at(new Point(320, 594))
+                    .at(new Point(-223, 215))
                     .shot("screens/UNLOCK_CART.png")
                     .from(Screens.CART_BLUEPRINT.cartBlueprintCard);
         }

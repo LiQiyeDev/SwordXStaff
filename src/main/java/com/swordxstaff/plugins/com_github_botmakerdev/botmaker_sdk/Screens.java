@@ -37,7 +37,7 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup.named("Consent").start().at(new Point(621, 781)).shot("screens/CONSENT.png");
+            return Setup.named("Consent").start().shot("screens/CONSENT.png");
         }
     }
 
@@ -58,7 +58,6 @@ public final class Screens {
                             One tap at 540,1780 moves to the next line, or closes the box on the last one. Seen over the Prologue battle (Reina "The final showdown again. Let's do this."; Akane "Ugh, not again... We lost..."; "Lord Goddess, please help us!"), over black after Character name (Reina "This world faces a grave crisis. We need your strength.", "Come to Aethyris. Only then can we save...") and over Aethyris arrival (Akane's lines, and a reply choice).\
                             """)
                     .reached(Reached.SURVEYED)
-                    .at(new Point(928, 1089))
                     .shot("screens/TUTORIAL_DIALOGUE.png");
         }
     }
@@ -76,7 +75,6 @@ public final class Screens {
                     .named("Privacy Policy")
                     .alsoFrom(List.of(Way.of(Screens.MENU_USER_CENTER.ucPrivacyPolicy)))
                     .back(Screens.PRIVACY_POLICY.policyBackArrow)
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(3400L))
                     .shot("screens/PRIVACY_POLICY.png")
                     .from(Screens.CONSENT.privacyPolicy);
@@ -97,7 +95,6 @@ public final class Screens {
                     .back(Screens.USER_AGREEMENT.policyBackArrow)
                     .notes("Legal page, no bot work. Back arrow returns to Consent; first tap on the link after returning from a page may do nothing.")
                     .owes(List.of("marker — the text marker also matches Consent's shot (tree holds covered views)"))
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(2000L))
                     .from(Screens.CONSENT.userAgreement);
         }
@@ -114,7 +111,6 @@ public final class Screens {
             return Setup
                     .named("Startup loading")
                     .loads(Duration.ofMillis(60000L))
-                    .at(new Point(621, 781))
                     .shot("screens/LOADING_PATCH.png")
                     .from(Screens.CONSENT.confirm);
         }
@@ -143,7 +139,6 @@ public final class Screens {
                     .notes(
                             "Opens by itself after startup loading. Only news: no rewards, no bot work. Tabs Notice, System, News; each lists changing articles, so items come and go. Don't show again today hides it for the day. News holds outside links (Discord, X, Facebook, YouTube), not clicked.")
                     .reached(Reached.SURVEYED)
-                    .at(new Point(75, 1190))
                     .shot("screens/NOTICE.png");
         }
     }
@@ -171,7 +166,6 @@ public final class Screens {
             return Setup
                     .named("Title")
                     .alsoFrom(List.of(Way.onItsOwn(Screens.STARTUP_LOADING)))
-                    .at(new Point(621, 781))
                     .shot("screens/TITLE.png")
                     .from(Screens.NOTICE.noticeBack);
         }
@@ -206,7 +200,6 @@ public final class Screens {
                             """)
                     .reached(Reached.SURVEYED)
                     .owes(List.of("Available list: scrolling it needs a drag, the wheel does nothing"))
-                    .at(new Point(621, 781))
                     .shot("screens/SERVERS.png")
                     .from(Screens.TITLE.titleServers);
         }
@@ -245,7 +238,6 @@ public final class Screens {
                             """)
                     .reached(Reached.SURVEYED)
                     .owes(List.of("graphics options: not cut; never changed by the bot"))
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(4700L))
                     .shot("screens/SETTINGS.png")
                     .from(Screens.TITLE.titleSettings);
@@ -275,7 +267,6 @@ public final class Screens {
                             No close button: a tap outside the panel closes it (communityOutside).\
                             """)
                     .reached(Reached.SURVEYED)
-                    .at(new Point(621, 781))
                     .shot("screens/OFFICIAL_COMMUNITY.png")
                     .from(Screens.TITLE.titleFollowUs);
         }
@@ -295,7 +286,6 @@ public final class Screens {
                     .back(Screens.CUSTOMER_SERVICE.supportBack)
                     .notes("Live chat with the game's support, full screen with Android's keyboard up. The bot never types or sends here.")
                     .reached(Reached.SURVEYED)
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(1800L))
                     .shot("screens/CUSTOMER_SERVICE.png")
                     .from(Screens.TITLE.titleCustomerService);
@@ -332,7 +322,6 @@ public final class Screens {
                     .owes(List
                             .of(
                                     "marker: Consent's agreement texts also show on its dialogs; need a part only User Center shows"))
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(2300L))
                     .shot("screens/USER_CENTER.png")
                     .from(Screens.TITLE.titleUserCenter);
@@ -352,7 +341,6 @@ public final class Screens {
                     .alsoFrom(List.of(Way.of(Screens.WORLD.worldIslandOriginisle), Way.onItsOwn(Screens.LOGGING_IN)))
                     .notes("Shown after Logging in... while the first scene loads: a dark wallpaper of monster silhouettes, a running chibi and \"Loading...\" whose letters bounce. No inputs. The marker is the word Loading as cut; it bounces, so a run may miss it.")
                     .owes(List.of("marker: the word bounces; a still part of the wallpaper wasn't cut in time"))
-                    .at(new Point(621, 781))
                     .shot("screens/SCENE_LOADING.png")
                     .from(Screens.TITLE.titleTapToPlay);
         }
@@ -371,7 +359,6 @@ public final class Screens {
                     .notes(
                             "\"Logging in...\" in a dark band over Title, after Tap to Play. No inputs: it leaves by itself to Scene loading within a few seconds.")
                     .reached(Reached.SURVEYED)
-                    .at(new Point(621, 781))
                     .shot("screens/LOGGING_IN.png");
         }
     }
@@ -392,7 +379,6 @@ public final class Screens {
                             """)
                     .reached(Reached.SURVEYED)
                     .owes(List.of("every input of the battle HUD (none found yet)", "what follows the second dialogue"))
-                    .at(new Point(621, 781))
                     .shot("screens/PROLOGUE_BATTLE.png")
                     .from(Screens.SCENE_LOADING.sceneLoadingText);
         }
@@ -413,7 +399,6 @@ public final class Screens {
                     .owes(List
                             .of("marker — the screen changed before it could be cut, a run may need a wait",
                                     "what a tap does here (it advanced alone)"))
-                    .at(new Point(922, 494))
                     .from(Screens.TUTORIAL_DIALOGUE.dialoguePanel);
         }
     }
@@ -437,7 +422,6 @@ public final class Screens {
                             """)
                     .reached(Reached.SURVEYED)
                     .owes(List.of("Next (leaves, not tried yet)"))
-                    .at(new Point(922, 494))
                     .shot("screens/SELECT_BODY_TYPE.png")
                     .from(Screens.PROLOGUE_NARRATION.dialoguePanel);
         }
@@ -469,7 +453,6 @@ public final class Screens {
                             """)
                     .reached(Reached.SURVEYED)
                     .owes(List.of("Next (leaves)", "the back arrow (untried)", "swatches and outfit try-on icons"))
-                    .at(new Point(922, 494))
                     .shot("screens/CHARACTER_CUSTOMIZATION.png")
                     .from(Screens.SELECT_BODY_TYPE.bodyTypeNext);
         }
@@ -493,7 +476,6 @@ public final class Screens {
                             Cancel closed it and kept the look. OK closed it too: the screen below came back (the look was not checked to have changed).\
                             """)
                     .reached(Reached.TRIED)
-                    .at(new Point(-57, 849))
                     .shot("screens/RESET_CONFIRM.png")
                     .from(Screens.CHARACTER_CUSTOMIZATION.customizationReset);
         }
@@ -520,7 +502,6 @@ public final class Screens {
                             """)
                     .reached(Reached.SURVEYED)
                     .owes(List.of("LET'S GO! (leaves, about to be pressed)", "the back arrow (untried)"))
-                    .at(new Point(922, 494))
                     .shot("screens/CHARACTER_NAME.png")
                     .from(Screens.CHARACTER_CUSTOMIZATION.customizationNext);
         }
@@ -541,7 +522,6 @@ public final class Screens {
                     .owes(List
                             .of("marker — the scene moves on by itself before a still part can be cut",
                                     "the crate (Open) not tried"))
-                    .at(new Point(627, 631))
                     .from(Screens.TUTORIAL_DIALOGUE.dialoguePanel);
         }
     }
@@ -567,7 +547,6 @@ public final class Screens {
                             Tapping it (540,1480) sent the reply: the bar went and Akane answered "Whoa! The Goddess made the perfect pick, and that's exactly why I'm here, too!".\
                             """)
                     .reached(Reached.SURVEYED)
-                    .at(new Point(1229, 36))
                     .shot("screens/DIALOGUE_CHOICE.png")
                     .from(Screens.TUTORIAL_DIALOGUE.dialoguePanel);
         }
@@ -588,7 +567,6 @@ public final class Screens {
                             Tapping the card opens Unlock cart.\
                             """)
                     .reached(Reached.TRIED)
-                    .at(new Point(261, 408))
                     .shot("screens/CART_BLUEPRINT.png")
                     .from(Screens.TUTORIAL_DIALOGUE.dialogueNextArrow);
         }
@@ -610,7 +588,6 @@ public final class Screens {
                             Unlock opens Feature unlocked.\
                             """)
                     .reached(Reached.TRIED)
-                    .at(new Point(-223, 215))
                     .shot("screens/UNLOCK_CART.png")
                     .from(Screens.CART_BLUEPRINT.cartBlueprintCard);
         }
@@ -631,7 +608,6 @@ public final class Screens {
                             Tap to Continue closes it; in the tutorial Akane's dialogue follows.\
                             """)
                     .reached(Reached.TRIED)
-                    .at(new Point(55, 247))
                     .takes(Duration.ofMillis(7200L))
                     .shot("screens/CART_UNLOCKED.png")
                     .from(Screens.UNLOCK_FURNITURE.unlockButton);
@@ -645,11 +621,7 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup
-                    .named("Island")
-                    .at(new Point(621, 781))
-                    .shot("screens/ISLAND.png")
-                    .from(Screens.TUTORIAL_DIALOGUE.dialogueNextArrow);
+            return Setup.named("Island").shot("screens/ISLAND.png").from(Screens.TUTORIAL_DIALOGUE.dialogueNextArrow);
         }
     }
 
@@ -676,7 +648,6 @@ public final class Screens {
                             The tutorial dims all but the highlighted button, so pictures cut then score low after it.\
                             """)
                     .reached(Reached.TRIED)
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(5900L))
                     .shot("screens/CART.png")
                     .from(Screens.ISLAND.islandCartButton);
@@ -695,7 +666,6 @@ public final class Screens {
                     It opens a few seconds after the claim.\
                     """)
                     .reached(Reached.TRIED)
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(6700L))
                     .shot("screens/YOU_RECEIVED.png")
                     .from(Screens.CART.cartClaimAll);
@@ -723,7 +693,6 @@ public final class Screens {
                             """)
                     .reached(Reached.TRIED)
                     .owes(List.of("upgrade_tab_rolla: the coin shines, so no still picture yet"))
-                    .at(new Point(621, 781))
                     .shot("screens/FURNITURE_UPGRADE.png")
                     .from(Screens.CART.cartRowUpgrade);
         }
@@ -737,11 +706,7 @@ public final class Screens {
         public final Mark houseArchWindow = Mark.of(Pictures.HOUSE_ARCH_WINDOW);
         @Override
         public Setup setup() {
-            return Setup
-                    .named("House")
-                    .at(new Point(254, 95))
-                    .shot("screens/HOUSE.png")
-                    .from(Screens.TUTORIAL_DIALOGUE.dialogueNextArrow);
+            return Setup.named("House").shot("screens/HOUSE.png").from(Screens.TUTORIAL_DIALOGUE.dialogueNextArrow);
         }
     }
 
@@ -765,7 +730,6 @@ public final class Screens {
                             .of(
                                     "marker — the tutorial dimmed the screen; cut the Type filter or the bag tab when it is not",
                                     "inputs — Type filter and the bottom tabs, untried"))
-                    .at(new Point(409, 185))
                     .takes(Duration.ofMillis(12100L))
                     .shot("screens/STORAGE_CHEST.png")
                     .from(Screens.HOUSE.houseStorageChest);
@@ -802,7 +766,6 @@ public final class Screens {
                             Tutorial: equip the Novice Staff from the left slot (ATK 60 to 84, SPD 48 to 55), then Skill.\
                             """)
                     .reached(Reached.SURVEYED)
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(7600L))
                     .shot("screens/CHARACTER.png")
                     .from(Screens.HOME.navCharacter);
@@ -829,7 +792,6 @@ public final class Screens {
                             First item: Novice Staff (Common, power 81, Level 3), given for picking Staff.\
                             """)
                     .reached(Reached.TRIED)
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(5100L))
                     .shot("screens/EQUIP_WEAPON.png")
                     .from(Screens.CHARACTER.slotRightTop);
@@ -858,7 +820,6 @@ public final class Screens {
                             Replace (shown for worn gear) opens Replace gear for the slot; it is not a way back.\
                             """)
                     .reached(Reached.SURVEYED)
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(10700L))
                     .shot("screens/GEAR_DETAILS.png")
                     .from(Screens.REPLACE_GEAR.gearNoviceStaff);
@@ -890,7 +851,6 @@ public final class Screens {
                     .owes(List
                             .of(
                                     "inputs — loadout arrows, Charm and Shard tabs, All, Goals: untried while the tutorial leads"))
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(7900L))
                     .shot("screens/SKILLS.png")
                     .from(Screens.CHARACTER.charSkillIcon);
@@ -915,7 +875,6 @@ public final class Screens {
                             """)
                     .reached(Reached.SURVEYED)
                     .owes(List.of("technique_enhance — its frame moved when cut; cut and try after the tutorial"))
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(5500L))
                     .shot("screens/TECHNIQUE_DETAILS.png")
                     .from(Screens.SKILLS.skillsWaterShot);
@@ -936,7 +895,6 @@ public final class Screens {
                     .named("World")
                     .alsoFrom(List.of(Way.of(Screens.HOME.navPortal)))
                     .back(Screens.WORLD.navHome)
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(8600L))
                     .shot("screens/NAV_PORTAL.png")
                     .from(Screens.CHARACTER.navPortal);
@@ -983,7 +941,6 @@ public final class Screens {
                                     "quest claim gift — the tutorial's highlight pulses over it; cut it after the tutorial",
                                     "stage_quest_tracker — same icon as the marker stage_quest_icon; keep one",
                                     "stage_plant_monster — monsters animate; cut from leaves, weak; needs a still part or several looks"))
-                    .at(new Point(621, 781))
                     .shot("screens/STAGE.png")
                     .after(Screens.SCENE_LOADING);
         }
@@ -1012,7 +969,6 @@ public final class Screens {
                             The loadout swap opens Skill Loadout (4 loadouts, Edit, OK). Edit opens the loadout editor, where Escape is refused: "Cannot return while in battle".\
                             """)
                     .reached(Reached.SURVEYED)
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(4500L))
                     .shot("screens/BATTLE.png")
                     .from(Screens.STAGE.stageBoar);
@@ -1033,7 +989,6 @@ public final class Screens {
                     .named("Stage quest tracker")
                     .alsoFrom(List.of(Way.of(Screens.HOME.stageQuestTracker)))
                     .back(Screens.STAGE_QUEST_TRACKER.questTrackerOutside)
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(4200L))
                     .shot("screens/STAGE_QUEST_TRACKER.png")
                     .from(Screens.STAGE.stageQuestTracker);
@@ -1052,7 +1007,6 @@ public final class Screens {
             return Setup
                     .named("Battle loadout swap")
                     .back(Screens.BATTLE_LOADOUT_SWAP.loadoutOk)
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(5900L))
                     .shot("screens/BATTLE_LOADOUT_SWAP.png")
                     .from(Screens.BATTLE.battleLoadoutSwap);
@@ -1076,7 +1030,6 @@ public final class Screens {
                     .owes(List
                             .of(
                                     "loadoutEditTechniqueTab — untried: Battle needs a roaming monster on Stage, none in view on 2026-11-03"))
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(4800L))
                     .shot("screens/LOADOUT_EDIT.png")
                     .from(Screens.BATTLE_LOADOUT_SWAP.loadoutEdit);
@@ -1096,7 +1049,6 @@ public final class Screens {
                     .named("Quit confirm")
                     .back(Screens.QUIT_CONFIRM.resetConfirmCancel)
                     .popup()
-                    .at(new Point(2096, 686))
                     .shot("screens/QUIT_CONFIRM.png")
                     .from(Screens.TITLE.keyEsc);
         }
@@ -1130,7 +1082,6 @@ public final class Screens {
                     .owes(List
                             .of(
                                     "gear, technique and charm slots, like thumb, player ID copy: spots anchored on a stable picture (their content changes), never pictures"))
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(8400L))
                     .shot("screens/TOP_AVATAR.png")
                     .from(Screens.STAGE.topAvatarSpot);
@@ -1155,7 +1106,6 @@ public final class Screens {
                             No close button: a tap below the panel closes it (powerOutside).\
                             """)
                     .reached(Reached.SURVEYED)
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(2500L))
                     .shot("screens/PROFILE_POWER_SEARCH.png")
                     .from(Screens.TOP_AVATAR.profilePowerSearch);
@@ -1179,7 +1129,6 @@ public final class Screens {
                     .named("Stage package")
                     .alsoFrom(List.of(Way.of(Screens.HOME.stagePackage)))
                     .back(Screens.STAGE_PACKAGE.upgradeBack)
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(6600L))
                     .shot("screens/STAGE_PACKAGE.png")
                     .from(Screens.STAGE.stagePackage);
@@ -1208,7 +1157,6 @@ public final class Screens {
                     .owes(List
                             .of("quest_go: one per row, each leads elsewhere; try one",
                                     "quest_tab_achievement: untried"))
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(7100L))
                     .shot("screens/MENU_QUEST.png")
                     .from(Screens.STAGE_PACKAGE.menuQuest);
@@ -1228,7 +1176,6 @@ public final class Screens {
             return Setup
                     .named("Menu photo")
                     .back(Screens.MENU_PHOTO.noticeBack)
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(4300L))
                     .shot("screens/MENU_PHOTO.png")
                     .from(Screens.STAGE_PACKAGE.menuPhoto);
@@ -1253,7 +1200,6 @@ public final class Screens {
             return Setup
                     .named("Menu user center")
                     .back(Screens.MENU_USER_CENTER.userCenterOutside)
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(3400L))
                     .shot("screens/MENU_USER_CENTER.png")
                     .from(Screens.STAGE_PACKAGE.menuUserCenter);
@@ -1273,7 +1219,6 @@ public final class Screens {
             return Setup
                     .named("Achievement")
                     .back(Screens.ACHIEVEMENT.noticeBack)
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(4200L))
                     .shot("screens/ACHIEVEMENT.png")
                     .from(Screens.MENU_QUEST.questTabAchievement);
@@ -1292,7 +1237,6 @@ public final class Screens {
             return Setup
                     .named("Return home confirm")
                     .back(Screens.RETURN_HOME_CONFIRM.resetConfirmCancel)
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(4300L))
                     .shot("screens/QUEST_GO.png")
                     .from(Screens.MENU_QUEST.questGo);
@@ -1321,7 +1265,6 @@ public final class Screens {
                             No close button: a tap outside the panel closes it (statsOutside).\
                             """)
                     .reached(Reached.SURVEYED)
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(4100L))
                     .shot("screens/CHARACTER_STATS.png")
                     .from(Screens.TOP_AVATAR.profileStatsSearch);
@@ -1359,7 +1302,6 @@ public final class Screens {
                     .alsoFrom(List
                             .of(Way.of(Screens.TOP_AVATAR.profileOutside),
                                     Way.of(Screens.STAGE_QUEST_TRACKER.questTrackerOutside)))
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(4900L))
                     .shot("screens/HOME.png")
                     .from(Screens.STAGE.noticeBack);
@@ -1380,7 +1322,6 @@ public final class Screens {
             return Setup
                     .named("Enhance")
                     .back(Screens.ENHANCE.noticeBack)
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(7100L))
                     .shot("screens/ENHANCE.png")
                     .from(Screens.GEAR_DETAILS.gearEnhance);
@@ -1400,7 +1341,6 @@ public final class Screens {
             return Setup
                     .named("Enhancement goals")
                     .back(Screens.ENHANCEMENT_GOALS.noticeBack)
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(2700L))
                     .shot("screens/GOALS.png")
                     .from(Screens.ENHANCE.enhanceTabGoals);
@@ -1420,7 +1360,6 @@ public final class Screens {
             return Setup
                     .named("Resonance")
                     .back(Screens.RESONANCE.noticeBack)
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(2700L))
                     .shot("screens/RESONANCE.png")
                     .from(Screens.ENHANCE.enhanceResonance);
@@ -1450,7 +1389,6 @@ public final class Screens {
                             """)
                     .reached(Reached.TRIED)
                     .owes(List.of("claim look of the goal button: only greyed Incomplete seen"))
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(3800L))
                     .shot("screens/SKILL_GOALS.png")
                     .from(Screens.SKILLS.enhanceTabGoals);
@@ -1468,7 +1406,6 @@ public final class Screens {
             return Setup
                     .named("Resource download")
                     .back(Screens.RESOURCE_DOWNLOAD.resourceDownloadClaim)
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(3700L))
                     .shot("screens/STAGE_DOWNLOAD_REWARD.png")
                     .from(Screens.HOME.stageDownloadReward);
@@ -1492,7 +1429,6 @@ public final class Screens {
                             """)
                     .reached(Reached.SURVEYED)
                     .owes(List.of("log rows and Instructions: not cut, read only"))
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(3500L))
                     .shot("screens/UC_SELF_SERVICE.png")
                     .from(Screens.MENU_USER_CENTER.ucSelfService);
@@ -1512,7 +1448,6 @@ public final class Screens {
             return Setup
                     .named("Gift code")
                     .back(Screens.GIFT_CODE.resetConfirmCancel)
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(2600L))
                     .shot("screens/UC_GIFT_CODE.png")
                     .from(Screens.MENU_USER_CENTER.ucGiftCode);
@@ -1532,7 +1467,6 @@ public final class Screens {
             return Setup
                     .named("World chest")
                     .back(Screens.WORLD_CHEST.explorationBack)
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(3800L))
                     .shot("screens/WORLD_CHEST.png")
                     .from(Screens.WORLD.worldChest);
@@ -1551,7 +1485,6 @@ public final class Screens {
             return Setup
                     .named("Destiny exploration")
                     .back(Screens.DESTINY_EXPLORATION.explorationBack)
-                    .at(new Point(621, 781))
                     .shot("screens/DESTINY_EXPLORATION.png")
                     .from(Screens.WORLD_CHEST.explorationExploreTab);
         }
@@ -1575,7 +1508,6 @@ public final class Screens {
                             Bottom bar: back arrow, Rank, Goals (opens Rank Goals).\
                             """)
                     .reached(Reached.SURVEYED)
-                    .at(new Point(621, 781))
                     .takes(Duration.ofMillis(6100L))
                     .shot("screens/CHAR_RANK_BUTTON.png")
                     .from(Screens.CHARACTER.charRankButton);
@@ -1729,7 +1661,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Stamina info")
-                    .at(new Point(568, 376))
                     .takes(Duration.ofMillis(8100L))
                     .shot("screens/ENERGY_ICON.png")
                     .from(Screens.HOME.energyIcon);

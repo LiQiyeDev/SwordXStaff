@@ -4,6 +4,7 @@ import com.botmaker.plugin.api.params.Param;
 import com.botmaker.sdk.api.bot.LaunchChoice;
 import com.botmaker.sdk.api.bot.SdkValue;
 import com.botmaker.sdk.api.capture.CaptureSource;
+import com.botmaker.sdk.api.capture.Instance;
 
 /**
  * Parameters of com.github.BotMakerDev:botmaker-sdk for this bot, each one method, whole: its name, its type and,
@@ -14,20 +15,26 @@ import com.botmaker.sdk.api.capture.CaptureSource;
 public class Game {
 
     @SdkValue(SdkValue.Id.LAUNCH_TARGET)
-        @Param.Shown(description = "Which of the bot's games this computer launches")
-        public LaunchChoice launchTarget() {
-            return LaunchChoice.of("");
-        }
+    @Param.Shown(description = "Which of the bot's games this computer launches")
+    public LaunchChoice launchTarget() {
+        return LaunchChoice.of("");
+    }
 
     @SdkValue(SdkValue.Id.CAPTURE)
-        @Param.Shown(description = "The game's window: where the bot reads pixels from")
-        public CaptureSource capture() {
-            return CaptureSource.desktop();
-        }
+    @Param.Shown(description = "The game's window: where the bot reads pixels from")
+    public CaptureSource capture() {
+        return CaptureSource.desktop();
+    }
 
-        @SdkValue(SdkValue.Id.GAME_ZONE)
-        @Param.Shown(description = "The game server's time zone, that its daily reset is read in")
-        public String gameZone() {
-            return "";
+    @SdkValue(SdkValue.Id.GAME_ZONE)
+    @Param.Shown(description = "The game server's time zone, that its daily reset is read in")
+    public String gameZone() {
+        return "";
+    }
+
+    @SdkValue(SdkValue.Id.INSTANCE)
+    @Param.Shown(description = "The emulator instance this run plays on")
+    public Instance instance() {
+        return Instance.named("");
         }
 }

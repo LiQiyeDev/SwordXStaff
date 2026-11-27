@@ -17,7 +17,7 @@ import com.botmaker.sdk.api.screens.State;
 public final class Sdk {
     @SdkValue(SdkValue.Id.LAUNCH_TARGETS)
     public static List<Launcher> launchTargets() {
-        return List.of(Launcher.of("emu-app:com.zjcs.android.us@Waydroid"));
+        return List.of();
     }
 
     @SdkValue(SdkValue.Id.RUN)

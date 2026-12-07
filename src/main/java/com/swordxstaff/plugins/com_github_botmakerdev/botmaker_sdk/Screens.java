@@ -491,7 +491,7 @@ public final class Screens {
     public static final class CharacterName extends Screen {
         public final Button nameBack = Button.of(Pictures.NAME_BACK);
         public final TextField nameField = TextField.of(Pictures.NAME_FIELD).tried().submitting().types(Texts.BOTMAKER);
-        public final Button nameLetsGo = Button.of(Pictures.NAME_LETS_GO);
+        public final Button nameLetsGo = Button.of(Pictures.NAME_LETS_GO).leaving();
         public final Mark nameTitle = Mark.of(Pictures.NAME_TITLE);
         @Override
         public Setup setup() {

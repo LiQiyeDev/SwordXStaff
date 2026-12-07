@@ -41,7 +41,7 @@ public final class Groups {
 
         @Override
         public GroupSetup setup() {
-            return GroupSetup.named("Upgrade frame");
+            return GroupSetup.named("Upgrade frame").back(Groups.UPGRADE_FRAME.close);
         }
     }
 

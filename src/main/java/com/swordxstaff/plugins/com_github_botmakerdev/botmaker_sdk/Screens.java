@@ -493,8 +493,6 @@ public final class Screens {
         public final TextField nameField = TextField.of(Pictures.NAME_FIELD).tried().submitting().types(Texts.BOTMAKER);
         public final Button nameLetsGo = Button.of(Pictures.NAME_LETS_GO);
         public final Mark nameTitle = Mark.of(Pictures.NAME_TITLE);
-        public final Button nameField2 = Button.of(Pictures.NAME_FIELD).tried();
-
         @Override
         public Setup setup() {
             return Setup

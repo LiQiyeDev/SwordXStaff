@@ -1303,6 +1303,7 @@ public final class Screens {
         public final Button rollaIcon = Button.of(Pictures.ROLLA_ICON);
         public final Button energyIcon = Button.of(Pictures.ENERGY_ICON);
         public final Button houseStorageChest = Button.of(Pictures.HOUSE_STORAGE_CHEST).free();
+        public final Button housePackageCard = Button.of(Pictures.HOUSE_PACKAGE_CARD).free();
         @Override
         public Setup setup() {
             return Setup

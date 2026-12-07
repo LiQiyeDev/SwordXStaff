@@ -754,7 +754,6 @@ public final class Screens {
         public final Button slotRightMiddle = Button.beside(Pictures.CHAR_SKILL_ICON, 9.36, -6.96);
         public final Button slotRightBottom = Button.beside(Pictures.CHAR_SKILL_ICON, 8.61, -3.21);
         public final Button charClassIcon2 = Button.of(Pictures.CHAR_CLASS_ICON).tried();
-        public final Button navHome = Button.of(Pictures.NAV_HOME);
         public final Button charRankButton = Button.of(Pictures.CHAR_RANK_BUTTON);
         public final Button charStatsBar = Button.of(Pictures.CHAR_STATS_BAR);
 
@@ -763,7 +762,6 @@ public final class Screens {
             return Setup
                     .named("Character")
                     .alsoFrom(List.of(Way.of(Screens.CHARACTER_STATS.statsOutside)))
-                    .back(Screens.CHARACTER.navHome)
                     .notes("""
                             The character: class emblem (No Class at first), gear slots around the hero (left: weapon; right: three more), a locked slot under the weapon.
                             Skill and Class buttons under the hero; level, rank and stats (ATK, DEF, HP, SPD) below.
@@ -773,8 +771,9 @@ public final class Screens {
                             Tutorial: equip the Novice Staff from the left slot (ATK 60 to 84, SPD 48 to 55), then Skill.\
                             """)
                     .reached(Reached.SURVEYED)
-                    .takes(Duration.ofMillis(7600L))
                     .shot("screens/CHARACTER.png")
+                    .takes(Duration.ofMillis(7600L))
+                    .has(List.of(Groups.NAV_BAR))
                     .from(Screens.HOME.navCharacter);
         }
     }
@@ -894,16 +893,14 @@ public final class Screens {
         public final Button worldIslandOriginisle = Button.of(Pictures.WORLD_ISLAND_ORIGINISLE);
         public final Button worldChest = Button.of(Pictures.WORLD_CHEST);
         public final Mark worldTabSelected = Mark.of(Pictures.WORLD_TAB_SELECTED);
-        public final Button navHome = Button.of(Pictures.NAV_HOME);
-
         @Override
         public Setup setup() {
             return Setup
                     .named("World")
                     .alsoFrom(List.of(Way.of(Screens.HOME.navPortal)))
-                    .back(Screens.WORLD.navHome)
-                    .takes(Duration.ofMillis(8600L))
                     .shot("screens/NAV_PORTAL.png")
+                    .takes(Duration.ofMillis(8600L))
+                    .has(List.of(Groups.NAV_BAR))
                     .from(Screens.CHARACTER.navPortal);
         }
     }
@@ -1298,7 +1295,6 @@ public final class Screens {
                 .staleAfter(Duration.ofMillis(600000L));
         public final Readout rolla = Readout.text(Area.of(Pictures.ROLLA_ICON, 1.184, 0.0, 2.263, 1.0)).into(Progress::rolla)
                 .staleAfter(Duration.ofMillis(3600000L));
-        public final Button navHome = Button.of(Pictures.NAV_HOME).tried();
         public final Button homeGate = Button.of(Pictures.HOME_GATE).tried();
         public final Button rollaIcon = Button.of(Pictures.ROLLA_ICON);
         public final Button energyIcon = Button.of(Pictures.ENERGY_ICON);
@@ -1311,8 +1307,9 @@ public final class Screens {
                     .alsoFrom(List
                             .of(Way.of(Screens.TOP_AVATAR.profileOutside),
                                     Way.of(Screens.STAGE_QUEST_TRACKER.questTrackerOutside)))
-                    .takes(Duration.ofMillis(4900L))
                     .shot("screens/HOME.png")
+                    .takes(Duration.ofMillis(4900L))
+                    .has(List.of(Groups.NAV_BAR))
                     .from(Screens.STAGE.noticeBack);
         }
     }

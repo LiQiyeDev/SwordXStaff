@@ -76,6 +76,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Privacy Policy")
+                    .alsoFrom(List.of(Way.of(Screens.CONSENT.consentPrivacyPolicy)))
                     .back(Screens.PRIVACY_POLICY.policyBackArrow)
                     .shot("screens/PRIVACY_POLICY.png")
                     .takes(Duration.ofMillis(3400L))

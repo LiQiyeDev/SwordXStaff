@@ -538,7 +538,6 @@ public final class Screens {
         public final Button choiceSword = Button
                 .of(Pictures.CHOICE_SWORD)
                 .never("picks the Sword class, once per account; this account chose Staff");
-        public final Mark choiceArrow = Mark.of(Pictures.CHOICE_ARROW);
         public final Mark upgradeLevelArrow = Mark.of(Pictures.UPGRADE_LEVEL_ARROW).absent();
         public final Mark choiceBar = Mark.of(Pictures.CHOICE_BAR);
 

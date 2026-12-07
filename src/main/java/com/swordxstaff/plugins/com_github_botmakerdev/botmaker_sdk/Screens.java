@@ -913,7 +913,7 @@ public final class Screens {
         public final Button stageBoarIdle = Button.of(Pictures.STAGE_BOAR_IDLE).occasional();
         public final Button stageBoarCheck = Button.of(Pictures.STAGE_BOAR_CHECK).occasional();
         public final Button stagePlantIdle = Button.of(Pictures.STAGE_PLANT_IDLE).occasional();
-        public final Button noticeBack = Button.of(Pictures.NOTICE_BACK);
+        public final Button noticeBack = Button.of(Pictures.NOTICE_BACK).free();
         public final Mark stageQuestIcon = Mark.of(Pictures.STAGE_QUEST_ICON);
         public final Button topPowerIcon = Button.of(Pictures.TOP_POWER_ICON).tried();
         public final Button topAvatarSpot = Button.beside(Pictures.TOP_POWER_ICON, -2.66, -1.35);
@@ -952,7 +952,7 @@ public final class Screens {
         public final Button battleLock = Button.of(Pictures.BATTLE_LOCK).tried();
         public final Button battleLoadoutSwap = Button.of(Pictures.BATTLE_LOADOUT_SWAP);
         public final Button battleCamera = Button.of(Pictures.BATTLE_CAMERA).tried().marking();
-        public final Button noticeBack = Button.of(Pictures.NOTICE_BACK);
+        public final Button noticeBack = Button.of(Pictures.NOTICE_BACK).free();
 
         @Override
         public Setup setup() {
@@ -1167,7 +1167,7 @@ public final class Screens {
     public static final class MenuPhoto extends Screen {
         public final Button photoZoomIn = Button.of(Pictures.PHOTO_ZOOM_IN).tried();
         public final Button photoZoomOut = Button.of(Pictures.PHOTO_ZOOM_OUT).tried();
-        public final Button noticeBack = Button.of(Pictures.NOTICE_BACK);
+        public final Button noticeBack = Button.of(Pictures.NOTICE_BACK).free();
         public final Mark photoShutter = Mark.of(Pictures.PHOTO_SHUTTER);
 
         @Override
@@ -1208,7 +1208,7 @@ public final class Screens {
     public static final MenuUserCenter MENU_USER_CENTER = new MenuUserCenter();
 
     public static final class Achievement extends Screen {
-        public final Button noticeBack = Button.of(Pictures.NOTICE_BACK);
+        public final Button noticeBack = Button.of(Pictures.NOTICE_BACK).free();
         public final Button questTabQuest = Button.of(Pictures.QUEST_TAB_QUEST).leaving();
         public final Button achievementCard = Button.of(Pictures.ACHIEVEMENT_CARD);
         public final Mark achievementTitle = Mark.of(Pictures.ACHIEVEMENT_TITLE);
@@ -1311,7 +1311,7 @@ public final class Screens {
     public static final Home HOME = new Home();
 
     public static final class Enhance extends Screen {
-        public final Button noticeBack = Button.of(Pictures.NOTICE_BACK);
+        public final Button noticeBack = Button.of(Pictures.NOTICE_BACK).free();
         public final Button enhanceDo = Button.of(Pictures.ENHANCE_DO).tried();
         public final Button enhanceResonance = Button.of(Pictures.ENHANCE_RESONANCE);
         public final Button enhanceTabGoals = Button.of(Pictures.ENHANCE_TAB_GOALS);
@@ -1331,7 +1331,7 @@ public final class Screens {
     public static final Enhance ENHANCE = new Enhance();
 
     public static final class EnhancementGoals extends Screen {
-        public final Button noticeBack = Button.of(Pictures.NOTICE_BACK);
+        public final Button noticeBack = Button.of(Pictures.NOTICE_BACK).free();
         public final Button goalIncomplete = Button.of(Pictures.GOAL_INCOMPLETE).tried();
         public final Button enhanceTabEnhance = Button.of(Pictures.ENHANCE_TAB_ENHANCE).leaving();
         public final Mark enhancementGoalsTitle = Mark.of(Pictures.ENHANCEMENT_GOALS_TITLE);
@@ -1350,7 +1350,7 @@ public final class Screens {
     public static final EnhancementGoals ENHANCEMENT_GOALS = new EnhancementGoals();
 
     public static final class Resonance extends Screen {
-        public final Button noticeBack = Button.of(Pictures.NOTICE_BACK);
+        public final Button noticeBack = Button.of(Pictures.NOTICE_BACK).free();
         public final Button resonanceStatistics = Button.of(Pictures.RESONANCE_STATISTICS);
         public final Button resonanceRowIcon = Button.of(Pictures.RESONANCE_ROW_ICON).tried();
         public final Mark gearResonanceTitle = Mark.of(Pictures.GEAR_RESONANCE_TITLE);

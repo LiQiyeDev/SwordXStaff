@@ -670,9 +670,10 @@ public final class Screens {
                     Shows what was just claimed (Cart's Claim All: Rolla, Stone, Wood). A tap on it closes it.
                     It opens a few seconds after the claim.\
                     """)
+                    .panelOf(Screens.CART)
                     .reached(Reached.TRIED)
-                    .takes(Duration.ofMillis(6700L))
                     .shot("screens/YOU_RECEIVED.png")
+                    .takes(Duration.ofMillis(6700L))
                     .from(Screens.CART.cartClaimAll);
         }
     }

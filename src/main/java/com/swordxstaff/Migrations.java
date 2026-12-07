@@ -21,9 +21,8 @@ public final class Migrations {
         return TextField.of(Pictures.SERVERS_SEARCH).tried().clearing();
     }
 
-    @Refactor("write the replacement")
     @Migrate(Button.class)
     static TextField submitting(@Migrate.Self Button self) {
-        return null;
+        return TextField.of(Pictures.NAME_FIELD).tried().submitting();
     }
 }

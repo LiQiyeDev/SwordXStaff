@@ -455,9 +455,10 @@ public final class Screens {
                             Not tried: Next, the back arrow, the swatches, the outfit icons.
                             The notice_back and dialogue_next_arrow pictures also score as found on this screen: they clash with the bottom bar.\
                             """)
-                    .reached(Reached.SURVEYED)
                     .owes(List.of("Next (leaves)", "the back arrow (untried)", "swatches and outfit try-on icons"))
+                    .reached(Reached.SURVEYED)
                     .shot("screens/CHARACTER_CUSTOMIZATION.png")
+                    .takes(Duration.ofMillis(10800L))
                     .from(Screens.SELECT_BODY_TYPE.bodyTypeNext);
         }
     }

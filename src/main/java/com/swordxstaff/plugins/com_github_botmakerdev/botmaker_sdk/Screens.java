@@ -1674,12 +1674,13 @@ public final class Screens {
 
     public static final class GameUpdated extends Screen {
         public final Mark gameUpdatedText = Mark.of(Pictures.GAME_UPDATED_TEXT);
-        public final Button gameUpdatedOk = Button.of(Pictures.GAME_UPDATED_OK).free().leaving();
+        public final Button gameUpdatedOk = Button.of(Pictures.GAME_UPDATED_OK).free();
 
         @Override
         public Setup setup() {
             return Setup
                     .named("Game updated")
+                    .back(Screens.GAME_UPDATED.gameUpdatedOk)
                     .popup()
                     .setupOnly()
                     .shot("screens/GAME_UPDATED.png")

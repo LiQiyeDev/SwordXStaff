@@ -771,7 +771,7 @@ public final class Screens {
                     .shot("screens/CHARACTER.png")
                     .takes(Duration.ofMillis(7600L))
                     .has(List.of(Groups.NAV_BAR))
-                    .from(Screens.HOME.navCharacter);
+                    .from(Groups.NAV_BAR.character);
         }
     }
 
@@ -1274,7 +1274,6 @@ public final class Screens {
     public static final CharacterStats CHARACTER_STATS = new CharacterStats();
 
     public static final class Home extends Screen {
-        public final Button navCharacter = Button.of(Pictures.NAV_CHARACTER);
         public final Button navLockedLeft = Button.of(Pictures.NAV_LOCKED_LEFT).locked(Pictures.NAV_LOCKED_LEFT);
         public final Button navLockedRight = Button.of(Pictures.NAV_LOCKED_RIGHT).locked(Pictures.NAV_LOCKED_RIGHT);
         public final Button stageQuestTracker = Button.of(Pictures.STAGE_QUEST_TRACKER);

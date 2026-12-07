@@ -66,7 +66,7 @@ public final class Sdk {
 
     @SdkValue(SdkValue.Id.RENDERER)
     public static Renderer renderer() {
-        return Renderer.FAST;
+        return Renderer.EXACT;
     }
 
     @SdkValue(SdkValue.Id.MAPPED_ON)

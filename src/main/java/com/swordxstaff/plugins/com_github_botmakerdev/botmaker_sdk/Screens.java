@@ -94,9 +94,9 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("User Agreement")
+                    .alsoFrom(List.of(Way.of(Screens.CONSENT.consentUserAgreement)))
                     .back(Screens.USER_AGREEMENT.policyBackArrow)
-                    .notes(
-                            "Legal page, no bot work. Back arrow returns to Consent; first tap on the link after returning from a page may do nothing.")
+                    .notes("Legal page, no bot work. Back arrow returns to Consent; first tap on the link after returning from a page may do nothing.")
                     .owes(List.of("marker — the text marker also matches Consent's shot (tree holds covered views)"))
                     .takes(Duration.ofMillis(2000L))
                     .from(Screens.MENU_USER_CENTER.ucUserAgreement);

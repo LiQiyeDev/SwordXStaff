@@ -29,7 +29,7 @@ import com.botmaker.sdk.api.screens.TextField;
 @SdkValue(SdkValue.Id.SCREEN_MAP)
 public final class Screens {
     public static final class Consent extends Screen {
-        public final Button confirm = Button.of(Elements.CONFIRM);
+        public final Button confirm = Button.of(Elements.CONFIRM).free();
         public final Button privacyPolicy = Button.of(Elements.PRIVACY_POLICY).info();
         public final Button cancel = Button
                 .of(Elements.CANCEL)

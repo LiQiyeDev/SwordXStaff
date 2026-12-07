@@ -442,6 +442,8 @@ public final class Pictures {
             .at(new Rect(360, 1072, 360, 84));
     public static final ImageTemplate STARTUP_BAR_END_DARK = new ImageTemplate("images/startup_bar_end_dark.png")
             .at(new Rect(862, 1516, 40, 42));
+    public static final ImageTemplate STARTUP_USRELAND_LABEL = new ImageTemplate("images/startup_usreland_label.png")
+            .at(new Rect(38, 30, 138, 30));
     private Pictures() {
     }
 }

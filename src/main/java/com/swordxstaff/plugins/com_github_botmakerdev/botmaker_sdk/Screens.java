@@ -105,7 +105,7 @@ public final class Screens {
 
     public static final class StartupLoading extends Screen {
         public final Mark titleUserCenter = Mark.of(Pictures.TITLE_USER_CENTER).absent();
-        public final Mark startupBarEndDark = Mark.of(Pictures.STARTUP_BAR_END_DARK);
+        public final Mark startupUsrelandLabel = Mark.of(Pictures.STARTUP_USRELAND_LABEL);
 
         @Override
         public Setup setup() {

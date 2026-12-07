@@ -747,7 +747,6 @@ public final class Screens {
 
     public static final class Character extends Screen {
         public final Button charSkillIcon = Button.of(Pictures.CHAR_SKILL_ICON);
-        public final Button navPortal = Button.of(Pictures.NAV_PORTAL);
         public final Mark charClassIcon = Mark.of(Pictures.CHAR_CLASS_ICON);
         public final Button slotWeapon = Button.beside(Pictures.CHAR_SKILL_ICON, -5.64, -9.46);
         public final Button slotRightTop = Button.beside(Pictures.CHAR_SKILL_ICON, 8.61, -10.66);
@@ -897,11 +896,9 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("World")
-                    .alsoFrom(List.of(Way.of(Screens.HOME.navPortal)))
                     .shot("screens/NAV_PORTAL.png")
                     .takes(Duration.ofMillis(8600L))
-                    .has(List.of(Groups.NAV_BAR))
-                    .from(Screens.CHARACTER.navPortal);
+                    .has(List.of(Groups.NAV_BAR));
         }
     }
 
@@ -1281,7 +1278,6 @@ public final class Screens {
         public final Button navCharacter = Button.of(Pictures.NAV_CHARACTER);
         public final Button navLockedLeft = Button.of(Pictures.NAV_LOCKED_LEFT).locked(Pictures.NAV_LOCKED_LEFT);
         public final Button navLockedRight = Button.of(Pictures.NAV_LOCKED_RIGHT).locked(Pictures.NAV_LOCKED_RIGHT);
-        public final Button navPortal = Button.of(Pictures.NAV_PORTAL);
         public final Button stageQuestTracker = Button.of(Pictures.STAGE_QUEST_TRACKER);
         public final Button stagePackage = Button.of(Pictures.STAGE_PACKAGE);
         public final Button homeSideIcon = Button.of(Pictures.HOME_SIDE_ICON).tried();

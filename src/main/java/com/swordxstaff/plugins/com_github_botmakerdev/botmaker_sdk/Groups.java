@@ -14,6 +14,7 @@ import com.botmaker.sdk.api.screens.Button;
 public final class Groups {
     public static final class NavBar extends Group {
         public final Button home = Button.of(Pictures.NAV_HOME).tried();
+        public final Button portal = Button.of(Pictures.NAV_PORTAL);
 
         @Override
         public GroupSetup setup() {

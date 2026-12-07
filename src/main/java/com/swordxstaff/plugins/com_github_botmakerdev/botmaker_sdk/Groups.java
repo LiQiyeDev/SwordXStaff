@@ -26,6 +26,8 @@ public final class Groups {
     public static final NavBar NAV_BAR = new NavBar();
 
     public static final class NoticeFrame extends Group {
+        public final Button close = Button.of(Pictures.NOTICE_BACK).free();
+
         @Override
         public GroupSetup setup() {
             return GroupSetup.named("Notice frame");

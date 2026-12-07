@@ -118,7 +118,6 @@ public final class Screens {
     public static final StartupLoading STARTUP_LOADING = new StartupLoading();
 
     public static final class Notice extends Screen {
-        public final Button noticeBack = Button.of(Pictures.NOTICE_BACK).free();
         public final Button noticeTabSystem = Button.of(Pictures.NOTICE_TAB_SYSTEM).tried();
         public final Button noticeTabNews = Button.of(Pictures.NOTICE_TAB_NEWS).tried();
         public final Button noticeHideToday = Button.of(Pictures.NOTICE_HIDE_TODAY).tried();
@@ -133,12 +132,13 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Notice")
-                    .back(Screens.NOTICE.noticeBack)
-                    .popup()
+                    .back(Groups.NOTICE_FRAME.close)
                     .notes(
                             "Opens by itself after startup loading. Only news: no rewards, no bot work. Tabs Notice, System, News; each lists changing articles, so items come and go. Don't show again today hides it for the day. News holds outside links (Discord, X, Facebook, YouTube), not clicked.")
+                    .popup()
                     .reached(Reached.SURVEYED)
-                    .shot("screens/NOTICE.png");
+                    .shot("screens/NOTICE.png")
+                    .has(List.of(Groups.NOTICE_FRAME));
         }
     }
 
@@ -168,7 +168,7 @@ public final class Screens {
                     .ready()
                     .shot("screens/TITLE.png")
                     .takes(Duration.ofMillis(8700L))
-                    .from(Screens.NOTICE.noticeBack);
+                    .from(Groups.NOTICE_FRAME.close);
         }
     }
 
@@ -913,7 +913,6 @@ public final class Screens {
         public final Button stageBoarIdle = Button.of(Pictures.STAGE_BOAR_IDLE).occasional();
         public final Button stageBoarCheck = Button.of(Pictures.STAGE_BOAR_CHECK).occasional();
         public final Button stagePlantIdle = Button.of(Pictures.STAGE_PLANT_IDLE).occasional();
-        public final Button noticeBack = Button.of(Pictures.NOTICE_BACK).free();
         public final Mark stageQuestIcon = Mark.of(Pictures.STAGE_QUEST_ICON);
         public final Button topPowerIcon = Button.of(Pictures.TOP_POWER_ICON).tried();
         public final Button topAvatarSpot = Button.beside(Pictures.TOP_POWER_ICON, -2.66, -1.35);
@@ -921,7 +920,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Stage")
-                    .back(Screens.STAGE.noticeBack)
+                    .back(Groups.NOTICE_FRAME.close)
                     .notes("""
                             The island stage (Originisle I), reached from World's island card through Scene loading.
                             Stage is a window on a big tile map. A tap on a visible ground cell walks the hero there.
@@ -933,14 +932,15 @@ public final class Screens {
                             Resource nodes (ore, wood log) show on the map; a tap on one did nothing seen in the tutorial.
                             A chat strip sits above the back button.\
                             """)
-                    .reached(Reached.SURVEYED)
                     .owes(List
                             .of("minimap — its inside moves with the hero; needs a spot or a still part of its ring",
                                     "chat strip — only text; not cut",
                                     "quest claim gift — the tutorial's highlight pulses over it; cut it after the tutorial",
                                     "stage_quest_tracker — same icon as the marker stage_quest_icon; keep one",
                                     "stage_plant_monster — monsters animate; cut from leaves, weak; needs a still part or several looks"))
+                    .reached(Reached.SURVEYED)
                     .shot("screens/STAGE.png")
+                    .has(List.of(Groups.NOTICE_FRAME))
                     .after(Screens.SCENE_LOADING);
         }
     }
@@ -952,13 +952,11 @@ public final class Screens {
         public final Button battleLock = Button.of(Pictures.BATTLE_LOCK).tried();
         public final Button battleLoadoutSwap = Button.of(Pictures.BATTLE_LOADOUT_SWAP);
         public final Button battleCamera = Button.of(Pictures.BATTLE_CAMERA).tried().marking();
-        public final Button noticeBack = Button.of(Pictures.NOTICE_BACK).free();
-
         @Override
         public Setup setup() {
             return Setup
                     .named("Battle")
-                    .back(Screens.BATTLE.noticeBack)
+                    .back(Groups.NOTICE_FRAME.close)
                     .notes("""
                             The pre-fight view, reached by tapping an enemy on Stage (through the loading wallpaper).
                             Shows Round 0/15, the enemy above, the hero below, Start Battle, the camera and lock buttons, and Loadout 1 with its skill slots.
@@ -968,8 +966,9 @@ public final class Screens {
                             The loadout swap opens Skill Loadout (4 loadouts, Edit, OK). Edit opens the loadout editor, where Escape is refused: "Cannot return while in battle".\
                             """)
                     .reached(Reached.SURVEYED)
-                    .takes(Duration.ofMillis(4500L))
                     .shot("screens/BATTLE.png")
+                    .takes(Duration.ofMillis(4500L))
+                    .has(List.of(Groups.NOTICE_FRAME))
                     .from(Screens.STAGE.stageBoar);
         }
     }
@@ -1167,16 +1166,16 @@ public final class Screens {
     public static final class MenuPhoto extends Screen {
         public final Button photoZoomIn = Button.of(Pictures.PHOTO_ZOOM_IN).tried();
         public final Button photoZoomOut = Button.of(Pictures.PHOTO_ZOOM_OUT).tried();
-        public final Button noticeBack = Button.of(Pictures.NOTICE_BACK).free();
         public final Mark photoShutter = Mark.of(Pictures.PHOTO_SHUTTER);
 
         @Override
         public Setup setup() {
             return Setup
                     .named("Menu photo")
-                    .back(Screens.MENU_PHOTO.noticeBack)
-                    .takes(Duration.ofMillis(4300L))
+                    .back(Groups.NOTICE_FRAME.close)
                     .shot("screens/MENU_PHOTO.png")
+                    .takes(Duration.ofMillis(4300L))
+                    .has(List.of(Groups.NOTICE_FRAME))
                     .from(Screens.STAGE_PACKAGE.menuPhoto);
         }
     }
@@ -1208,7 +1207,6 @@ public final class Screens {
     public static final MenuUserCenter MENU_USER_CENTER = new MenuUserCenter();
 
     public static final class Achievement extends Screen {
-        public final Button noticeBack = Button.of(Pictures.NOTICE_BACK).free();
         public final Button questTabQuest = Button.of(Pictures.QUEST_TAB_QUEST).leaving();
         public final Button achievementCard = Button.of(Pictures.ACHIEVEMENT_CARD);
         public final Mark achievementTitle = Mark.of(Pictures.ACHIEVEMENT_TITLE);
@@ -1217,9 +1215,10 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Achievement")
-                    .back(Screens.ACHIEVEMENT.noticeBack)
-                    .takes(Duration.ofMillis(4200L))
+                    .back(Groups.NOTICE_FRAME.close)
                     .shot("screens/ACHIEVEMENT.png")
+                    .takes(Duration.ofMillis(4200L))
+                    .has(List.of(Groups.NOTICE_FRAME))
                     .from(Screens.MENU_QUEST.questTabAchievement);
         }
     }
@@ -1304,14 +1303,13 @@ public final class Screens {
                     .shot("screens/HOME.png")
                     .takes(Duration.ofMillis(4900L))
                     .has(List.of(Groups.NAV_BAR))
-                    .from(Screens.STAGE.noticeBack);
+                    .from(Groups.NOTICE_FRAME.close);
         }
     }
 
     public static final Home HOME = new Home();
 
     public static final class Enhance extends Screen {
-        public final Button noticeBack = Button.of(Pictures.NOTICE_BACK).free();
         public final Button enhanceDo = Button.of(Pictures.ENHANCE_DO).tried();
         public final Button enhanceResonance = Button.of(Pictures.ENHANCE_RESONANCE);
         public final Button enhanceTabGoals = Button.of(Pictures.ENHANCE_TAB_GOALS);
@@ -1321,9 +1319,10 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Enhance")
-                    .back(Screens.ENHANCE.noticeBack)
-                    .takes(Duration.ofMillis(7100L))
+                    .back(Groups.NOTICE_FRAME.close)
                     .shot("screens/ENHANCE.png")
+                    .takes(Duration.ofMillis(7100L))
+                    .has(List.of(Groups.NOTICE_FRAME))
                     .from(Screens.GEAR_DETAILS.gearEnhance);
         }
     }
@@ -1331,7 +1330,6 @@ public final class Screens {
     public static final Enhance ENHANCE = new Enhance();
 
     public static final class EnhancementGoals extends Screen {
-        public final Button noticeBack = Button.of(Pictures.NOTICE_BACK).free();
         public final Button goalIncomplete = Button.of(Pictures.GOAL_INCOMPLETE).tried();
         public final Button enhanceTabEnhance = Button.of(Pictures.ENHANCE_TAB_ENHANCE).leaving();
         public final Mark enhancementGoalsTitle = Mark.of(Pictures.ENHANCEMENT_GOALS_TITLE);
@@ -1340,9 +1338,10 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Enhancement goals")
-                    .back(Screens.ENHANCEMENT_GOALS.noticeBack)
-                    .takes(Duration.ofMillis(2700L))
+                    .back(Groups.NOTICE_FRAME.close)
                     .shot("screens/GOALS.png")
+                    .takes(Duration.ofMillis(2700L))
+                    .has(List.of(Groups.NOTICE_FRAME))
                     .from(Screens.ENHANCE.enhanceTabGoals);
         }
     }
@@ -1350,7 +1349,6 @@ public final class Screens {
     public static final EnhancementGoals ENHANCEMENT_GOALS = new EnhancementGoals();
 
     public static final class Resonance extends Screen {
-        public final Button noticeBack = Button.of(Pictures.NOTICE_BACK).free();
         public final Button resonanceStatistics = Button.of(Pictures.RESONANCE_STATISTICS);
         public final Button resonanceRowIcon = Button.of(Pictures.RESONANCE_ROW_ICON).tried();
         public final Mark gearResonanceTitle = Mark.of(Pictures.GEAR_RESONANCE_TITLE);
@@ -1359,9 +1357,10 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Resonance")
-                    .back(Screens.RESONANCE.noticeBack)
-                    .takes(Duration.ofMillis(2700L))
+                    .back(Groups.NOTICE_FRAME.close)
                     .shot("screens/RESONANCE.png")
+                    .takes(Duration.ofMillis(2700L))
+                    .has(List.of(Groups.NOTICE_FRAME))
                     .from(Screens.ENHANCE.enhanceResonance);
         }
     }

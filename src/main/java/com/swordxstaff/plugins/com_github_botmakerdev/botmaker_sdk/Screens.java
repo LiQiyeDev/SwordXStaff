@@ -47,7 +47,6 @@ public final class Screens {
     public static final class TutorialDialogue extends Screen {
         public final Button dialoguePanel = Button.of(Pictures.DIALOGUE_PANEL).marking();
         public final Button dialogueNextArrow = Button.of(Pictures.DIALOGUE_NEXT_ARROW);
-
         @Override
         public Setup setup() {
             return Setup

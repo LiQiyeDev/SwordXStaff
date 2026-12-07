@@ -444,6 +444,8 @@ public final class Pictures {
             .at(new Rect(862, 1516, 40, 42));
     public static final ImageTemplate STARTUP_USRELAND_LABEL = new ImageTemplate("images/startup_usreland_label.png")
             .at(new Rect(38, 30, 138, 30));
+    public static final ImageTemplate DIALOGUE_TAG_CORNER = new ImageTemplate("images/dialogue_tag_corner.png")
+            .at(new Rect(38, 1548, 50, 50));
     private Pictures() {
     }
 }

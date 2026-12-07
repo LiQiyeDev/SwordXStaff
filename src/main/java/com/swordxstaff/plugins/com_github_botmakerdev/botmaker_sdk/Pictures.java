@@ -446,6 +446,8 @@ public final class Pictures {
             .at(new Rect(38, 30, 138, 30));
     public static final ImageTemplate DIALOGUE_TAG_CORNER = new ImageTemplate("images/dialogue_tag_corner.png")
             .at(new Rect(38, 1548, 50, 50));
+    public static final ImageTemplate DIALOGUE_NAME_TAG = new ImageTemplate("images/dialogue_name_tag.png")
+            .at(new Rect(30, 1538, 240, 64));
     private Pictures() {
     }
 }

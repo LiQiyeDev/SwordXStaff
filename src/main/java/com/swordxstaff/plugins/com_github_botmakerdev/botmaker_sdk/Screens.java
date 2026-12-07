@@ -1300,6 +1300,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Home")
+                    .selected(Groups.NAV_BAR.home)
                     .alsoFrom(List
                             .of(Way.of(Screens.TOP_AVATAR.profileOutside),
                                     Way.of(Screens.STAGE_QUEST_TRACKER.questTrackerOutside)))

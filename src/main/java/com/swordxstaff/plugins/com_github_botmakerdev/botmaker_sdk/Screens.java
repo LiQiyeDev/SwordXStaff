@@ -164,9 +164,10 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Title")
-                    .alsoFrom(List.of(Way.onItsOwn(Screens.STARTUP_LOADING)))
+                    .alsoFrom(List.of(Way.onItsOwn(Screens.STARTUP_LOADING), Way.of(Screens.CONSENT.consentConfirm)))
                     .ready()
                     .shot("screens/TITLE.png")
+                    .takes(Duration.ofMillis(8700L))
                     .from(Screens.NOTICE.noticeBack);
         }
     }

@@ -45,8 +45,8 @@ public final class Screens {
     public static final Consent CONSENT = new Consent();
 
     public static final class TutorialDialogue extends Screen {
-        public final Button dialoguePanel = Button.of(Pictures.DIALOGUE_PANEL);
-        public final Button dialogueNextArrow = Button.of(Pictures.DIALOGUE_NEXT_ARROW);
+        public final Button dialoguePanel = Button.of(Pictures.DIALOGUE_PANEL).free();
+        public final Button dialogueNextArrow = Button.of(Pictures.DIALOGUE_NEXT_ARROW).free();
         public final Mark dialogueNameTag = Mark.of(Pictures.DIALOGUE_NAME_TAG);
         @Override
         public Setup setup() {
@@ -489,9 +489,9 @@ public final class Screens {
     public static final ResetConfirm RESET_CONFIRM = new ResetConfirm();
 
     public static final class CharacterName extends Screen {
-        public final Button nameBack = Button.of(Pictures.NAME_BACK);
-        public final TextField nameField = TextField.of(Pictures.NAME_FIELD).tried().submitting().types(Texts.BOTMAKER);
-        public final Button nameLetsGo = Button.of(Pictures.NAME_LETS_GO).leaving();
+        public final Button nameBack = Button.of(Pictures.NAME_BACK).free();
+        public final TextField nameField = TextField.of(Pictures.NAME_FIELD).free().submitting().tried().types(Texts.BOTMAKER);
+        public final Button nameLetsGo = Button.of(Pictures.NAME_LETS_GO).free().leaving();
         public final Mark nameTitle = Mark.of(Pictures.NAME_TITLE);
         @Override
         public Setup setup() {
@@ -534,7 +534,7 @@ public final class Screens {
     public static final AethyrisArrival AETHYRIS_ARRIVAL = new AethyrisArrival();
 
     public static final class DialogueChoice extends Screen {
-        public final Button choiceStaff = Button.of(Pictures.CHOICE_STAFF);
+        public final Button choiceStaff = Button.of(Pictures.CHOICE_STAFF).free();
         public final Button choiceSword = Button
                 .of(Pictures.CHOICE_SWORD)
                 .never("picks the Sword class, once per account; this account chose Staff");
@@ -560,7 +560,7 @@ public final class Screens {
     public static final DialogueChoice DIALOGUE_CHOICE = new DialogueChoice();
 
     public static final class CartBlueprint extends Screen {
-        public final Button cartBlueprintCard = Button.of(Pictures.CART_BLUEPRINT_CARD).marking();
+        public final Button cartBlueprintCard = Button.of(Pictures.CART_BLUEPRINT_CARD).marking().free();
 
         @Override
         public Setup setup() {
@@ -580,7 +580,7 @@ public final class Screens {
     public static final CartBlueprint CART_BLUEPRINT = new CartBlueprint();
 
     public static final class UnlockFurniture extends Screen {
-        public final Button unlockButton = Button.of(Pictures.UNLOCK_BUTTON).marking();
+        public final Button unlockButton = Button.of(Pictures.UNLOCK_BUTTON).marking().free();
 
         @Override
         public Setup setup() {

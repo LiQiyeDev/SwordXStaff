@@ -8,6 +8,7 @@ import java.util.List;
 import com.botmaker.sdk.api.screens.Shades;
 import com.botmaker.sdk.api.screens.Shade;
 import com.botmaker.sdk.api.screens.State;
+import com.botmaker.sdk.api.bot.GameVm;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -41,6 +42,21 @@ public final class Sdk {
                                 new Shade.Channels(0.05, 0.05, 0.05),
                                 0.08, Shade.Cause.GAME, States.Blocks.LOADOUT_1,
                                 new Shade.Geometry(0, 1.0, 1.0, 0, 0)));
+    }
+
+    @SdkValue(SdkValue.Id.DENSITY)
+    public static Integer density() {
+        return 0;
+    }
+
+    @SdkValue(SdkValue.Id.VM)
+    public static GameVm vm() {
+        return GameVm.of("");
+    }
+
+    @SdkValue(SdkValue.Id.GUARD_WORDS)
+    public static List<String> guardWords() {
+        return List.of();
     }
 
     private Sdk() {

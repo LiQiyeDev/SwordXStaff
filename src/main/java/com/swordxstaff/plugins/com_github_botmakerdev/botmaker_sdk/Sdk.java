@@ -10,6 +10,9 @@ import com.botmaker.sdk.api.screens.Shade;
 import com.botmaker.sdk.api.screens.State;
 import com.botmaker.sdk.api.bot.GameVm;
 import com.botmaker.sdk.api.bot.ReferenceVersion;
+import com.botmaker.sdk.api.bot.Renderer;
+import com.botmaker.sdk.api.bot.GameVersion;
+import com.botmaker.sdk.api.bot.GameUpdates;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -58,6 +61,21 @@ public final class Sdk {
     @SdkValue(SdkValue.Id.REFERENCE_DEVICE)
     public static ReferenceVersion referenceDevice() {
         return ReferenceVersion.ANDROID_34_V1;
+    }
+
+    @SdkValue(SdkValue.Id.RENDERER)
+    public static Renderer renderer() {
+        return Renderer.EXACT;
+    }
+
+    @SdkValue(SdkValue.Id.MAPPED_ON)
+    public static List<GameVersion> mappedOn() {
+        return List.of();
+    }
+
+    @SdkValue(SdkValue.Id.GAME_UPDATES)
+    public static GameUpdates gameUpdates() {
+        return GameUpdates.FOLLOWS_LATEST;
     }
 
     private Sdk() {

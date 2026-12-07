@@ -44,11 +44,6 @@ public final class Sdk {
                                 new Shade.Geometry(0, 1.0, 1.0, 0, 0)));
     }
 
-    @SdkValue(SdkValue.Id.DENSITY)
-    public static Integer density() {
-        return 0;
-    }
-
     @SdkValue(SdkValue.Id.VM)
     public static GameVm vm() {
         return GameVm.of("");

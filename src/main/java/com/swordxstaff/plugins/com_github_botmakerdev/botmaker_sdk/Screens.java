@@ -706,7 +706,7 @@ public final class Screens {
     public static final FurnitureUpgrade FURNITURE_UPGRADE = new FurnitureUpgrade();
 
     public static final class House extends Screen {
-        public final Button housePackageCard = Button.of(Pictures.HOUSE_PACKAGE_CARD);
+        public final Button housePackageCard = Button.of(Pictures.HOUSE_PACKAGE_CARD).unlike(List.of(Pictures.CART_BLUEPRINT_CARD));
         public final Button houseStorageChest = Button.of(Pictures.HOUSE_STORAGE_CHEST);
         public final Mark houseArchWindow = Mark.of(Pictures.HOUSE_ARCH_WINDOW);
         @Override

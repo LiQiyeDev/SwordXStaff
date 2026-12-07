@@ -440,6 +440,8 @@ public final class Pictures {
             .at(new Rect(195, 800, 520, 50));
     public static final ImageTemplate GAME_UPDATED_OK = new ImageTemplate("images/game_updated_ok.png")
             .at(new Rect(360, 1072, 360, 84));
+    public static final ImageTemplate STARTUP_BAR_END_DARK = new ImageTemplate("images/startup_bar_end_dark.png")
+            .at(new Rect(862, 1516, 40, 42));
     private Pictures() {
     }
 }

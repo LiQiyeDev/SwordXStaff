@@ -35,6 +35,11 @@ public final class Screens {
                 .of(Elements.CANCEL)
                 .never("Declines the agreement and quits the game to Android's launcher, tried 2026-11-02");
         public final Button userAgreement = Button.of(Elements.USER_AGREEMENT).info().marking();
+        public final Mark consentTitleText = Mark.of(Pictures.CONSENT_TITLE_TEXT);
+        public final Button consentUserAgreement = Button.of(Pictures.CONSENT_USER_AGREEMENT);
+        public final Button consentPrivacyPolicy = Button.of(Pictures.CONSENT_PRIVACY_POLICY);
+        public final Button consentCancel = Button.of(Pictures.CONSENT_CANCEL).never("Declines the agreement and quits the game");
+        public final Button consentConfirm = Button.of(Pictures.CONSENT_CONFIRM).free();
 
         @Override
         public Setup setup() {

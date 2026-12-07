@@ -448,6 +448,16 @@ public final class Pictures {
             .at(new Rect(38, 1548, 50, 50));
     public static final ImageTemplate DIALOGUE_NAME_TAG = new ImageTemplate("images/dialogue_name_tag.png")
             .at(new Rect(30, 1538, 240, 64));
+    public static final ImageTemplate CONSENT_TITLE_TEXT = new ImageTemplate("images/consent_title_text.png")
+            .at(new Rect(116, 220, 770, 46));
+    public static final ImageTemplate CONSENT_USER_AGREEMENT = new ImageTemplate("images/consent_user_agreement.png")
+            .at(new Rect(116, 466, 310, 46));
+    public static final ImageTemplate CONSENT_PRIVACY_POLICY = new ImageTemplate("images/consent_privacy_policy.png")
+            .at(new Rect(116, 526, 270, 46));
+    public static final ImageTemplate CONSENT_CANCEL = new ImageTemplate("images/consent_cancel.png")
+            .at(new Rect(264, 1478, 262, 104));
+    public static final ImageTemplate CONSENT_CONFIRM = new ImageTemplate("images/consent_confirm.png")
+            .at(new Rect(556, 1478, 266, 104));
     private Pictures() {
     }
 }

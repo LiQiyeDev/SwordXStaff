@@ -1674,7 +1674,7 @@ public final class Screens {
 
     public static final class GameUpdated extends Screen {
         public final Mark gameUpdatedText = Mark.of(Pictures.GAME_UPDATED_TEXT);
-        public final Button gameUpdatedOk = Button.of(Pictures.GAME_UPDATED_OK).free();
+        public final Button gameUpdatedOk = Button.of(Pictures.GAME_UPDATED_OK).free().leaving();
 
         @Override
         public Setup setup() {

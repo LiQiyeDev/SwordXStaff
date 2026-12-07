@@ -104,6 +104,7 @@ public final class Screens {
 
     public static final class StartupLoading extends Screen {
         public final Mark startupUsrelandLabel = Mark.of(Pictures.STARTUP_USRELAND_LABEL);
+        public final Mark consentTitleText = Mark.of(Pictures.CONSENT_TITLE_TEXT).absent();
         @Override
         public Setup setup() {
             return Setup

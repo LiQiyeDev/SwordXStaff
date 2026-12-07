@@ -464,7 +464,6 @@ public final class Screens {
     public static final CharacterCustomization CHARACTER_CUSTOMIZATION = new CharacterCustomization();
 
     public static final class ResetConfirm extends Screen {
-        public final Button resetConfirmCancel = Button.of(Pictures.RESET_CONFIRM_CANCEL).tried();
         public final Button resetConfirmOk = Button.of(Pictures.RESET_CONFIRM_OK).tried();
         public final Mark resetConfirmText = Mark.of(Pictures.RESET_CONFIRM_TEXT);
 
@@ -472,14 +471,15 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Reset confirm")
-                    .back(Screens.RESET_CONFIRM.resetConfirmCancel)
-                    .popup()
+                    .back(Groups.CONFIRM_DIALOG.cancel)
                     .notes("""
                             A "Confirm" box: "Reset your character customization?" with Cancel and OK. Opened by the reset icon on Character customization.
                             Cancel closed it and kept the look. OK closed it too: the screen below came back (the look was not checked to have changed).\
                             """)
+                    .popup()
                     .reached(Reached.TRIED)
                     .shot("screens/RESET_CONFIRM.png")
+                    .has(List.of(Groups.CONFIRM_DIALOG))
                     .from(Screens.CHARACTER_CUSTOMIZATION.customizationReset);
         }
     }
@@ -1037,7 +1037,6 @@ public final class Screens {
     public static final LoadoutEdit LOADOUT_EDIT = new LoadoutEdit();
 
     public static final class QuitConfirm extends Screen {
-        public final Button resetConfirmCancel = Button.of(Pictures.RESET_CONFIRM_CANCEL);
         public final Button resetConfirmOk = Button.of(Pictures.RESET_CONFIRM_OK).never("quits the game");
         public final Mark quitGameQuestion = Mark.of(Pictures.QUIT_GAME_QUESTION);
 
@@ -1045,9 +1044,10 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Quit confirm")
-                    .back(Screens.QUIT_CONFIRM.resetConfirmCancel)
+                    .back(Groups.CONFIRM_DIALOG.cancel)
                     .popup()
                     .shot("screens/QUIT_CONFIRM.png")
+                    .has(List.of(Groups.CONFIRM_DIALOG))
                     .from(Screens.TITLE.keyEsc);
         }
     }
@@ -1226,7 +1226,6 @@ public final class Screens {
     public static final Achievement ACHIEVEMENT = new Achievement();
 
     public static final class ReturnHomeConfirm extends Screen {
-        public final Button resetConfirmCancel = Button.of(Pictures.RESET_CONFIRM_CANCEL);
         public final Button resetConfirmOk = Button.of(Pictures.RESET_CONFIRM_OK).leaving();
         public final Mark returnHomeText = Mark.of(Pictures.RETURN_HOME_TEXT);
 
@@ -1234,9 +1233,10 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Return home confirm")
-                    .back(Screens.RETURN_HOME_CONFIRM.resetConfirmCancel)
-                    .takes(Duration.ofMillis(4300L))
+                    .back(Groups.CONFIRM_DIALOG.cancel)
                     .shot("screens/QUEST_GO.png")
+                    .takes(Duration.ofMillis(4300L))
+                    .has(List.of(Groups.CONFIRM_DIALOG))
                     .from(Screens.MENU_QUEST.questGo);
         }
     }
@@ -1438,7 +1438,6 @@ public final class Screens {
 
     public static final class GiftCode extends Screen {
         public final Mark giftCodeTitle = Mark.of(Pictures.GIFT_CODE_TITLE);
-        public final Button resetConfirmCancel = Button.of(Pictures.RESET_CONFIRM_CANCEL);
         public final Button giftCodeField = Button.of(Pictures.GIFT_CODE_FIELD).never("Needs a gift code the game hands out; none known, the user's call");
         public final Button resetConfirmOk = Button.of(Pictures.RESET_CONFIRM_OK).never("Redeems the code typed; with none typed it only refuses");
 
@@ -1446,9 +1445,10 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Gift code")
-                    .back(Screens.GIFT_CODE.resetConfirmCancel)
-                    .takes(Duration.ofMillis(2600L))
+                    .back(Groups.CONFIRM_DIALOG.cancel)
                     .shot("screens/UC_GIFT_CODE.png")
+                    .takes(Duration.ofMillis(2600L))
+                    .has(List.of(Groups.CONFIRM_DIALOG))
                     .from(Screens.MENU_USER_CENTER.ucGiftCode);
         }
     }
@@ -1566,23 +1566,23 @@ public final class Screens {
 
     public static final class TravelConfirm extends Screen {
         public final Mark travelConfirmText = Mark.of(Pictures.TRAVEL_CONFIRM_TEXT);
-        public final Button resetConfirmCancel = Button.of(Pictures.RESET_CONFIRM_CANCEL);
         public final Button resetConfirmOk = Button.of(Pictures.RESET_CONFIRM_OK).leaving();
 
         @Override
         public Setup setup() {
             return Setup
                     .named("Travel confirm")
-                    .back(Screens.TRAVEL_CONFIRM.resetConfirmCancel)
+                    .back(Groups.CONFIRM_DIALOG.cancel)
                     .notes("""
                             "Travel to <place>?" confirm, opened by the quest tracker's Go.
                             OK leaves for Scene loading and the destination; Cancel goes back.\
                             """)
-                    .reached(Reached.SURVEYED)
                     .owes(List
                             .of("travel_confirm_text — holds part of the destination name (Ori); recut to \"Travel to\" only"))
-                    .takes(Duration.ofMillis(3600L))
+                    .reached(Reached.SURVEYED)
                     .shot("screens/QUEST_TRACKER_GO.png")
+                    .takes(Duration.ofMillis(3600L))
+                    .has(List.of(Groups.CONFIRM_DIALOG))
                     .from(Screens.STAGE_QUEST_TRACKER.questTrackerGo);
         }
     }

@@ -48,6 +48,8 @@ public final class Groups {
     public static final UpgradeFrame UPGRADE_FRAME = new UpgradeFrame();
 
     public static final class ConfirmDialog extends Group {
+        public final Button cancel = Button.of(Pictures.RESET_CONFIRM_CANCEL).tried();
+
         @Override
         public GroupSetup setup() {
             return GroupSetup.named("Confirm dialog");

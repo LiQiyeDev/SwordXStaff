@@ -34,6 +34,15 @@ public final class Groups {
 
     public static final NoticeFrame NOTICE_FRAME = new NoticeFrame();
 
+    public static final class UpgradeFrame extends Group {
+        @Override
+        public GroupSetup setup() {
+            return GroupSetup.named("Upgrade frame");
+        }
+    }
+
+    public static final UpgradeFrame UPGRADE_FRAME = new UpgradeFrame();
+
     private Groups() {
     }
 }

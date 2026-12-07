@@ -19,6 +19,7 @@ import com.botmaker.sdk.api.screens.Mark;
 import com.botmaker.sdk.api.screens.Readout;
 import com.swordxstaff.params.bot.Progress;
 import com.botmaker.sdk.api.screens.Area;
+import com.botmaker.sdk.api.screens.TextField;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -181,7 +182,8 @@ public final class Screens {
                         "Picking another server moves the account to a new start; the run stays on the one the game chose");
         public final Button serversTabAvailable = Button.of(Pictures.SERVERS_TAB_AVAILABLE).tried();
         public final Button serversTabCharacters = Button.of(Pictures.SERVERS_TAB_CHARACTERS).tried();
-        public final Button serversSearch = Button.of(Pictures.SERVERS_SEARCH).tried().clearing().submitting().types(Texts.CLOUDWOLD);
+        public final TextField serversSearch = Button.of(Pictures.SERVERS_SEARCH).tried().clearing().submitting()
+                .types(Texts.CLOUDWOLD);
         public final Button serversSearchGo = Button.of(Pictures.SERVERS_SEARCH_GO).tried();
         public final Mark serversTitle = Mark.of(Pictures.SERVERS_TITLE);
 
@@ -485,7 +487,7 @@ public final class Screens {
 
     public static final class CharacterName extends Screen {
         public final Button nameBack = Button.of(Pictures.NAME_BACK);
-        public final Button nameField = Button.of(Pictures.NAME_FIELD).tried().submitting().types(Texts.BOTMAKER);
+        public final TextField nameField = Button.of(Pictures.NAME_FIELD).tried().submitting().types(Texts.BOTMAKER);
         public final Button nameLetsGo = Button.of(Pictures.NAME_LETS_GO);
         public final Mark nameTitle = Mark.of(Pictures.NAME_TITLE);
 

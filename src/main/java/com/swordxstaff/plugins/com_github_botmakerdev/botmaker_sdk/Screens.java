@@ -1302,6 +1302,7 @@ public final class Screens {
         public final Button homeGate = Button.of(Pictures.HOME_GATE).tried();
         public final Button rollaIcon = Button.of(Pictures.ROLLA_ICON);
         public final Button energyIcon = Button.of(Pictures.ENERGY_ICON);
+        public final Button houseStorageChest = Button.of(Pictures.HOUSE_STORAGE_CHEST).free();
         @Override
         public Setup setup() {
             return Setup

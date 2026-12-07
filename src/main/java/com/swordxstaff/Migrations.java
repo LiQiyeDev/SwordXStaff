@@ -4,6 +4,7 @@ import com.botmaker.sdk.api.screens.Button;
 import com.botmaker.sdk.api.screens.TextField;
 import com.botmaker.plugin.api.meta.Migrate;
 import com.botmaker.plugin.api.meta.Refactor;
+import com.swordxstaff.plugins.com_github_botmakerdev.botmaker_sdk.Pictures;
 
 /**
  * How this bot moves off the API its plugins changed (Review ▸ Migrate…).
@@ -15,10 +16,9 @@ public final class Migrations {
     private Migrations() {
     }
 
-    @Refactor("write the replacement")
     @Migrate(Button.class)
     static TextField clearing(@Migrate.Self Button self) {
-        return null;
+        return TextField.of(Pictures.SERVERS_SEARCH).tried().clearing();
     }
 
     @Refactor("write the replacement")

@@ -1672,6 +1672,15 @@ public final class Screens {
 
     public static final StaminaInfo STAMINA_INFO = new StaminaInfo();
 
+    public static final class GameUpdated extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("Game updated").after(Screens.STARTUP_LOADING);
+        }
+    }
+
+    public static final GameUpdated GAME_UPDATED = new GameUpdated();
+
     private Screens() {
     }
 }

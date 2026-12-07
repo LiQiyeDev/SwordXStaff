@@ -9,6 +9,7 @@ import com.botmaker.sdk.api.screens.Shades;
 import com.botmaker.sdk.api.screens.Shade;
 import com.botmaker.sdk.api.screens.State;
 import com.botmaker.sdk.api.bot.GameVm;
+import com.botmaker.sdk.api.bot.ReferenceVersion;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -18,7 +19,7 @@ import com.botmaker.sdk.api.bot.GameVm;
 public final class Sdk {
     @SdkValue(SdkValue.Id.LAUNCH_TARGETS)
     public static List<Launcher> launchTargets() {
-        return List.of();
+        return List.of(Launcher.of("emu-app:com.zjcs.android.us"));
     }
 
     @SdkValue(SdkValue.Id.RUN)
@@ -52,6 +53,11 @@ public final class Sdk {
     @SdkValue(SdkValue.Id.GUARD_WORDS)
     public static List<String> guardWords() {
         return List.of();
+    }
+
+    @SdkValue(SdkValue.Id.REFERENCE_DEVICE)
+    public static ReferenceVersion referenceDevice() {
+        return ReferenceVersion.ANDROID_34_V1;
     }
 
     private Sdk() {

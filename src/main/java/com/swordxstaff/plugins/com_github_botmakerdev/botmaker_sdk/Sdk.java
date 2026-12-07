@@ -13,6 +13,7 @@ import com.botmaker.sdk.api.bot.ReferenceVersion;
 import com.botmaker.sdk.api.bot.Renderer;
 import com.botmaker.sdk.api.bot.GameVersion;
 import com.botmaker.sdk.api.bot.GameUpdates;
+import com.botmaker.sdk.api.plan.Plan;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -76,6 +77,11 @@ public final class Sdk {
     @SdkValue(SdkValue.Id.GAME_UPDATES)
     public static GameUpdates gameUpdates() {
         return GameUpdates.FOLLOWS_LATEST;
+    }
+
+    @SdkValue(SdkValue.Id.SETUP_PLAN)
+    public static Plan setupPlan() {
+        return Plan.NONE;
     }
 
     private Sdk() {

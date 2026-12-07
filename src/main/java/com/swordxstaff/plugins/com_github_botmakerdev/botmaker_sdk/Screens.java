@@ -505,9 +505,10 @@ public final class Screens {
                             The back arrow looks like customization_back and both are found here.
                             Pressing LET'S GO! commits the name on the account (name BotMaker, chosen by the user).\
                             """)
-                    .reached(Reached.SURVEYED)
                     .owes(List.of("LET'S GO! (leaves, about to be pressed)", "the back arrow (untried)"))
+                    .reached(Reached.SURVEYED)
                     .shot("screens/CHARACTER_NAME.png")
+                    .takes(Duration.ofMillis(18200L))
                     .from(Screens.CHARACTER_CUSTOMIZATION.customizationNext);
         }
     }

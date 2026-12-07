@@ -47,6 +47,15 @@ public final class Groups {
 
     public static final UpgradeFrame UPGRADE_FRAME = new UpgradeFrame();
 
+    public static final class ConfirmDialog extends Group {
+        @Override
+        public GroupSetup setup() {
+            return GroupSetup.named("Confirm dialog");
+        }
+    }
+
+    public static final ConfirmDialog CONFIRM_DIALOG = new ConfirmDialog();
+
     private Groups() {
     }
 }

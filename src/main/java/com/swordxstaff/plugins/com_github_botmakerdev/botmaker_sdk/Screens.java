@@ -167,6 +167,7 @@ public final class Screens {
             return Setup
                     .named("Title")
                     .alsoFrom(List.of(Way.onItsOwn(Screens.STARTUP_LOADING)))
+                    .ready()
                     .shot("screens/TITLE.png")
                     .from(Screens.NOTICE.noticeBack);
         }

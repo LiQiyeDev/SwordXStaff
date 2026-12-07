@@ -52,7 +52,7 @@ public final class Groups {
 
         @Override
         public GroupSetup setup() {
-            return GroupSetup.named("Confirm dialog");
+            return GroupSetup.named("Confirm dialog").back(Groups.CONFIRM_DIALOG.cancel);
         }
     }
 

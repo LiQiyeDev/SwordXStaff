@@ -1678,7 +1678,12 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup.named("Game updated").popup().shot("screens/GAME_UPDATED.png").after(Screens.STARTUP_LOADING);
+            return Setup
+                    .named("Game updated")
+                    .popup()
+                    .setupOnly()
+                    .shot("screens/GAME_UPDATED.png")
+                    .after(Screens.STARTUP_LOADING);
         }
     }
 

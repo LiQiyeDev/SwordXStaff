@@ -25,6 +25,15 @@ public final class Groups {
 
     public static final NavBar NAV_BAR = new NavBar();
 
+    public static final class NoticeFrame extends Group {
+        @Override
+        public GroupSetup setup() {
+            return GroupSetup.named("Notice frame");
+        }
+    }
+
+    public static final NoticeFrame NOTICE_FRAME = new NoticeFrame();
+
     private Groups() {
     }
 }

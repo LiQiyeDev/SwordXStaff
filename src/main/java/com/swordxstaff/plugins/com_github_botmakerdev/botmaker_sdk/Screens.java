@@ -30,7 +30,6 @@ import com.botmaker.sdk.api.screens.TextField;
 public final class Screens {
     public static final class Consent extends Screen {
         public final Button confirm = Button.of(Elements.CONFIRM).free();
-        public final Button privacyPolicy = Button.of(Elements.PRIVACY_POLICY).info();
         public final Button userAgreement = Button.of(Elements.USER_AGREEMENT).info().marking();
         public final Mark consentTitleText = Mark.of(Pictures.CONSENT_TITLE_TEXT);
         public final Button consentUserAgreement = Button.of(Pictures.CONSENT_USER_AGREEMENT);

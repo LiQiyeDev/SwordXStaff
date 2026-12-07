@@ -9,10 +9,6 @@ import com.botmaker.sdk.api.screens.Shades;
 import com.botmaker.sdk.api.screens.Shade;
 import com.botmaker.sdk.api.screens.State;
 import com.botmaker.sdk.api.bot.GameVm;
-import com.botmaker.sdk.api.bot.ReferenceVersion;
-import com.botmaker.sdk.api.bot.Renderer;
-import com.botmaker.sdk.api.bot.GameVersion;
-import com.botmaker.sdk.api.bot.GameUpdates;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -48,6 +44,11 @@ public final class Sdk {
                                 new Shade.Geometry(0, 1.0, 1.0, 0, 0)));
     }
 
+    @SdkValue(SdkValue.Id.DENSITY)
+    public static Integer density() {
+        return 0;
+    }
+
     @SdkValue(SdkValue.Id.VM)
     public static GameVm vm() {
         return GameVm.of("");
@@ -56,26 +57,6 @@ public final class Sdk {
     @SdkValue(SdkValue.Id.GUARD_WORDS)
     public static List<String> guardWords() {
         return List.of();
-    }
-
-    @SdkValue(SdkValue.Id.REFERENCE_DEVICE)
-    public static ReferenceVersion referenceDevice() {
-        return ReferenceVersion.NONE;
-    }
-
-    @SdkValue(SdkValue.Id.RENDERER)
-    public static Renderer renderer() {
-        return Renderer.EXACT;
-    }
-
-    @SdkValue(SdkValue.Id.MAPPED_ON)
-    public static List<GameVersion> mappedOn() {
-        return List.of();
-    }
-
-    @SdkValue(SdkValue.Id.GAME_UPDATES)
-    public static GameUpdates gameUpdates() {
-        return GameUpdates.FOLLOWS_LATEST;
     }
 
     private Sdk() {

@@ -30,7 +30,7 @@ public final class Groups {
 
         @Override
         public GroupSetup setup() {
-            return GroupSetup.named("Notice frame");
+            return GroupSetup.named("Notice frame").back(Groups.NOTICE_FRAME.close);
         }
     }
 

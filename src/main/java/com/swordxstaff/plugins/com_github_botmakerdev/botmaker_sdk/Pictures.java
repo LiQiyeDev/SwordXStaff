@@ -436,6 +436,10 @@ public final class Pictures {
             .at(new Rect(860, 1132, 60, 50));
     public static final ImageTemplate STAMINA_INFO_BOLT = new ImageTemplate("images/stamina_info_bolt.png")
             .at(new Rect(650, 540, 160, 225));
+    public static final ImageTemplate GAME_UPDATED_TEXT = new ImageTemplate("images/game_updated_text.png")
+            .at(new Rect(195, 800, 520, 50));
+    public static final ImageTemplate GAME_UPDATED_OK = new ImageTemplate("images/game_updated_ok.png")
+            .at(new Rect(360, 1072, 360, 84));
     private Pictures() {
     }
 }

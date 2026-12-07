@@ -1673,9 +1673,12 @@ public final class Screens {
     public static final StaminaInfo STAMINA_INFO = new StaminaInfo();
 
     public static final class GameUpdated extends Screen {
+        public final Mark gameUpdatedText = Mark.of(Pictures.GAME_UPDATED_TEXT);
+        public final Button gameUpdatedOk = Button.of(Pictures.GAME_UPDATED_OK);
+
         @Override
         public Setup setup() {
-            return Setup.named("Game updated").after(Screens.STARTUP_LOADING);
+            return Setup.named("Game updated").popup().shot("screens/GAME_UPDATED.png").after(Screens.STARTUP_LOADING);
         }
     }
 

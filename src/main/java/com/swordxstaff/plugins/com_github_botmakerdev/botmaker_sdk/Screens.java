@@ -106,6 +106,7 @@ public final class Screens {
     public static final class StartupLoading extends Screen {
         public final Mark titleUserCenter = Mark.of(Pictures.TITLE_USER_CENTER).absent();
         public final Mark startupUsrelandLabel = Mark.of(Pictures.STARTUP_USRELAND_LABEL);
+        public final Mark userAgreement = Mark.of(Elements.USER_AGREEMENT).absent();
 
         @Override
         public Setup setup() {

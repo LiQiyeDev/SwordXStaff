@@ -1,6 +1,8 @@
 package com.swordxstaff.plugins.com_github_botmakerdev.botmaker_sdk;
 
 import com.botmaker.sdk.api.bot.SdkValue;
+import com.botmaker.sdk.api.screens.Group;
+import com.botmaker.sdk.api.screens.GroupSetup;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -9,6 +11,15 @@ import com.botmaker.sdk.api.bot.SdkValue;
  */
 @SdkValue(SdkValue.Id.GROUPS)
 public final class Groups {
+    public static final class NavBar extends Group {
+        @Override
+        public GroupSetup setup() {
+            return GroupSetup.named("Nav bar");
+        }
+    }
+
+    public static final NavBar NAV_BAR = new NavBar();
+
     private Groups() {
     }
 }

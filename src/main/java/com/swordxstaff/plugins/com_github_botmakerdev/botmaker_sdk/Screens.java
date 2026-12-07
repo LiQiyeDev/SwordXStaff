@@ -111,7 +111,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Startup loading")
-                    .loads(Duration.ofMillis(60000L))
+                    .loads(Duration.ofMillis(600000L))
                     .shot("screens/LOADING_PATCH.png")
                     .from(Screens.CONSENT.confirm);
         }

@@ -710,6 +710,7 @@ public final class Screens {
         public final Button housePackageCard = Button.of(Pictures.HOUSE_PACKAGE_CARD).unlike(List.of(Pictures.CART_BLUEPRINT_CARD));
         public final Button houseStorageChest = Button.of(Pictures.HOUSE_STORAGE_CHEST);
         public final Mark houseArchWindow = Mark.of(Pictures.HOUSE_ARCH_WINDOW);
+        public final Mark navHomeSelected = Mark.of(Pictures.NAV_HOME_SELECTED).absent();
         @Override
         public Setup setup() {
             return Setup.named("House").shot("screens/HOUSE.png").from(Screens.TUTORIAL_DIALOGUE.dialogueNextArrow);

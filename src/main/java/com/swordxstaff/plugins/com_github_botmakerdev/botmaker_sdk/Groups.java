@@ -35,6 +35,8 @@ public final class Groups {
     public static final NoticeFrame NOTICE_FRAME = new NoticeFrame();
 
     public static final class UpgradeFrame extends Group {
+        public final Button close = Button.of(Pictures.UPGRADE_BACK).tried();
+
         @Override
         public GroupSetup setup() {
             return GroupSetup.named("Upgrade frame");

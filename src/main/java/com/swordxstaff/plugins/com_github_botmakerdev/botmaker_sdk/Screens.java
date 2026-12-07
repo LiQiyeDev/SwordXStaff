@@ -679,7 +679,6 @@ public final class Screens {
     public static final YouReceived YOU_RECEIVED = new YouReceived();
 
     public static final class FurnitureUpgrade extends Screen {
-        public final Button upgradeBack = Button.of(Pictures.UPGRADE_BACK);
         public final Button upgradeTabWood = Button.of(Pictures.UPGRADE_TAB_WOOD).tried();
         public final Button upgradeTabStone = Button.of(Pictures.UPGRADE_TAB_STONE).tried();
         public final Mark upgradeLevelArrow = Mark.of(Pictures.UPGRADE_LEVEL_ARROW);
@@ -688,16 +687,17 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Furniture upgrade")
-                    .back(Screens.FURNITURE_UPGRADE.upgradeBack)
+                    .back(Groups.UPGRADE_FRAME.close)
                     .notes("""
                             Upgrades one Cart row: tabs Rolla, Wood, Stone along the top; shows the yield and reserve at this level and the next, and the upgrade cost (Wood, Stone, Rolla).
                             Lv.1 to Lv.2 needs Blessing Lv. 2 first.
                             The Rolla tab's coin shines, so it has no picture; it is the tab shown first from the Rolla row.
                             upgrade_back also matches notice_back, name_back and customization_back (same black pill).\
                             """)
-                    .reached(Reached.TRIED)
                     .owes(List.of("upgrade_tab_rolla: the coin shines, so no still picture yet"))
+                    .reached(Reached.TRIED)
                     .shot("screens/FURNITURE_UPGRADE.png")
+                    .has(List.of(Groups.UPGRADE_FRAME))
                     .from(Screens.CART.cartRowUpgrade);
         }
     }
@@ -718,25 +718,24 @@ public final class Screens {
     public static final House HOUSE = new House();
 
     public static final class StorageChest extends Screen {
-        public final Button upgradeBack = Button.of(Pictures.UPGRADE_BACK);
-
         @Override
         public Setup setup() {
             return Setup
                     .named("Storage chest")
-                    .back(Screens.STORAGE_CHEST.upgradeBack)
+                    .back(Groups.UPGRADE_FRAME.close)
                     .notes("""
                             The bag ("Item"): what the AFK Cart gathered (Wood 50, Stone 50 after the tutorial claim). Currencies along the top: Rolla and two others at 0.
                             A Type filter at the top right; tabs along the bottom: bag, gear, gem, pot.
                             Tutorial: opened from the House's storage chest; it dims all but Back.\
                             """)
-                    .reached(Reached.SURVEYED)
                     .owes(List
                             .of(
                                     "marker — the tutorial dimmed the screen; cut the Type filter or the bag tab when it is not",
                                     "inputs — Type filter and the bottom tabs, untried"))
-                    .takes(Duration.ofMillis(12100L))
+                    .reached(Reached.SURVEYED)
                     .shot("screens/STORAGE_CHEST.png")
+                    .takes(Duration.ofMillis(12100L))
+                    .has(List.of(Groups.UPGRADE_FRAME))
                     .from(Screens.HOUSE.houseStorageChest);
         }
     }
@@ -835,7 +834,6 @@ public final class Screens {
         public final Button skillsLoadoutPrev = Button.of(Pictures.SKILLS_LOADOUT_PREV).tried();
         public final Button skillsLoadoutNext = Button.of(Pictures.SKILLS_LOADOUT_NEXT).tried();
         public final Button skillsWaterShot = Button.of(Pictures.SKILLS_WATER_SHOT);
-        public final Button upgradeBack = Button.of(Pictures.UPGRADE_BACK).tried();
         public final Mark skillsLoadoutPencil = Mark.of(Pictures.SKILLS_LOADOUT_PENCIL);
         public final Button enhanceTabGoals = Button.of(Pictures.ENHANCE_TAB_GOALS);
 
@@ -843,19 +841,20 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Skills")
-                    .back(Screens.SKILLS.upgradeBack)
+                    .back(Groups.UPGRADE_FRAME.close)
                     .notes("""
                             Skill loadout: eight skill slots around the hero (four each side), loadout pages with arrows and a pencil to rename.
                             Tabs Technique, Charm, Shard, an All box; the bottom bar has Skill and Goals.
                             A technique pressed opens Technique details; its Equip asks for a slot, then fills it.
                             Tutorial: Water Shot (the Staff's first technique) goes in the top-left slot.\
                             """)
-                    .reached(Reached.SURVEYED)
                     .owes(List
                             .of(
                                     "inputs — loadout arrows, Charm and Shard tabs, All, Goals: untried while the tutorial leads"))
-                    .takes(Duration.ofMillis(7900L))
+                    .reached(Reached.SURVEYED)
                     .shot("screens/SKILLS.png")
+                    .takes(Duration.ofMillis(7900L))
+                    .has(List.of(Groups.UPGRADE_FRAME))
                     .from(Screens.CHARACTER.charSkillIcon);
         }
     }
@@ -1019,19 +1018,19 @@ public final class Screens {
         public final Button loadoutEditCharmTab = Button.of(Pictures.LOADOUT_EDIT_CHARM_TAB).tried();
         public final Button loadoutEditTechniqueTab = Button.of(Pictures.LOADOUT_EDIT_TECHNIQUE_TAB);
         public final Button loadoutEditEmptySlot = Button.of(Pictures.LOADOUT_EDIT_EMPTY_SLOT).tried();
-        public final Button upgradeBack = Button.of(Pictures.UPGRADE_BACK);
         public final Mark loadoutEditHeader = Mark.of(Pictures.LOADOUT_EDIT_HEADER);
 
         @Override
         public Setup setup() {
             return Setup
                     .named("Loadout edit")
-                    .back(Screens.LOADOUT_EDIT.upgradeBack)
+                    .back(Groups.UPGRADE_FRAME.close)
                     .owes(List
                             .of(
                                     "loadoutEditTechniqueTab — untried: Battle needs a roaming monster on Stage, none in view on 2026-11-03"))
-                    .takes(Duration.ofMillis(4800L))
                     .shot("screens/LOADOUT_EDIT.png")
+                    .takes(Duration.ofMillis(4800L))
+                    .has(List.of(Groups.UPGRADE_FRAME))
                     .from(Screens.BATTLE_LOADOUT_SWAP.loadoutEdit);
         }
     }
@@ -1115,7 +1114,6 @@ public final class Screens {
     public static final ProfilePowerSearch PROFILE_POWER_SEARCH = new ProfilePowerSearch();
 
     public static final class StagePackage extends Screen {
-        public final Button upgradeBack = Button.of(Pictures.UPGRADE_BACK);
         public final Button menuQuest = Button.of(Pictures.MENU_QUEST);
         public final Button menuPhoto = Button.of(Pictures.MENU_PHOTO);
         public final Button menuUserCenter = Button.of(Pictures.MENU_USER_CENTER);
@@ -1128,9 +1126,10 @@ public final class Screens {
             return Setup
                     .named("Stage package")
                     .alsoFrom(List.of(Way.of(Screens.HOME.stagePackage)))
-                    .back(Screens.STAGE_PACKAGE.upgradeBack)
-                    .takes(Duration.ofMillis(6600L))
+                    .back(Groups.UPGRADE_FRAME.close)
                     .shot("screens/STAGE_PACKAGE.png")
+                    .takes(Duration.ofMillis(6600L))
+                    .has(List.of(Groups.UPGRADE_FRAME))
                     .from(Screens.STAGE.stagePackage);
         }
     }
@@ -1138,7 +1137,6 @@ public final class Screens {
     public static final StagePackage STAGE_PACKAGE = new StagePackage();
 
     public static final class MenuQuest extends Screen {
-        public final Button upgradeBack = Button.of(Pictures.UPGRADE_BACK);
         public final Button questGo = Button.of(Pictures.QUEST_GO);
         public final Button questTabAchievement = Button.of(Pictures.QUEST_TAB_ACHIEVEMENT);
         public final Mark guidanceQuestTitle = Mark.of(Pictures.GUIDANCE_QUEST_TITLE);
@@ -1147,18 +1145,19 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Menu quest")
-                    .back(Screens.MENU_QUEST.upgradeBack)
+                    .back(Groups.UPGRADE_FRAME.close)
                     .notes("""
                             Guidance Quest: the quest list, opened by Quest on Stage's menu. Tabs Quest and Achievement at the bottom, back arrow at the bottom left.
                             Main Quest: Wild Isle Trek I (the one tracked on Stage, reward 30), then Warrior's Equipment (50), Combat Beginner (15), Polish Up (10 + 80), Skill Honing (1K), each with Go >> on the right.
                             Go >> appears once per quest row (4 copies here); each likely walks to that quest's place.\
                             """)
-                    .reached(Reached.SURVEYED)
                     .owes(List
                             .of("quest_go: one per row, each leads elsewhere; try one",
                                     "quest_tab_achievement: untried"))
-                    .takes(Duration.ofMillis(7100L))
+                    .reached(Reached.SURVEYED)
                     .shot("screens/MENU_QUEST.png")
+                    .takes(Duration.ofMillis(7100L))
+                    .has(List.of(Groups.UPGRADE_FRAME))
                     .from(Screens.STAGE_PACKAGE.menuQuest);
         }
     }
@@ -1495,22 +1494,22 @@ public final class Screens {
 
     public static final class RankAdvancement extends Screen {
         public final Mark rankAdvancementTitle = Mark.of(Pictures.RANK_ADVANCEMENT_TITLE);
-        public final Button upgradeBack = Button.of(Pictures.UPGRADE_BACK);
         public final Button rankTabGoals = Button.of(Pictures.RANK_TAB_GOALS);
 
         @Override
         public Setup setup() {
             return Setup
                     .named("Rank Advancement")
-                    .back(Screens.RANK_ADVANCEMENT.upgradeBack)
+                    .back(Groups.UPGRADE_FRAME.close)
                     .notes("""
                             Rank up: No Rank to Apprentice I, base stats before and after, material cost (an ore 0/2, Rolla 1.18K/600).
                             Locked until max level: "Reach Max Level to Unlock Next Rank".
                             Bottom bar: back arrow, Rank, Goals (opens Rank Goals).\
                             """)
                     .reached(Reached.SURVEYED)
-                    .takes(Duration.ofMillis(6100L))
                     .shot("screens/CHAR_RANK_BUTTON.png")
+                    .takes(Duration.ofMillis(6100L))
+                    .has(List.of(Groups.UPGRADE_FRAME))
                     .from(Screens.CHARACTER.charRankButton);
         }
     }

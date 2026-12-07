@@ -20,4 +20,10 @@ public final class Migrations {
     static TextField clearing(@Migrate.Self Button self) {
         return null;
     }
+
+    @Refactor("write the replacement")
+    @Migrate(Button.class)
+    static TextField submitting(@Migrate.Self Button self) {
+        return null;
+    }
 }

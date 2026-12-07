@@ -45,8 +45,9 @@ public final class Screens {
     public static final Consent CONSENT = new Consent();
 
     public static final class TutorialDialogue extends Screen {
-        public final Button dialoguePanel = Button.of(Pictures.DIALOGUE_PANEL).marking();
+        public final Button dialoguePanel = Button.of(Pictures.DIALOGUE_PANEL);
         public final Button dialogueNextArrow = Button.of(Pictures.DIALOGUE_NEXT_ARROW);
+        public final Mark dialogueNameTag = Mark.of(Pictures.DIALOGUE_NAME_TAG);
         @Override
         public Setup setup() {
             return Setup

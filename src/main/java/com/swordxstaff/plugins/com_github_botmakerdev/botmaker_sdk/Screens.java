@@ -540,6 +540,7 @@ public final class Screens {
                 .never("picks the Sword class, once per account; this account chose Staff");
         public final Mark choiceArrow = Mark.of(Pictures.CHOICE_ARROW);
         public final Mark upgradeLevelArrow = Mark.of(Pictures.UPGRADE_LEVEL_ARROW).absent();
+        public final Mark choiceBar = Mark.of(Pictures.CHOICE_BAR);
 
         @Override
         public Setup setup() {

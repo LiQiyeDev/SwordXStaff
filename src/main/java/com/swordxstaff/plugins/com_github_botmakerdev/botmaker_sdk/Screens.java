@@ -1689,6 +1689,19 @@ public final class Screens {
 
     public static final GameUpdated GAME_UPDATED = new GameUpdated();
 
+    public static final class GameUpdatedOk extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup
+                    .named("Game updated ok")
+                    .shot("screens/GAME_UPDATED_OK.png")
+                    .takes(Duration.ofMillis(6900L))
+                    .from(Screens.GAME_UPDATED.gameUpdatedOk);
+        }
+    }
+
+    public static final GameUpdatedOk GAME_UPDATED_OK = new GameUpdatedOk();
+
     private Screens() {
     }
 }

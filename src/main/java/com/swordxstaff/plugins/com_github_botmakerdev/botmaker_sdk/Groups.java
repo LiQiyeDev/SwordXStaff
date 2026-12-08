@@ -47,6 +47,15 @@ public final class Groups {
 
     public static final Back BACK = new Back();
 
+    public static final class TopBar extends Group {
+        @Override
+        public GroupSetup setup() {
+            return GroupSetup.named("Top bar");
+        }
+    }
+
+    public static final TopBar TOP_BAR = new TopBar();
+
     private Groups() {
     }
 }

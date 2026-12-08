@@ -120,7 +120,7 @@ public final class Screens {
     public static final class Notice extends Screen {
         public final Button noticeTabSystem = Button.of(Pictures.NOTICE_TAB_SYSTEM).free().tried();
         public final Button noticeTabNews = Button.of(Pictures.NOTICE_TAB_NEWS).free().tried();
-        public final Button noticeHideToday = Button.of(Pictures.NOTICE_HIDE_TODAY).tried();
+        public final Button noticeHideToday = Button.of(Pictures.NOTICE_HIDE_TODAY).free().tried();
         public final Button noticeItem1 = Button.of(Pictures.NOTICE_ITEM_1).free().occasional().tried();
         public final Button noticeItem2 = Button.of(Pictures.NOTICE_ITEM_2).free().occasional().tried();
         public final Button noticeItem3 = Button.of(Pictures.NOTICE_ITEM_3).free().occasional().tried();
@@ -300,9 +300,9 @@ public final class Screens {
                 .never("Binds the guest account to an outside account; the user's call");
         public final Button unlink = Button.of(Elements.UNLINK).never("Changes the account's login; the user's call");
         public final Button userCenterClose = Button.of(Pictures.USER_CENTER_CLOSE).free();
-        public final Button contactSupport = Button.of(Elements.CONTACT_SUPPORT).tried();
-        public final Button termsAndConditions = Button.of(Elements.TERMS_AND_CONDITIONS).tried();
-        public final Button manageCookies = Button.of(Elements.MANAGE_COOKIES).tried();
+        public final Button contactSupport = Button.of(Elements.CONTACT_SUPPORT).free().tried();
+        public final Button termsAndConditions = Button.of(Elements.TERMS_AND_CONDITIONS).free().tried();
+        public final Button manageCookies = Button.of(Elements.MANAGE_COOKIES).free().tried();
         public final Button deleteAccount = Button
                 .of(Elements.DELETE_ACCOUNT)
                 .never("Deletes the account for good; the user's call");
@@ -331,7 +331,7 @@ public final class Screens {
     public static final UserCenter USER_CENTER = new UserCenter();
 
     public static final class SceneLoading extends Screen {
-        public final Button sceneLoadingText = Button.of(Pictures.SCENE_LOADING_TEXT);
+        public final Button sceneLoadingText = Button.of(Pictures.SCENE_LOADING_TEXT).free();
         public final Mark islandLoadingPattern = Mark.of(Pictures.ISLAND_LOADING_PATTERN);
 
         @Override
@@ -387,7 +387,7 @@ public final class Screens {
     public static final PrologueBattle PROLOGUE_BATTLE = new PrologueBattle();
 
     public static final class PrologueNarration extends Screen {
-        public final Button dialoguePanel = Button.of(Pictures.DIALOGUE_PANEL);
+        public final Button dialoguePanel = Button.of(Pictures.DIALOGUE_PANEL).free();
 
         @Override
         public Setup setup() {
@@ -406,9 +406,9 @@ public final class Screens {
     public static final PrologueNarration PROLOGUE_NARRATION = new PrologueNarration();
 
     public static final class SelectBodyType extends Screen {
-        public final Button bodyTypeNext = Button.of(Pictures.BODY_TYPE_NEXT);
-        public final Button bodyTypeA = Button.of(Pictures.BODY_TYPE_A).tried();
-        public final Button bodyTypeB = Button.of(Pictures.BODY_TYPE_B).tried();
+        public final Button bodyTypeNext = Button.of(Pictures.BODY_TYPE_NEXT).free();
+        public final Button bodyTypeA = Button.of(Pictures.BODY_TYPE_A).free().tried();
+        public final Button bodyTypeB = Button.of(Pictures.BODY_TYPE_B).free().tried();
         public final Mark bodyTypeTitle = Mark.of(Pictures.BODY_TYPE_TITLE);
 
         @Override
@@ -430,12 +430,12 @@ public final class Screens {
     public static final SelectBodyType SELECT_BODY_TYPE = new SelectBodyType();
 
     public static final class CharacterCustomization extends Screen {
-        public final Button customizationNext = Button.of(Pictures.CUSTOMIZATION_NEXT);
-        public final Button customizationTabHair = Button.of(Pictures.CUSTOMIZATION_TAB_HAIR).tried();
-        public final Button customizationTabFace = Button.of(Pictures.CUSTOMIZATION_TAB_FACE).tried();
-        public final Button customizationTabTrait = Button.of(Pictures.CUSTOMIZATION_TAB_TRAIT).tried();
-        public final Button customizationShuffle = Button.of(Pictures.CUSTOMIZATION_SHUFFLE).tried();
-        public final Button customizationReset = Button.of(Pictures.CUSTOMIZATION_RESET);
+        public final Button customizationNext = Button.of(Pictures.CUSTOMIZATION_NEXT).free();
+        public final Button customizationTabHair = Button.of(Pictures.CUSTOMIZATION_TAB_HAIR).free().tried();
+        public final Button customizationTabFace = Button.of(Pictures.CUSTOMIZATION_TAB_FACE).free().tried();
+        public final Button customizationTabTrait = Button.of(Pictures.CUSTOMIZATION_TAB_TRAIT).free().tried();
+        public final Button customizationShuffle = Button.of(Pictures.CUSTOMIZATION_SHUFFLE).free().tried();
+        public final Button customizationReset = Button.of(Pictures.CUSTOMIZATION_RESET).free();
         public final Mark customizationHeader = Mark.of(Pictures.CUSTOMIZATION_HEADER);
 
         @Override
@@ -461,7 +461,7 @@ public final class Screens {
     public static final CharacterCustomization CHARACTER_CUSTOMIZATION = new CharacterCustomization();
 
     public static final class ResetConfirm extends Screen {
-        public final Button resetConfirmOk = Button.of(Pictures.RESET_CONFIRM_OK).tried();
+        public final Button resetConfirmOk = Button.of(Pictures.RESET_CONFIRM_OK).never("resets the look the user chose").tried();
         public final Mark resetConfirmText = Mark.of(Pictures.RESET_CONFIRM_TEXT);
 
         @Override
@@ -627,9 +627,9 @@ public final class Screens {
     public static final Island ISLAND = new Island();
 
     public static final class Cart extends Screen {
-        public final Button cartRowUnlock = Button.of(Pictures.CART_ROW_UNLOCK).tried().repeated();
+        public final Button cartRowUnlock = Button.of(Pictures.CART_ROW_UNLOCK).never("spends wood and stone; the plan decides").tried().repeated();
         public final Button cartClaimAll = Button.of(Pictures.CART_CLAIM_ALL).free();
-        public final Button cartRowUpgrade = Button.of(Pictures.CART_ROW_UPGRADE).repeated();
+        public final Button cartRowUpgrade = Button.of(Pictures.CART_ROW_UPGRADE).never("spends wood and stone; the plan decides").repeated();
         public final Button cartoutside = Button.beside(Pictures.CART_CLAIM_ALL, 0.0, 2.8).free();
         public final Mark cartHeaderPicture = Mark.of(Pictures.CART_HEADER_PICTURE);
 
@@ -770,7 +770,7 @@ public final class Screens {
     public static final Character CHARACTER = new Character();
 
     public static final class ReplaceGear extends Screen {
-        public final Button gearNoviceStaff = Button.of(Pictures.GEAR_NOVICE_STAFF).occasional();
+        public final Button gearNoviceStaff = Button.of(Pictures.GEAR_NOVICE_STAFF).free().occasional();
         public final Mark replaceGearTitle = Mark.of(Pictures.REPLACE_GEAR_TITLE);
         public final Button replaceGearOutside = Button.beside(Pictures.REPLACE_GEAR_TITLE, 0.0, 22.2).free();
 
@@ -796,8 +796,8 @@ public final class Screens {
     public static final ReplaceGear REPLACE_GEAR = new ReplaceGear();
 
     public static final class GearDetails extends Screen {
-        public final Button gearLock = Button.of(Pictures.GEAR_LOCK).tried().looks(List.of(Look.of(Pictures.GEAR_LOCKED, State.SELECTED)));
-        public final Button gearEquip = Button.of(Pictures.GEAR_EQUIP).leaving();
+        public final Button gearLock = Button.of(Pictures.GEAR_LOCK).looks(List.of(Look.of(Pictures.GEAR_LOCKED, State.SELECTED))).free().tried();
+        public final Button gearEquip = Button.of(Pictures.GEAR_EQUIP).leaving().never("changes the hero's gear; the plan decides");
         public final Button gearReplace = Button.of(Pictures.GEAR_REPLACE).free().occasional().tried();
         public final Button gearEnhance = Button.of(Pictures.GEAR_ENHANCE).free().occasional();
         public final Mark gearShare = Mark.of(Pictures.GEAR_SHARE);
@@ -854,7 +854,7 @@ public final class Screens {
     public static final Skills SKILLS = new Skills();
 
     public static final class TechniqueDetails extends Screen {
-        public final Button techniqueEquip = Button.of(Pictures.TECHNIQUE_EQUIP);
+        public final Button techniqueEquip = Button.of(Pictures.TECHNIQUE_EQUIP).never("changes the loadout; the plan decides");
         public final Mark techniquePin = Mark.of(Pictures.TECHNIQUE_PIN);
 
         @Override
@@ -899,9 +899,9 @@ public final class Screens {
         public final Button stageOreNode = Button.of(Pictures.STAGE_ORE_NODE).free().occasional().tried();
         public final Button stageWoodNode = Button.of(Pictures.STAGE_WOOD_NODE).free().occasional().tried();
         public final Button stagePlantMonster = Button.of(Pictures.STAGE_PLANT_MONSTER).free().leaving().occasional();
-        public final Button stageBoarIdle = Button.of(Pictures.STAGE_BOAR_IDLE).occasional();
-        public final Button stageBoarCheck = Button.of(Pictures.STAGE_BOAR_CHECK).occasional();
-        public final Button stagePlantIdle = Button.of(Pictures.STAGE_PLANT_IDLE).occasional();
+        public final Button stageBoarIdle = Button.of(Pictures.STAGE_BOAR_IDLE).free().occasional();
+        public final Button stageBoarCheck = Button.of(Pictures.STAGE_BOAR_CHECK).free().occasional();
+        public final Button stagePlantIdle = Button.of(Pictures.STAGE_PLANT_IDLE).free().occasional();
         public final Mark stageQuestIcon = Mark.of(Pictures.STAGE_QUEST_ICON);
         public final Mark navHomeSelected = Mark.of(Pictures.NAV_HOME_SELECTED).absent();
         @Override
@@ -936,7 +936,7 @@ public final class Screens {
     public static final Stage STAGE = new Stage();
 
     public static final class Battle extends Screen {
-        public final Button battleStart = Button.of(Pictures.BATTLE_START).leaving();
+        public final Button battleStart = Button.of(Pictures.BATTLE_START).free().leaving();
         public final Button battleLock = Button.of(Pictures.BATTLE_LOCK).free().tried();
         public final Button battleLoadoutSwap = Button.of(Pictures.BATTLE_LOADOUT_SWAP).free();
         public final Button battleCamera = Button.of(Pictures.BATTLE_CAMERA).marking().free().tried();
@@ -1205,7 +1205,7 @@ public final class Screens {
     public static final Achievement ACHIEVEMENT = new Achievement();
 
     public static final class ReturnHomeConfirm extends Screen {
-        public final Button resetConfirmOk = Button.of(Pictures.RESET_CONFIRM_OK).leaving();
+        public final Button resetConfirmOk = Button.of(Pictures.RESET_CONFIRM_OK).free().leaving();
         public final Mark returnHomeText = Mark.of(Pictures.RETURN_HOME_TEXT);
 
         @Override
@@ -1251,8 +1251,8 @@ public final class Screens {
     public static final CharacterStats CHARACTER_STATS = new CharacterStats();
 
     public static final class Home extends Screen {
-        public final Button navLockedLeft = Button.of(Pictures.NAV_LOCKED_LEFT).locked(Pictures.NAV_LOCKED_LEFT);
-        public final Button navLockedRight = Button.of(Pictures.NAV_LOCKED_RIGHT).locked(Pictures.NAV_LOCKED_RIGHT);
+        public final Button navLockedLeft = Button.of(Pictures.NAV_LOCKED_LEFT).free().locked(Pictures.NAV_LOCKED_LEFT);
+        public final Button navLockedRight = Button.of(Pictures.NAV_LOCKED_RIGHT).free().locked(Pictures.NAV_LOCKED_RIGHT);
         public final Button homeSideIcon = Button.of(Pictures.HOME_SIDE_ICON).free().tried();
         public final Mark navHomeSelected = Mark.of(Pictures.NAV_HOME_SELECTED);
         public final Readout gems = Readout.text(Area.of(Pictures.GEM_ICON, 1.125, 0.071, 2.0, 0.905)).into(Progress::gems)
@@ -1279,7 +1279,7 @@ public final class Screens {
     public static final Home HOME = new Home();
 
     public static final class Enhance extends Screen {
-        public final Button enhanceDo = Button.of(Pictures.ENHANCE_DO).tried();
+        public final Button enhanceDo = Button.of(Pictures.ENHANCE_DO).never("spends enhancement materials; the plan decides").tried();
         public final Button enhanceResonance = Button.of(Pictures.ENHANCE_RESONANCE).free();
         public final Button enhanceTabGoals = Button.of(Pictures.ENHANCE_TAB_GOALS).free();
         public final Mark enhanceGearTitle = Mark.of(Pictures.ENHANCE_GEAR_TITLE);
@@ -1507,8 +1507,8 @@ public final class Screens {
     public static final class Dish extends Screen {
         public final Mark dishTitle = Mark.of(Pictures.DISH_TITLE);
         public final Button dishTypeFilter = Button.of(Pictures.DISH_TYPE_FILTER).free().tried();
-        public final Button dishAutoSelect = Button.of(Pictures.DISH_AUTO_SELECT).tried();
-        public final Button dishUse = Button.of(Pictures.DISH_USE).tried();
+        public final Button dishAutoSelect = Button.of(Pictures.DISH_AUTO_SELECT).free().tried();
+        public final Button dishUse = Button.of(Pictures.DISH_USE).never("eats food items; the plan decides").tried();
         public final Button dishOutside = Button.beside(Pictures.DISH_TITLE, 0.0, 25.0).free();
 
         @Override
@@ -1531,7 +1531,7 @@ public final class Screens {
 
     public static final class TravelConfirm extends Screen {
         public final Mark travelConfirmText = Mark.of(Pictures.TRAVEL_CONFIRM_TEXT);
-        public final Button resetConfirmOk = Button.of(Pictures.RESET_CONFIRM_OK).leaving();
+        public final Button resetConfirmOk = Button.of(Pictures.RESET_CONFIRM_OK).free().leaving();
 
         @Override
         public Setup setup() {

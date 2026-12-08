@@ -444,7 +444,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Character customization")
-                    .back(Screens.CHARACTER_CUSTOMIZATION.customizationBack)
                     .notes("""
                             Character creation, second step, after Next on Select body type. "Customization" at the top, the character running on a meadow, an outfit strip (Visage Try-On), four tabs General / Hair / Face / Trait, a back arrow and a black Next bar at the bottom.
                             Opens on General (Skin Tone swatches). Tapping Hair shows Hairstyle / Hair Color; Face shows Eyebrows / Eyes / Pupil Color / Lips / Makeup; Trait shows a grid of options. The screen stays the same, only the panel changes.

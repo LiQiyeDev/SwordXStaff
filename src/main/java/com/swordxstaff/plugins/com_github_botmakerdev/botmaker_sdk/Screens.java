@@ -495,7 +495,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Character name")
-                    .back(Screens.CHARACTER_NAME.nameBack)
                     .notes("""
                             Character creation, last step seen: "Character Name" at the top, the character on a meadow, a text field "Enter your name" with a 0/16 count, a back arrow and a yellow LET'S GO! bar.
                             Tapping the field opens Android's keyboard (the frame shrinks to about 1006 px tall; the field becomes a white bar above the keys) and hides LET'S GO!. The game's key tool typed lowercase and mangled "BotMaker" (shift taps landed wrong); text sent by adb "input text BotMaker" was typed correctly. Enter closed the keyboard and the name showed in the game's field.

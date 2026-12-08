@@ -1485,7 +1485,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Rank Advancement")
-                    .back(Groups.UPGRADE_FRAME.close)
                     .notes("""
                             Rank up: No Rank to Apprentice I, base stats before and after, material cost (an ore 0/2, Rolla 1.18K/600).
                             Locked until max level: "Reach Max Level to Unlock Next Rank".

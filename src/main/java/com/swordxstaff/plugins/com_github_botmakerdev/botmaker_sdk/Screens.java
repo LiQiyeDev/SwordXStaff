@@ -431,7 +431,6 @@ public final class Screens {
     public static final SelectBodyType SELECT_BODY_TYPE = new SelectBodyType();
 
     public static final class CharacterCustomization extends Screen {
-        public final Button customizationBack = Button.of(Pictures.CUSTOMIZATION_BACK);
         public final Button customizationNext = Button.of(Pictures.CUSTOMIZATION_NEXT);
         public final Button customizationTabHair = Button.of(Pictures.CUSTOMIZATION_TAB_HAIR).tried();
         public final Button customizationTabFace = Button.of(Pictures.CUSTOMIZATION_TAB_FACE).tried();

@@ -58,6 +58,15 @@ public final class Groups {
 
     public static final ConfirmDialog CONFIRM_DIALOG = new ConfirmDialog();
 
+    public static final class Back extends Group {
+        @Override
+        public GroupSetup setup() {
+            return GroupSetup.named("Back");
+        }
+    }
+
+    public static final Back BACK = new Back();
+
     private Groups() {
     }
 }

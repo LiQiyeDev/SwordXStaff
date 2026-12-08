@@ -1208,7 +1208,7 @@ public final class Screens {
                     .back(Groups.NOTICE_FRAME.close)
                     .shot("screens/ACHIEVEMENT.png")
                     .takes(Duration.ofMillis(4200L))
-                    .has(List.of(Groups.NOTICE_FRAME))
+                    .has(List.of(Groups.NOTICE_FRAME, Groups.BACK))
                     .from(Screens.MENU_QUEST.questTabAchievement);
         }
     }

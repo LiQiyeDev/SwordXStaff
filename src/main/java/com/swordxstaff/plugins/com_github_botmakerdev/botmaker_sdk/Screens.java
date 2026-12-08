@@ -763,7 +763,7 @@ public final class Screens {
                     .reached(Reached.SURVEYED)
                     .shot("screens/CHARACTER.png")
                     .takes(Duration.ofMillis(7600L))
-                    .has(List.of(Groups.NAV_BAR))
+                    .has(List.of(Groups.NAV_BAR, Groups.TOP_BAR))
                     .from(Groups.NAV_BAR.character);
         }
     }

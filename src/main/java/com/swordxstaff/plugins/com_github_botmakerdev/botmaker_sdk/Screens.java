@@ -1121,7 +1121,7 @@ public final class Screens {
                     .back(Groups.UPGRADE_FRAME.close)
                     .shot("screens/STAGE_PACKAGE.png")
                     .takes(Duration.ofMillis(6600L))
-                    .has(List.of(Groups.UPGRADE_FRAME))
+                    .has(List.of(Groups.UPGRADE_FRAME, Groups.BACK))
                     .from(Screens.STAGE.stagePackage);
         }
     }

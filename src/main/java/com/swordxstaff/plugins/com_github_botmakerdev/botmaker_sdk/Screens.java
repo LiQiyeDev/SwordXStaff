@@ -163,11 +163,11 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Title")
-                    .alsoFrom(List.of(Way.onItsOwn(Screens.STARTUP_LOADING), Way.of(Screens.CONSENT.consentConfirm)))
+                    .alsoFrom(List.of(Way.of(Screens.CONSENT.consentConfirm)))
                     .ready()
                     .shot("screens/TITLE.png")
                     .takes(Duration.ofMillis(8700L))
-                    .from(Groups.NOTICE_FRAME.close);
+                    .after(Screens.STARTUP_LOADING);
         }
     }
 
@@ -1288,8 +1288,7 @@ public final class Screens {
                     .selected(Groups.NAV_BAR.home)
                     .shot("screens/HOME.png")
                     .takes(Duration.ofMillis(4900L))
-                    .has(List.of(Groups.NAV_BAR))
-                    .from(Groups.NOTICE_FRAME.close);
+                    .has(List.of(Groups.NAV_BAR));
         }
     }
 

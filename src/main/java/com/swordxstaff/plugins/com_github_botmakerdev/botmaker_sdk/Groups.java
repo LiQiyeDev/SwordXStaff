@@ -25,17 +25,6 @@ public final class Groups {
 
     public static final NavBar NAV_BAR = new NavBar();
 
-    public static final class NoticeFrame extends Group {
-        public final Button close = Button.of(Pictures.NOTICE_BACK).free();
-
-        @Override
-        public GroupSetup setup() {
-            return GroupSetup.named("Notice frame").back(Groups.NOTICE_FRAME.close);
-        }
-    }
-
-    public static final NoticeFrame NOTICE_FRAME = new NoticeFrame();
-
     public static final class UpgradeFrame extends Group {
         public final Button close = Button.of(Pictures.UPGRADE_BACK).tried();
 

@@ -754,7 +754,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Character")
-                    .alsoFrom(List.of(Way.of(Screens.CHARACTER_STATS.statsOutside)))
                     .notes("""
                             The character: class emblem (No Class at first), gear slots around the hero (left: weapon; right: three more), a locked slot under the weapon.
                             Skill and Class buttons under the hero; level, rank and stats (ATK, DEF, HP, SPD) below.

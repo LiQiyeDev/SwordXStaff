@@ -23,6 +23,7 @@ import com.botmaker.sdk.api.screens.TextField;
 import com.botmaker.sdk.api.screens.Scrolling;
 import com.botmaker.sdk.api.screens.Scroll;
 import com.botmaker.sdk.api.screens.Axes;
+import com.botmaker.sdk.api.screens.Inside;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -1270,7 +1271,8 @@ public final class Screens {
         public final Scrolling island = Scrolling
                 .of(Area.ofFrame(0.0, 0.123, 1.0, 0.826),
                         Scroll.drag(Order.WEST, 360, Duration.ofMillis(400L)).most(30))
-                .axes(Axes.HORIZONTAL).views("screens/HOME@island").columns(8).tried();
+                .axes(Axes.HORIZONTAL).views("screens/HOME@island").columns(8).tried()
+                .places(List.of(Inside.of(Pictures.HOUSE_STORAGE_CHEST, 0.26, 0.7, 0.13, 0.06).column(6).row(0)));
         @Override
         public Setup setup() {
             return Setup

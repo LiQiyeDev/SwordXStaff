@@ -916,7 +916,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Stage")
-                    .back(Groups.NOTICE_FRAME.close)
                     .notes("""
                             The island stage (Originisle I), reached from World's island card through Scene loading.
                             Stage is a window on a big tile map. A tap on a visible ground cell walks the hero there.

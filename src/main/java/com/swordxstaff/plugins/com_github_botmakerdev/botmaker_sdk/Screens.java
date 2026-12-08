@@ -1493,7 +1493,7 @@ public final class Screens {
                     .reached(Reached.SURVEYED)
                     .shot("screens/CHAR_RANK_BUTTON.png")
                     .takes(Duration.ofMillis(6100L))
-                    .has(List.of(Groups.UPGRADE_FRAME, Groups.BACK))
+                    .has(List.of(Groups.BACK))
                     .from(Screens.CHARACTER.charRankButton);
         }
     }

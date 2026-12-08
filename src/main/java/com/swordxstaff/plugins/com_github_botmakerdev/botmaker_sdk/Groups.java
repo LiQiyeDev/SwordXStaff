@@ -48,6 +48,8 @@ public final class Groups {
     public static final Back BACK = new Back();
 
     public static final class TopBar extends Group {
+        public final Button avatar = Button.beside(Pictures.TOP_POWER_ICON, -2.66, -1.35);
+
         @Override
         public GroupSetup setup() {
             return GroupSetup.named("Top bar");

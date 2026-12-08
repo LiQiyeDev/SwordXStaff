@@ -907,7 +907,6 @@ public final class Screens {
         public final Button stageBoarCheck = Button.of(Pictures.STAGE_BOAR_CHECK).occasional();
         public final Button stagePlantIdle = Button.of(Pictures.STAGE_PLANT_IDLE).occasional();
         public final Mark stageQuestIcon = Mark.of(Pictures.STAGE_QUEST_ICON);
-        public final Button topAvatarSpot = Button.beside(Pictures.TOP_POWER_ICON, -2.66, -1.35);
         public final Mark navHomeSelected = Mark.of(Pictures.NAV_HOME_SELECTED).absent();
         @Override
         public Setup setup() {
@@ -933,7 +932,7 @@ public final class Screens {
                                     "stage_plant_monster — monsters animate; cut from leaves, weak; needs a still part or several looks"))
                     .reached(Reached.SURVEYED)
                     .shot("screens/STAGE.png")
-                    .has(List.of(Groups.BACK))
+                    .has(List.of(Groups.BACK, Groups.TOP_BAR))
                     .after(Screens.SCENE_LOADING);
         }
     }
@@ -1057,7 +1056,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Top avatar")
-                    .alsoFrom(List.of(Way.of(Screens.HOME.topAvatarSpot)))
                     .back(Screens.TOP_AVATAR.profileOutside)
                     .notes("""
                             The player's profile, opened by the avatar at the top left of Stage or Home: power, class, player ID, rank, server (Cloudwold), stats, equipped gear, techniques and charms, HP bar.
@@ -1067,13 +1065,13 @@ public final class Screens {
                             The power magnifier opens Character Power; the stats magnifier opens Character stats; the dish opens Dish.
                             Quick Heal spends a healing item: never pressed.\
                             """)
-                    .reached(Reached.SURVEYED)
                     .owes(List
                             .of(
                                     "gear, technique and charm slots, like thumb, player ID copy: spots anchored on a stable picture (their content changes), never pictures"))
-                    .takes(Duration.ofMillis(8400L))
+                    .reached(Reached.SURVEYED)
                     .shot("screens/TOP_AVATAR.png")
-                    .from(Screens.STAGE.topAvatarSpot);
+                    .takes(Duration.ofMillis(8400L))
+                    .from(Groups.TOP_BAR.avatar);
         }
     }
 
@@ -1266,7 +1264,6 @@ public final class Screens {
         public final Button homeSideIcon = Button.of(Pictures.HOME_SIDE_ICON).tried();
         public final Button stageDownloadReward = Button.of(Pictures.STAGE_DOWNLOAD_REWARD).occasional();
         public final Mark navHomeSelected = Mark.of(Pictures.NAV_HOME_SELECTED);
-        public final Button topAvatarSpot = Button.beside(Pictures.TOP_POWER_ICON, -2.66, -1.35);
         public final Readout gems = Readout.text(Area.of(Pictures.GEM_ICON, 1.125, 0.071, 2.0, 0.905)).into(Progress::gems)
                 .staleAfter(Duration.ofMillis(3600000L));
         public final Readout energy = Readout.text(Area.of(Pictures.ENERGY_ICON, 1.053, 0.114, 3.684, 0.864)).into(Progress::energy)
@@ -1285,7 +1282,7 @@ public final class Screens {
                     .selected(Groups.NAV_BAR.home)
                     .shot("screens/HOME.png")
                     .takes(Duration.ofMillis(4900L))
-                    .has(List.of(Groups.NAV_BAR))
+                    .has(List.of(Groups.NAV_BAR, Groups.TOP_BAR))
                     .from(Groups.NAV_BAR.home);
         }
     }

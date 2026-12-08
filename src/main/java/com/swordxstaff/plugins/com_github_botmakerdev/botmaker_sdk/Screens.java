@@ -1166,7 +1166,7 @@ public final class Screens {
                     .back(Groups.NOTICE_FRAME.close)
                     .shot("screens/MENU_PHOTO.png")
                     .takes(Duration.ofMillis(4300L))
-                    .has(List.of(Groups.NOTICE_FRAME))
+                    .has(List.of(Groups.NOTICE_FRAME, Groups.BACK))
                     .from(Screens.STAGE_PACKAGE.menuPhoto);
         }
     }

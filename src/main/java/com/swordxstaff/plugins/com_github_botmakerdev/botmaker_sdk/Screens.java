@@ -686,7 +686,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Furniture upgrade")
-                    .back(Groups.UPGRADE_FRAME.close)
                     .notes("""
                             Upgrades one Cart row: tabs Rolla, Wood, Stone along the top; shows the yield and reserve at this level and the next, and the upgrade cost (Wood, Stone, Rolla).
                             Lv.1 to Lv.2 needs Blessing Lv. 2 first.

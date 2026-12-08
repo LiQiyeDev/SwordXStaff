@@ -15,7 +15,7 @@ import com.swordxstaff.params.bot.Progress;
 public final class Groups {
     public static final class NavBar extends Group {
         public final Button home = Button.of(Pictures.NAV_HOME).free().tried();
-        public final Button portal = Button.of(Pictures.NAV_PORTAL).spends(Progress::gold);
+        public final Button portal = Button.of(Pictures.NAV_PORTAL).free();
         public final Button character = Button.of(Pictures.NAV_CHARACTER).free();
 
         @Override

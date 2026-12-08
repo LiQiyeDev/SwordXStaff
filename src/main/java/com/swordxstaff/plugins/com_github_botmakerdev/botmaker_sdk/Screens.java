@@ -1286,7 +1286,6 @@ public final class Screens {
             return Setup
                     .named("Home")
                     .selected(Groups.NAV_BAR.home)
-                    .alsoFrom(List.of(Way.of(Screens.STAGE_QUEST_TRACKER.questTrackerOutside)))
                     .shot("screens/HOME.png")
                     .takes(Duration.ofMillis(4900L))
                     .has(List.of(Groups.NAV_BAR))

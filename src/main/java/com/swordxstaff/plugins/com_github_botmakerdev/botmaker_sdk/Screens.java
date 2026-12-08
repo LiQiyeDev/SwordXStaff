@@ -900,7 +900,6 @@ public final class Screens {
         public final Button stageBoar = Button.of(Pictures.STAGE_BOAR);
         public final Button stageOreNode = Button.of(Pictures.STAGE_ORE_NODE).tried().occasional();
         public final Button stageWoodNode = Button.of(Pictures.STAGE_WOOD_NODE).tried().occasional();
-        public final Button stageQuestTracker = Button.of(Pictures.STAGE_QUEST_TRACKER);
         public final Button stagePlantMonster = Button.of(Pictures.STAGE_PLANT_MONSTER).leaving().occasional();
         public final Button stageBoarIdle = Button.of(Pictures.STAGE_BOAR_IDLE).occasional();
         public final Button stageBoarCheck = Button.of(Pictures.STAGE_BOAR_CHECK).occasional();
@@ -975,11 +974,10 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Stage quest tracker")
-                    .alsoFrom(List.of(Way.of(Screens.HOME.stageQuestTracker)))
                     .back(Screens.STAGE_QUEST_TRACKER.questTrackerOutside)
-                    .takes(Duration.ofMillis(4200L))
                     .shot("screens/STAGE_QUEST_TRACKER.png")
-                    .from(Screens.STAGE.stageQuestTracker);
+                    .takes(Duration.ofMillis(4200L))
+                    .from(Groups.ISLAND_HUD.questTracker);
         }
     }
 
@@ -1257,7 +1255,6 @@ public final class Screens {
     public static final class Home extends Screen {
         public final Button navLockedLeft = Button.of(Pictures.NAV_LOCKED_LEFT).locked(Pictures.NAV_LOCKED_LEFT);
         public final Button navLockedRight = Button.of(Pictures.NAV_LOCKED_RIGHT).locked(Pictures.NAV_LOCKED_RIGHT);
-        public final Button stageQuestTracker = Button.of(Pictures.STAGE_QUEST_TRACKER);
         public final Button homeSideIcon = Button.of(Pictures.HOME_SIDE_ICON).tried();
         public final Button stageDownloadReward = Button.of(Pictures.STAGE_DOWNLOAD_REWARD).occasional();
         public final Mark navHomeSelected = Mark.of(Pictures.NAV_HOME_SELECTED);

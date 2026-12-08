@@ -60,6 +60,7 @@ public final class Groups {
 
     public static final class IslandHud extends Group {
         public final Button packageIcon = Button.of(Pictures.STAGE_PACKAGE);
+        public final Button questTracker = Button.of(Pictures.STAGE_QUEST_TRACKER);
 
         @Override
         public GroupSetup setup() {

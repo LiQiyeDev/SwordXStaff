@@ -84,6 +84,11 @@ public final class Sdk {
         return Plan.NONE;
     }
 
+    @SdkValue(SdkValue.Id.KEEPS_STATE)
+    public static Boolean keepsState() {
+        return false;
+    }
+
     private Sdk() {
     }
 }

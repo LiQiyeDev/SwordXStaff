@@ -505,6 +505,7 @@ public final class Screens {
                     .reached(Reached.SURVEYED)
                     .shot("screens/CHARACTER_NAME.png")
                     .takes(Duration.ofMillis(18200L))
+                    .has(List.of(Groups.BACK))
                     .from(Screens.CHARACTER_CUSTOMIZATION.customizationNext);
         }
     }

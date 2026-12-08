@@ -1118,7 +1118,6 @@ public final class Screens {
             return Setup
                     .named("Stage package")
                     .alsoFrom(List.of(Way.of(Screens.HOME.stagePackage)))
-                    .back(Groups.UPGRADE_FRAME.close)
                     .shot("screens/STAGE_PACKAGE.png")
                     .takes(Duration.ofMillis(6600L))
                     .has(List.of(Groups.UPGRADE_FRAME, Groups.BACK))

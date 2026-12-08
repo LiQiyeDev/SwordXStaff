@@ -595,7 +595,7 @@ public final class Screens {
     public static final UnlockFurniture UNLOCK_FURNITURE = new UnlockFurniture();
 
     public static final class FeatureUnlocked extends Screen {
-        public final Button tapToContinue = Button.of(Pictures.TAP_TO_CONTINUE).tried();
+        public final Button tapToContinue = Button.of(Pictures.TAP_TO_CONTINUE).free().tried();
         public final Mark unlockedTitle = Mark.of(Pictures.UNLOCKED_TITLE);
 
         @Override
@@ -616,7 +616,7 @@ public final class Screens {
     public static final FeatureUnlocked FEATURE_UNLOCKED = new FeatureUnlocked();
 
     public static final class Island extends Screen {
-        public final Button islandCartButton = Button.of(Pictures.ISLAND_CART_BUTTON).marking();
+        public final Button islandCartButton = Button.of(Pictures.ISLAND_CART_BUTTON).marking().free();
 
         @Override
         public Setup setup() {
@@ -628,9 +628,9 @@ public final class Screens {
 
     public static final class Cart extends Screen {
         public final Button cartRowUnlock = Button.of(Pictures.CART_ROW_UNLOCK).tried().repeated();
-        public final Button cartClaimAll = Button.of(Pictures.CART_CLAIM_ALL);
+        public final Button cartClaimAll = Button.of(Pictures.CART_CLAIM_ALL).free();
         public final Button cartRowUpgrade = Button.of(Pictures.CART_ROW_UPGRADE).repeated();
-        public final Button cartoutside = Button.beside(Pictures.CART_CLAIM_ALL, 0.0, 2.8);
+        public final Button cartoutside = Button.beside(Pictures.CART_CLAIM_ALL, 0.0, 2.8).free();
         public final Mark cartHeaderPicture = Mark.of(Pictures.CART_HEADER_PICTURE);
 
         @Override
@@ -656,7 +656,7 @@ public final class Screens {
     public static final Cart CART = new Cart();
 
     public static final class YouReceived extends Screen {
-        public final Button youReceivedTitle = Button.of(Pictures.YOU_RECEIVED_TITLE).marking();
+        public final Button youReceivedTitle = Button.of(Pictures.YOU_RECEIVED_TITLE).marking().free();
 
         @Override
         public Setup setup() {
@@ -675,8 +675,8 @@ public final class Screens {
     public static final YouReceived YOU_RECEIVED = new YouReceived();
 
     public static final class FurnitureUpgrade extends Screen {
-        public final Button upgradeTabWood = Button.of(Pictures.UPGRADE_TAB_WOOD).tried();
-        public final Button upgradeTabStone = Button.of(Pictures.UPGRADE_TAB_STONE).tried();
+        public final Button upgradeTabWood = Button.of(Pictures.UPGRADE_TAB_WOOD).free().tried();
+        public final Button upgradeTabStone = Button.of(Pictures.UPGRADE_TAB_STONE).free().tried();
         public final Mark upgradeLevelArrow = Mark.of(Pictures.UPGRADE_LEVEL_ARROW);
 
         @Override
@@ -700,8 +700,8 @@ public final class Screens {
     public static final FurnitureUpgrade FURNITURE_UPGRADE = new FurnitureUpgrade();
 
     public static final class House extends Screen {
-        public final Button housePackageCard = Button.of(Pictures.HOUSE_PACKAGE_CARD).unlike(List.of(Pictures.CART_BLUEPRINT_CARD));
-        public final Button houseStorageChest = Button.of(Pictures.HOUSE_STORAGE_CHEST);
+        public final Button housePackageCard = Button.of(Pictures.HOUSE_PACKAGE_CARD).unlike(List.of(Pictures.CART_BLUEPRINT_CARD)).free();
+        public final Button houseStorageChest = Button.of(Pictures.HOUSE_STORAGE_CHEST).free();
         public final Mark houseArchWindow = Mark.of(Pictures.HOUSE_ARCH_WINDOW);
         public final Mark navHomeSelected = Mark.of(Pictures.NAV_HOME_SELECTED).absent();
         @Override
@@ -737,15 +737,15 @@ public final class Screens {
     public static final StorageChest STORAGE_CHEST = new StorageChest();
 
     public static final class Character extends Screen {
-        public final Button charSkillIcon = Button.of(Pictures.CHAR_SKILL_ICON);
+        public final Button charSkillIcon = Button.of(Pictures.CHAR_SKILL_ICON).free();
         public final Mark charClassIcon = Mark.of(Pictures.CHAR_CLASS_ICON);
-        public final Button slotWeapon = Button.beside(Pictures.CHAR_SKILL_ICON, -5.64, -9.46);
-        public final Button slotRightTop = Button.beside(Pictures.CHAR_SKILL_ICON, 8.61, -10.66);
-        public final Button slotRightMiddle = Button.beside(Pictures.CHAR_SKILL_ICON, 9.36, -6.96);
-        public final Button slotRightBottom = Button.beside(Pictures.CHAR_SKILL_ICON, 8.61, -3.21);
-        public final Button charClassIcon2 = Button.of(Pictures.CHAR_CLASS_ICON).tried();
-        public final Button charRankButton = Button.of(Pictures.CHAR_RANK_BUTTON);
-        public final Button charStatsBar = Button.of(Pictures.CHAR_STATS_BAR);
+        public final Button slotWeapon = Button.beside(Pictures.CHAR_SKILL_ICON, -5.64, -9.46).free();
+        public final Button slotRightTop = Button.beside(Pictures.CHAR_SKILL_ICON, 8.61, -10.66).free();
+        public final Button slotRightMiddle = Button.beside(Pictures.CHAR_SKILL_ICON, 9.36, -6.96).free();
+        public final Button slotRightBottom = Button.beside(Pictures.CHAR_SKILL_ICON, 8.61, -3.21).free();
+        public final Button charClassIcon2 = Button.of(Pictures.CHAR_CLASS_ICON).free().tried();
+        public final Button charRankButton = Button.of(Pictures.CHAR_RANK_BUTTON).free();
+        public final Button charStatsBar = Button.of(Pictures.CHAR_STATS_BAR).free();
 
         @Override
         public Setup setup() {
@@ -772,7 +772,7 @@ public final class Screens {
     public static final class ReplaceGear extends Screen {
         public final Button gearNoviceStaff = Button.of(Pictures.GEAR_NOVICE_STAFF).occasional();
         public final Mark replaceGearTitle = Mark.of(Pictures.REPLACE_GEAR_TITLE);
-        public final Button replaceGearOutside = Button.beside(Pictures.REPLACE_GEAR_TITLE, 0.0, 22.2);
+        public final Button replaceGearOutside = Button.beside(Pictures.REPLACE_GEAR_TITLE, 0.0, 22.2).free();
 
         @Override
         public Setup setup() {
@@ -798,10 +798,10 @@ public final class Screens {
     public static final class GearDetails extends Screen {
         public final Button gearLock = Button.of(Pictures.GEAR_LOCK).tried().looks(List.of(Look.of(Pictures.GEAR_LOCKED, State.SELECTED)));
         public final Button gearEquip = Button.of(Pictures.GEAR_EQUIP).leaving();
-        public final Button gearReplace = Button.of(Pictures.GEAR_REPLACE).tried().occasional();
-        public final Button gearEnhance = Button.of(Pictures.GEAR_ENHANCE).occasional();
+        public final Button gearReplace = Button.of(Pictures.GEAR_REPLACE).free().occasional().tried();
+        public final Button gearEnhance = Button.of(Pictures.GEAR_ENHANCE).free().occasional();
         public final Mark gearShare = Mark.of(Pictures.GEAR_SHARE);
-        public final Button gearDetailsOutside = Button.beside(Pictures.GEAR_SHARE, -7.25, 37.3);
+        public final Button gearDetailsOutside = Button.beside(Pictures.GEAR_SHARE, -7.25, 37.3).free();
 
         @Override
         public Setup setup() {
@@ -824,11 +824,11 @@ public final class Screens {
     public static final GearDetails GEAR_DETAILS = new GearDetails();
 
     public static final class Skills extends Screen {
-        public final Button skillsLoadoutPrev = Button.of(Pictures.SKILLS_LOADOUT_PREV).tried();
-        public final Button skillsLoadoutNext = Button.of(Pictures.SKILLS_LOADOUT_NEXT).tried();
-        public final Button skillsWaterShot = Button.of(Pictures.SKILLS_WATER_SHOT);
+        public final Button skillsLoadoutPrev = Button.of(Pictures.SKILLS_LOADOUT_PREV).free().tried();
+        public final Button skillsLoadoutNext = Button.of(Pictures.SKILLS_LOADOUT_NEXT).free().tried();
+        public final Button skillsWaterShot = Button.of(Pictures.SKILLS_WATER_SHOT).free();
         public final Mark skillsLoadoutPencil = Mark.of(Pictures.SKILLS_LOADOUT_PENCIL);
-        public final Button enhanceTabGoals = Button.of(Pictures.ENHANCE_TAB_GOALS);
+        public final Button enhanceTabGoals = Button.of(Pictures.ENHANCE_TAB_GOALS).free();
 
         @Override
         public Setup setup() {
@@ -878,8 +878,8 @@ public final class Screens {
     public static final TechniqueDetails TECHNIQUE_DETAILS = new TechniqueDetails();
 
     public static final class World extends Screen {
-        public final Button worldIslandOriginisle = Button.of(Pictures.WORLD_ISLAND_ORIGINISLE);
-        public final Button worldChest = Button.of(Pictures.WORLD_CHEST);
+        public final Button worldIslandOriginisle = Button.of(Pictures.WORLD_ISLAND_ORIGINISLE).free();
+        public final Button worldChest = Button.of(Pictures.WORLD_CHEST).free();
         public final Mark worldTabSelected = Mark.of(Pictures.WORLD_TAB_SELECTED);
         @Override
         public Setup setup() {
@@ -895,10 +895,10 @@ public final class Screens {
     public static final World WORLD = new World();
 
     public static final class Stage extends Screen {
-        public final Button stageBoar = Button.of(Pictures.STAGE_BOAR);
-        public final Button stageOreNode = Button.of(Pictures.STAGE_ORE_NODE).tried().occasional();
-        public final Button stageWoodNode = Button.of(Pictures.STAGE_WOOD_NODE).tried().occasional();
-        public final Button stagePlantMonster = Button.of(Pictures.STAGE_PLANT_MONSTER).leaving().occasional();
+        public final Button stageBoar = Button.of(Pictures.STAGE_BOAR).free();
+        public final Button stageOreNode = Button.of(Pictures.STAGE_ORE_NODE).free().occasional().tried();
+        public final Button stageWoodNode = Button.of(Pictures.STAGE_WOOD_NODE).free().occasional().tried();
+        public final Button stagePlantMonster = Button.of(Pictures.STAGE_PLANT_MONSTER).free().leaving().occasional();
         public final Button stageBoarIdle = Button.of(Pictures.STAGE_BOAR_IDLE).occasional();
         public final Button stageBoarCheck = Button.of(Pictures.STAGE_BOAR_CHECK).occasional();
         public final Button stagePlantIdle = Button.of(Pictures.STAGE_PLANT_IDLE).occasional();
@@ -937,9 +937,9 @@ public final class Screens {
 
     public static final class Battle extends Screen {
         public final Button battleStart = Button.of(Pictures.BATTLE_START).leaving();
-        public final Button battleLock = Button.of(Pictures.BATTLE_LOCK).tried();
-        public final Button battleLoadoutSwap = Button.of(Pictures.BATTLE_LOADOUT_SWAP);
-        public final Button battleCamera = Button.of(Pictures.BATTLE_CAMERA).tried().marking();
+        public final Button battleLock = Button.of(Pictures.BATTLE_LOCK).free().tried();
+        public final Button battleLoadoutSwap = Button.of(Pictures.BATTLE_LOADOUT_SWAP).free();
+        public final Button battleCamera = Button.of(Pictures.BATTLE_CAMERA).marking().free().tried();
         @Override
         public Setup setup() {
             return Setup

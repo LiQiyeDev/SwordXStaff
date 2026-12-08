@@ -696,7 +696,7 @@ public final class Screens {
                     .owes(List.of("upgrade_tab_rolla: the coin shines, so no still picture yet"))
                     .reached(Reached.TRIED)
                     .shot("screens/FURNITURE_UPGRADE.png")
-                    .has(List.of(Groups.UPGRADE_FRAME))
+                    .has(List.of(Groups.UPGRADE_FRAME, Groups.BACK))
                     .from(Screens.CART.cartRowUpgrade);
         }
     }

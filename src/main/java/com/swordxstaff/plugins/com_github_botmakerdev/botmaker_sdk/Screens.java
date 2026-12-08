@@ -1163,7 +1163,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Menu photo")
-                    .back(Groups.NOTICE_FRAME.close)
                     .shot("screens/MENU_PHOTO.png")
                     .takes(Duration.ofMillis(4300L))
                     .has(List.of(Groups.NOTICE_FRAME, Groups.BACK))

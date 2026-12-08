@@ -1344,7 +1344,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Resonance")
-                    .back(Groups.NOTICE_FRAME.close)
                     .shot("screens/RESONANCE.png")
                     .takes(Duration.ofMillis(2700L))
                     .has(List.of(Groups.NOTICE_FRAME, Groups.BACK))

@@ -1017,7 +1017,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Loadout edit")
-                    .back(Groups.UPGRADE_FRAME.close)
                     .owes(List
                             .of(
                                     "loadoutEditTechniqueTab — untried: Battle needs a roaming monster on Stage, none in view on 2026-11-03"))

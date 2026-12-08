@@ -1148,7 +1148,7 @@ public final class Screens {
                     .reached(Reached.SURVEYED)
                     .shot("screens/MENU_QUEST.png")
                     .takes(Duration.ofMillis(7100L))
-                    .has(List.of(Groups.UPGRADE_FRAME))
+                    .has(List.of(Groups.UPGRADE_FRAME, Groups.BACK))
                     .from(Screens.STAGE_PACKAGE.menuQuest);
         }
     }

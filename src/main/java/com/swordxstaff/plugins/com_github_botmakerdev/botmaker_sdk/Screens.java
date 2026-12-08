@@ -486,7 +486,6 @@ public final class Screens {
     public static final ResetConfirm RESET_CONFIRM = new ResetConfirm();
 
     public static final class CharacterName extends Screen {
-        public final Button nameBack = Button.of(Pictures.NAME_BACK).free();
         public final TextField nameField = TextField.of(Pictures.NAME_FIELD).free().submitting().tried().types(Texts.BOTMAKER);
         public final Button nameLetsGo = Button.of(Pictures.NAME_LETS_GO).free().leaving();
         public final Mark nameTitle = Mark.of(Pictures.NAME_TITLE);

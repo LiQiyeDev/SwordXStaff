@@ -63,7 +63,7 @@ public final class Groups {
 
         @Override
         public GroupSetup setup() {
-            return GroupSetup.named("Back");
+            return GroupSetup.named("Back").back(Groups.BACK.close);
         }
     }
 

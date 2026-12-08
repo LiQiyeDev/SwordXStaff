@@ -1022,7 +1022,7 @@ public final class Screens {
                                     "loadoutEditTechniqueTab — untried: Battle needs a roaming monster on Stage, none in view on 2026-11-03"))
                     .shot("screens/LOADOUT_EDIT.png")
                     .takes(Duration.ofMillis(4800L))
-                    .has(List.of(Groups.UPGRADE_FRAME, Groups.BACK))
+                    .has(List.of(Groups.BACK))
                     .from(Screens.BATTLE_LOADOUT_SWAP.loadoutEdit);
         }
     }

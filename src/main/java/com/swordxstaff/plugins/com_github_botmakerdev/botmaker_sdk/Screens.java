@@ -935,7 +935,7 @@ public final class Screens {
                                     "stage_plant_monster — monsters animate; cut from leaves, weak; needs a still part or several looks"))
                     .reached(Reached.SURVEYED)
                     .shot("screens/STAGE.png")
-                    .has(List.of(Groups.NOTICE_FRAME, Groups.BACK))
+                    .has(List.of(Groups.BACK))
                     .after(Screens.SCENE_LOADING);
         }
     }

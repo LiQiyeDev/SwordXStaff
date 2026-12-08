@@ -1310,7 +1310,7 @@ public final class Screens {
                     .named("Enhance")
                     .shot("screens/ENHANCE.png")
                     .takes(Duration.ofMillis(7100L))
-                    .has(List.of(Groups.NOTICE_FRAME, Groups.BACK))
+                    .has(List.of(Groups.BACK))
                     .from(Screens.GEAR_DETAILS.gearEnhance);
         }
     }

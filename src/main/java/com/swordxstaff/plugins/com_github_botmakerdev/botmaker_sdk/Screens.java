@@ -1136,7 +1136,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Menu quest")
-                    .back(Groups.UPGRADE_FRAME.close)
                     .notes("""
                             Guidance Quest: the quest list, opened by Quest on Stage's menu. Tabs Quest and Achievement at the bottom, back arrow at the bottom left.
                             Main Quest: Wild Isle Trek I (the one tracked on Stage, reward 30), then Warrior's Equipment (50), Combat Beginner (15), Polish Up (10 + 80), Skill Honing (1K), each with Go >> on the right.

@@ -25,17 +25,6 @@ public final class Groups {
 
     public static final NavBar NAV_BAR = new NavBar();
 
-    public static final class UpgradeFrame extends Group {
-        public final Button close = Button.of(Pictures.UPGRADE_BACK).tried();
-
-        @Override
-        public GroupSetup setup() {
-            return GroupSetup.named("Upgrade frame").back(Groups.UPGRADE_FRAME.close);
-        }
-    }
-
-    public static final UpgradeFrame UPGRADE_FRAME = new UpgradeFrame();
-
     public static final class ConfirmDialog extends Group {
         public final Button cancel = Button.of(Pictures.RESET_CONFIRM_CANCEL).tried();
 

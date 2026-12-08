@@ -1263,7 +1263,6 @@ public final class Screens {
         public final Readout rolla = Readout.text(Area.of(Pictures.ROLLA_ICON, 1.184, 0.0, 2.263, 1.0)).into(Progress::rolla)
                 .staleAfter(Duration.ofMillis(3600000L));
         public final Button homeGate = Button.of(Pictures.HOME_GATE).tried();
-        public final Button rollaIcon = Button.of(Pictures.ROLLA_ICON);
         public final Button houseStorageChest = Button.of(Pictures.HOUSE_STORAGE_CHEST).free();
         public final Button housePackageCard = Button.of(Pictures.HOUSE_PACKAGE_CARD).free();
         @Override
@@ -1611,9 +1610,9 @@ public final class Screens {
             return Setup
                     .named("Rolla info")
                     .back(Screens.ROLLA_INFO.rollaInfoOutside)
-                    .takes(Duration.ofMillis(6400L))
                     .shot("screens/ROLLA_ICON.png")
-                    .from(Screens.HOME.rollaIcon);
+                    .takes(Duration.ofMillis(6400L))
+                    .from(Groups.ISLAND_HUD.rolla);
         }
     }
 

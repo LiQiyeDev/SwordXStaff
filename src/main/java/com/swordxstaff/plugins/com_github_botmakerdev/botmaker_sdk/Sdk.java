@@ -86,7 +86,7 @@ public final class Sdk {
 
     @SdkValue(SdkValue.Id.KEEPS_STATE)
     public static Boolean keepsState() {
-        return false;
+        return true;
     }
 
     private Sdk() {

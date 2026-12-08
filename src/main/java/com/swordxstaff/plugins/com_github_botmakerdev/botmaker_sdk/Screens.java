@@ -854,7 +854,7 @@ public final class Screens {
                     .reached(Reached.SURVEYED)
                     .shot("screens/SKILLS.png")
                     .takes(Duration.ofMillis(7900L))
-                    .has(List.of(Groups.UPGRADE_FRAME))
+                    .has(List.of(Groups.UPGRADE_FRAME, Groups.BACK))
                     .from(Screens.CHARACTER.charSkillIcon);
         }
     }

@@ -1205,7 +1205,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Achievement")
-                    .back(Groups.NOTICE_FRAME.close)
                     .shot("screens/ACHIEVEMENT.png")
                     .takes(Duration.ofMillis(4200L))
                     .has(List.of(Groups.NOTICE_FRAME, Groups.BACK))

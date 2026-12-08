@@ -963,10 +963,10 @@ public final class Screens {
     public static final Battle BATTLE = new Battle();
 
     public static final class StageQuestTracker extends Screen {
-        public final Button questClaimButton = Button.of(Pictures.QUEST_CLAIM_BUTTON).tried();
+        public final Button questClaimButton = Button.of(Pictures.QUEST_CLAIM_BUTTON).free().tried();
         public final Mark questGoalLabel = Mark.of(Pictures.QUEST_GOAL_LABEL);
-        public final Button questTrackerGo = Button.of(Pictures.QUEST_TRACKER_GO);
-        public final Button questTrackerOutside = Button.beside(Pictures.QUEST_TRACKER_GO, 0.0, 5.0);
+        public final Button questTrackerGo = Button.of(Pictures.QUEST_TRACKER_GO).free();
+        public final Button questTrackerOutside = Button.beside(Pictures.QUEST_TRACKER_GO, 0.0, 5.0).free();
 
         @Override
         public Setup setup() {
@@ -982,8 +982,8 @@ public final class Screens {
     public static final StageQuestTracker STAGE_QUEST_TRACKER = new StageQuestTracker();
 
     public static final class BattleLoadoutSwap extends Screen {
-        public final Button loadoutEdit = Button.of(Pictures.LOADOUT_EDIT);
-        public final Button loadoutOk = Button.of(Pictures.LOADOUT_OK);
+        public final Button loadoutEdit = Button.of(Pictures.LOADOUT_EDIT).free();
+        public final Button loadoutOk = Button.of(Pictures.LOADOUT_OK).free();
         public final Mark loadoutRadioEmpty = Mark.of(Pictures.LOADOUT_RADIO_EMPTY);
 
         @Override
@@ -1000,9 +1000,9 @@ public final class Screens {
     public static final BattleLoadoutSwap BATTLE_LOADOUT_SWAP = new BattleLoadoutSwap();
 
     public static final class LoadoutEdit extends Screen {
-        public final Button loadoutEditCharmTab = Button.of(Pictures.LOADOUT_EDIT_CHARM_TAB).tried();
-        public final Button loadoutEditTechniqueTab = Button.of(Pictures.LOADOUT_EDIT_TECHNIQUE_TAB);
-        public final Button loadoutEditEmptySlot = Button.of(Pictures.LOADOUT_EDIT_EMPTY_SLOT).tried();
+        public final Button loadoutEditCharmTab = Button.of(Pictures.LOADOUT_EDIT_CHARM_TAB).free().tried();
+        public final Button loadoutEditTechniqueTab = Button.of(Pictures.LOADOUT_EDIT_TECHNIQUE_TAB).free();
+        public final Button loadoutEditEmptySlot = Button.of(Pictures.LOADOUT_EDIT_EMPTY_SLOT).free().tried();
         public final Mark loadoutEditHeader = Mark.of(Pictures.LOADOUT_EDIT_HEADER);
 
         @Override
@@ -1041,11 +1041,11 @@ public final class Screens {
 
     public static final class TopAvatar extends Screen {
         public final Button profilePowerSearch = Button.of(Pictures.PROFILE_POWER_SEARCH).info();
-        public final Button profileStatsSearch = Button.of(Pictures.PROFILE_STATS_SEARCH);
-        public final Button profileDish = Button.of(Pictures.PROFILE_DISH);
+        public final Button profileStatsSearch = Button.of(Pictures.PROFILE_STATS_SEARCH).free();
+        public final Button profileDish = Button.of(Pictures.PROFILE_DISH).free();
         public final Button profileQuickHeal = Button.of(Pictures.PROFILE_QUICK_HEAL).never("Spends a healing item; the user's call");
         public final Mark profilePlayerIdLabel = Mark.of(Pictures.PROFILE_PLAYER_ID_LABEL);
-        public final Button profileOutside = Button.beside(Pictures.PROFILE_PLAYER_ID_LABEL, -1.0, 31.0);
+        public final Button profileOutside = Button.beside(Pictures.PROFILE_PLAYER_ID_LABEL, -1.0, 31.0).free();
 
         @Override
         public Setup setup() {
@@ -1074,8 +1074,8 @@ public final class Screens {
 
     public static final class ProfilePowerSearch extends Screen {
         public final Mark powerBreakdownTitle = Mark.of(Pictures.POWER_BREAKDOWN_TITLE);
-        public final Button powerRowExpand = Button.of(Pictures.POWER_ROW_EXPAND).tried().repeated();
-        public final Button powerOutside = Button.beside(Pictures.POWER_BREAKDOWN_TITLE, 0.0, 30.2);
+        public final Button powerRowExpand = Button.of(Pictures.POWER_ROW_EXPAND).free().tried().repeated();
+        public final Button powerOutside = Button.beside(Pictures.POWER_BREAKDOWN_TITLE, 0.0, 30.2).free();
 
         @Override
         public Setup setup() {
@@ -1097,11 +1097,11 @@ public final class Screens {
     public static final ProfilePowerSearch PROFILE_POWER_SEARCH = new ProfilePowerSearch();
 
     public static final class StagePackage extends Screen {
-        public final Button menuQuest = Button.of(Pictures.MENU_QUEST);
-        public final Button menuPhoto = Button.of(Pictures.MENU_PHOTO);
-        public final Button menuUserCenter = Button.of(Pictures.MENU_USER_CENTER);
-        public final Button menuSettings = Button.of(Pictures.MENU_SETTINGS);
-        public final Button menuNotice = Button.of(Pictures.MENU_NOTICE).tried();
+        public final Button menuQuest = Button.of(Pictures.MENU_QUEST).free();
+        public final Button menuPhoto = Button.of(Pictures.MENU_PHOTO).free();
+        public final Button menuUserCenter = Button.of(Pictures.MENU_USER_CENTER).free();
+        public final Button menuSettings = Button.of(Pictures.MENU_SETTINGS).free();
+        public final Button menuNotice = Button.of(Pictures.MENU_NOTICE).free().tried();
         public final Mark menuServerTimeLabel = Mark.of(Pictures.MENU_SERVER_TIME_LABEL);
 
         @Override
@@ -1118,8 +1118,8 @@ public final class Screens {
     public static final StagePackage STAGE_PACKAGE = new StagePackage();
 
     public static final class MenuQuest extends Screen {
-        public final Button questGo = Button.of(Pictures.QUEST_GO);
-        public final Button questTabAchievement = Button.of(Pictures.QUEST_TAB_ACHIEVEMENT);
+        public final Button questGo = Button.of(Pictures.QUEST_GO).free();
+        public final Button questTabAchievement = Button.of(Pictures.QUEST_TAB_ACHIEVEMENT).free();
         public final Mark guidanceQuestTitle = Mark.of(Pictures.GUIDANCE_QUEST_TITLE);
 
         @Override
@@ -1145,8 +1145,8 @@ public final class Screens {
     public static final MenuQuest MENU_QUEST = new MenuQuest();
 
     public static final class MenuPhoto extends Screen {
-        public final Button photoZoomIn = Button.of(Pictures.PHOTO_ZOOM_IN).tried();
-        public final Button photoZoomOut = Button.of(Pictures.PHOTO_ZOOM_OUT).tried();
+        public final Button photoZoomIn = Button.of(Pictures.PHOTO_ZOOM_IN).free().tried();
+        public final Button photoZoomOut = Button.of(Pictures.PHOTO_ZOOM_OUT).free().tried();
         public final Mark photoShutter = Mark.of(Pictures.PHOTO_SHUTTER);
 
         @Override
@@ -1163,15 +1163,15 @@ public final class Screens {
     public static final MenuPhoto MENU_PHOTO = new MenuPhoto();
 
     public static final class MenuUserCenter extends Screen {
-        public final Button ucAccountCenter = Button.of(Pictures.UC_ACCOUNT_CENTER);
+        public final Button ucAccountCenter = Button.of(Pictures.UC_ACCOUNT_CENTER).free();
         public final Button ucHelpCenter = Button.of(Pictures.UC_HELP_CENTER).info();
         public final Button ucSubmitLogs = Button.of(Pictures.UC_SUBMIT_LOGS).never("Sends logs to the game's maker; no bot use");
         public final Button ucPrivacyPolicy = Button.of(Pictures.UC_PRIVACY_POLICY).info();
         public final Button ucUserAgreement = Button.of(Pictures.UC_USER_AGREEMENT).info();
         public final Button ucSelfService = Button.of(Pictures.UC_SELF_SERVICE).info();
-        public final Button ucGiftCode = Button.of(Pictures.UC_GIFT_CODE);
+        public final Button ucGiftCode = Button.of(Pictures.UC_GIFT_CODE).free();
         public final Mark userCenterTitle = Mark.of(Pictures.USER_CENTER_TITLE);
-        public final Button userCenterOutside = Button.beside(Pictures.USER_CENTER_TITLE, 0.0, 17.7);
+        public final Button userCenterOutside = Button.beside(Pictures.USER_CENTER_TITLE, 0.0, 17.7).free();
 
         @Override
         public Setup setup() {
@@ -1187,8 +1187,8 @@ public final class Screens {
     public static final MenuUserCenter MENU_USER_CENTER = new MenuUserCenter();
 
     public static final class Achievement extends Screen {
-        public final Button questTabQuest = Button.of(Pictures.QUEST_TAB_QUEST).leaving();
-        public final Button achievementCard = Button.of(Pictures.ACHIEVEMENT_CARD);
+        public final Button questTabQuest = Button.of(Pictures.QUEST_TAB_QUEST).free().leaving();
+        public final Button achievementCard = Button.of(Pictures.ACHIEVEMENT_CARD).free();
         public final Mark achievementTitle = Mark.of(Pictures.ACHIEVEMENT_TITLE);
 
         @Override
@@ -1223,13 +1223,13 @@ public final class Screens {
     public static final ReturnHomeConfirm RETURN_HOME_CONFIRM = new ReturnHomeConfirm();
 
     public static final class CharacterStats extends Screen {
-        public final Button statsTabDetails = Button.of(Pictures.STATS_TAB_DETAILS).tried();
+        public final Button statsTabDetails = Button.of(Pictures.STATS_TAB_DETAILS).free().tried();
         public final Mark characterStatsTitle = Mark.of(Pictures.CHARACTER_STATS_TITLE);
-        public final Button statsTabGeneralOff = Button.of(Pictures.STATS_TAB_GENERAL_OFF).tried()
-                .looks(List.of(Look.of(Pictures.STATS_TAB_GENERAL, State.SELECTED)));
-        public final Button detailsCharacterStats = Button.of(Pictures.DETAILS_CHARACTER_STATS).tried();
-        public final Button detailsGearStats = Button.of(Pictures.DETAILS_GEAR_STATS).tried();
-        public final Button statsOutside = Button.beside(Pictures.CHARACTER_STATS_TITLE, 0.0, 27.0);
+        public final Button statsTabGeneralOff = Button.of(Pictures.STATS_TAB_GENERAL_OFF).looks(List.of(Look.of(Pictures.STATS_TAB_GENERAL, State.SELECTED)))
+                .free().tried();
+        public final Button detailsCharacterStats = Button.of(Pictures.DETAILS_CHARACTER_STATS).free().tried();
+        public final Button detailsGearStats = Button.of(Pictures.DETAILS_GEAR_STATS).free().tried();
+        public final Button statsOutside = Button.beside(Pictures.CHARACTER_STATS_TITLE, 0.0, 27.0).free();
 
         @Override
         public Setup setup() {
@@ -1253,7 +1253,7 @@ public final class Screens {
     public static final class Home extends Screen {
         public final Button navLockedLeft = Button.of(Pictures.NAV_LOCKED_LEFT).locked(Pictures.NAV_LOCKED_LEFT);
         public final Button navLockedRight = Button.of(Pictures.NAV_LOCKED_RIGHT).locked(Pictures.NAV_LOCKED_RIGHT);
-        public final Button homeSideIcon = Button.of(Pictures.HOME_SIDE_ICON).tried();
+        public final Button homeSideIcon = Button.of(Pictures.HOME_SIDE_ICON).free().tried();
         public final Mark navHomeSelected = Mark.of(Pictures.NAV_HOME_SELECTED);
         public final Readout gems = Readout.text(Area.of(Pictures.GEM_ICON, 1.125, 0.071, 2.0, 0.905)).into(Progress::gems)
                 .staleAfter(Duration.ofMillis(3600000L));
@@ -1261,7 +1261,7 @@ public final class Screens {
                 .staleAfter(Duration.ofMillis(600000L));
         public final Readout rolla = Readout.text(Area.of(Pictures.ROLLA_ICON, 1.184, 0.0, 2.263, 1.0)).into(Progress::rolla)
                 .staleAfter(Duration.ofMillis(3600000L));
-        public final Button homeGate = Button.of(Pictures.HOME_GATE).tried();
+        public final Button homeGate = Button.of(Pictures.HOME_GATE).free().tried();
         public final Button houseStorageChest = Button.of(Pictures.HOUSE_STORAGE_CHEST).free();
         public final Button housePackageCard = Button.of(Pictures.HOUSE_PACKAGE_CARD).free();
         @Override

@@ -1267,8 +1267,10 @@ public final class Screens {
         public final Button homeGate = Button.of(Pictures.HOME_GATE).free().tried();
         public final Button houseStorageChest = Button.of(Pictures.HOUSE_STORAGE_CHEST).free();
         public final Button housePackageCard = Button.of(Pictures.HOUSE_PACKAGE_CARD).free();
-        public final Scrolling island = Scrolling.of(Area.ofFrame(0.0, 0.0, 1.0, 0.948), Scroll.drag(Order.WEST, 360, Duration.ofMillis(400L)).most(30))
-                .axes(Axes.HORIZONTAL).views("screens/HOME@island").columns(2).tried();
+        public final Scrolling island = Scrolling
+                .of(Area.ofFrame(0.0, 0.123, 1.0, 0.826),
+                        Scroll.drag(Order.WEST, 360, Duration.ofMillis(400L)).most(30))
+                .axes(Axes.HORIZONTAL).views("screens/HOME@island").columns(8).tried();
         @Override
         public Setup setup() {
             return Setup

@@ -896,7 +896,6 @@ public final class Screens {
     public static final World WORLD = new World();
 
     public static final class Stage extends Screen {
-        public final Button stageDownloadReward = Button.of(Pictures.STAGE_DOWNLOAD_REWARD).occasional();
         public final Button stageBoar = Button.of(Pictures.STAGE_BOAR);
         public final Button stageOreNode = Button.of(Pictures.STAGE_ORE_NODE).tried().occasional();
         public final Button stageWoodNode = Button.of(Pictures.STAGE_WOOD_NODE).tried().occasional();
@@ -1256,7 +1255,6 @@ public final class Screens {
         public final Button navLockedLeft = Button.of(Pictures.NAV_LOCKED_LEFT).locked(Pictures.NAV_LOCKED_LEFT);
         public final Button navLockedRight = Button.of(Pictures.NAV_LOCKED_RIGHT).locked(Pictures.NAV_LOCKED_RIGHT);
         public final Button homeSideIcon = Button.of(Pictures.HOME_SIDE_ICON).tried();
-        public final Button stageDownloadReward = Button.of(Pictures.STAGE_DOWNLOAD_REWARD).occasional();
         public final Mark navHomeSelected = Mark.of(Pictures.NAV_HOME_SELECTED);
         public final Readout gems = Readout.text(Area.of(Pictures.GEM_ICON, 1.125, 0.071, 2.0, 0.905)).into(Progress::gems)
                 .staleAfter(Duration.ofMillis(3600000L));
@@ -1376,9 +1374,9 @@ public final class Screens {
             return Setup
                     .named("Resource download")
                     .back(Screens.RESOURCE_DOWNLOAD.resourceDownloadClaim)
-                    .takes(Duration.ofMillis(3700L))
                     .shot("screens/STAGE_DOWNLOAD_REWARD.png")
-                    .from(Screens.HOME.stageDownloadReward);
+                    .takes(Duration.ofMillis(3700L))
+                    .from(Groups.ISLAND_HUD.downloadReward);
         }
     }
 

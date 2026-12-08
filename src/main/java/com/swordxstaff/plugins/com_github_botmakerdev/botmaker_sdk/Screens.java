@@ -841,7 +841,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Skills")
-                    .back(Groups.UPGRADE_FRAME.close)
                     .notes("""
                             Skill loadout: eight skill slots around the hero (four each side), loadout pages with arrows and a pencil to rename.
                             Tabs Technique, Charm, Shard, an All box; the bottom bar has Skill and Goals.

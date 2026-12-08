@@ -1280,8 +1280,8 @@ public final class Screens {
 
     public static final class Enhance extends Screen {
         public final Button enhanceDo = Button.of(Pictures.ENHANCE_DO).tried();
-        public final Button enhanceResonance = Button.of(Pictures.ENHANCE_RESONANCE);
-        public final Button enhanceTabGoals = Button.of(Pictures.ENHANCE_TAB_GOALS);
+        public final Button enhanceResonance = Button.of(Pictures.ENHANCE_RESONANCE).free();
+        public final Button enhanceTabGoals = Button.of(Pictures.ENHANCE_TAB_GOALS).free();
         public final Mark enhanceGearTitle = Mark.of(Pictures.ENHANCE_GEAR_TITLE);
 
         @Override
@@ -1298,8 +1298,8 @@ public final class Screens {
     public static final Enhance ENHANCE = new Enhance();
 
     public static final class EnhancementGoals extends Screen {
-        public final Button goalIncomplete = Button.of(Pictures.GOAL_INCOMPLETE).tried();
-        public final Button enhanceTabEnhance = Button.of(Pictures.ENHANCE_TAB_ENHANCE).leaving();
+        public final Button goalIncomplete = Button.of(Pictures.GOAL_INCOMPLETE).free().tried();
+        public final Button enhanceTabEnhance = Button.of(Pictures.ENHANCE_TAB_ENHANCE).free().leaving();
         public final Mark enhancementGoalsTitle = Mark.of(Pictures.ENHANCEMENT_GOALS_TITLE);
 
         @Override
@@ -1316,8 +1316,8 @@ public final class Screens {
     public static final EnhancementGoals ENHANCEMENT_GOALS = new EnhancementGoals();
 
     public static final class Resonance extends Screen {
-        public final Button resonanceStatistics = Button.of(Pictures.RESONANCE_STATISTICS);
-        public final Button resonanceRowIcon = Button.of(Pictures.RESONANCE_ROW_ICON).tried();
+        public final Button resonanceStatistics = Button.of(Pictures.RESONANCE_STATISTICS).free();
+        public final Button resonanceRowIcon = Button.of(Pictures.RESONANCE_ROW_ICON).free().tried();
         public final Mark gearResonanceTitle = Mark.of(Pictures.GEAR_RESONANCE_TITLE);
 
         @Override
@@ -1334,11 +1334,11 @@ public final class Screens {
     public static final Resonance RESONANCE = new Resonance();
 
     public static final class SkillGoals extends Screen {
-        public final Button skillGoalsTabQuality = Button.of(Pictures.SKILL_GOALS_TAB_QUALITY).tried()
-                .looks(List.of(Look.of(Pictures.SKILL_GOALS_QUALITY_SELECTED, State.SELECTED)));
-        public final Button goalsTabSkill = Button.of(Pictures.GOALS_TAB_SKILL).marking();
-        public final Button skillGoalsLevel = Button.of(Pictures.SKILL_GOALS_LEVEL).tried()
-                .looks(List.of(Look.of(Pictures.SKILL_GOALS_TAB_LEVEL, State.SELECTED)));
+        public final Button skillGoalsTabQuality = Button.of(Pictures.SKILL_GOALS_TAB_QUALITY)
+                .looks(List.of(Look.of(Pictures.SKILL_GOALS_QUALITY_SELECTED, State.SELECTED))).free().tried();
+        public final Button goalsTabSkill = Button.of(Pictures.GOALS_TAB_SKILL).marking().free();
+        public final Button skillGoalsLevel = Button.of(Pictures.SKILL_GOALS_LEVEL).looks(List.of(Look.of(Pictures.SKILL_GOALS_TAB_LEVEL, State.SELECTED)))
+                .free().tried();
 
         @Override
         public Setup setup() {
@@ -1364,7 +1364,7 @@ public final class Screens {
 
     public static final class ResourceDownload extends Screen {
         public final Mark resourceDownloadTitle = Mark.of(Pictures.RESOURCE_DOWNLOAD_TITLE);
-        public final Button resourceDownloadClaim = Button.of(Pictures.RESOURCE_DOWNLOAD_CLAIM);
+        public final Button resourceDownloadClaim = Button.of(Pictures.RESOURCE_DOWNLOAD_CLAIM).free();
 
         @Override
         public Setup setup() {
@@ -1381,7 +1381,7 @@ public final class Screens {
 
     public static final class SelfServiceQuery extends Screen {
         public final Mark selfServiceTitle = Mark.of(Pictures.SELF_SERVICE_TITLE);
-        public final Button selfServiceClose = Button.of(Pictures.SELF_SERVICE_CLOSE);
+        public final Button selfServiceClose = Button.of(Pictures.SELF_SERVICE_CLOSE).free();
 
         @Override
         public Setup setup() {
@@ -1423,8 +1423,8 @@ public final class Screens {
 
     public static final class WorldChest extends Screen {
         public final Mark explorationGoalsTitle = Mark.of(Pictures.EXPLORATION_GOALS_TITLE);
-        public final Button explorationProgressTab = Button.of(Pictures.EXPLORATION_PROGRESS_TAB).tried();
-        public final Button explorationExploreTab = Button.of(Pictures.EXPLORATION_EXPLORE_TAB);
+        public final Button explorationProgressTab = Button.of(Pictures.EXPLORATION_PROGRESS_TAB).free().tried();
+        public final Button explorationExploreTab = Button.of(Pictures.EXPLORATION_EXPLORE_TAB).free();
 
         @Override
         public Setup setup() {
@@ -1442,7 +1442,7 @@ public final class Screens {
 
     public static final class DestinyExploration extends Screen {
         public final Mark destinyExplorationTitle = Mark.of(Pictures.DESTINY_EXPLORATION_TITLE);
-        public final Button destinyProgressTab = Button.of(Pictures.DESTINY_PROGRESS_TAB).tried();
+        public final Button destinyProgressTab = Button.of(Pictures.DESTINY_PROGRESS_TAB).free().tried();
 
         @Override
         public Setup setup() {
@@ -1459,7 +1459,7 @@ public final class Screens {
 
     public static final class RankAdvancement extends Screen {
         public final Mark rankAdvancementTitle = Mark.of(Pictures.RANK_ADVANCEMENT_TITLE);
-        public final Button rankTabGoals = Button.of(Pictures.RANK_TAB_GOALS);
+        public final Button rankTabGoals = Button.of(Pictures.RANK_TAB_GOALS).free();
 
         @Override
         public Setup setup() {
@@ -1482,8 +1482,8 @@ public final class Screens {
 
     public static final class RankGoals extends Screen {
         public final Mark rankGoalsTabRank = Mark.of(Pictures.RANK_GOALS_TAB_RANK);
-        public final Button rankGoalsTabPower = Button.of(Pictures.RANK_GOALS_TAB_POWER).tried();
-        public final Button rankGoalsTabRank2 = Button.of(Pictures.RANK_GOALS_TAB_RANK);
+        public final Button rankGoalsTabPower = Button.of(Pictures.RANK_GOALS_TAB_POWER).free().tried();
+        public final Button rankGoalsTabRank2 = Button.of(Pictures.RANK_GOALS_TAB_RANK).free();
 
         @Override
         public Setup setup() {
@@ -1506,10 +1506,10 @@ public final class Screens {
 
     public static final class Dish extends Screen {
         public final Mark dishTitle = Mark.of(Pictures.DISH_TITLE);
-        public final Button dishTypeFilter = Button.of(Pictures.DISH_TYPE_FILTER).tried();
+        public final Button dishTypeFilter = Button.of(Pictures.DISH_TYPE_FILTER).free().tried();
         public final Button dishAutoSelect = Button.of(Pictures.DISH_AUTO_SELECT).tried();
         public final Button dishUse = Button.of(Pictures.DISH_USE).tried();
-        public final Button dishOutside = Button.beside(Pictures.DISH_TITLE, 0.0, 25.0);
+        public final Button dishOutside = Button.beside(Pictures.DISH_TITLE, 0.0, 25.0).free();
 
         @Override
         public Setup setup() {
@@ -1556,7 +1556,7 @@ public final class Screens {
 
     public static final class VisageDetails extends Screen {
         public final Mark visageBodyTypesLabel = Mark.of(Pictures.VISAGE_BODY_TYPES_LABEL);
-        public final Button visageOutside = Button.beside(Pictures.VISAGE_BODY_TYPES_LABEL, 0.0, 15.0);
+        public final Button visageOutside = Button.beside(Pictures.VISAGE_BODY_TYPES_LABEL, 0.0, 15.0).free();
 
         @Override
         public Setup setup() {
@@ -1578,7 +1578,7 @@ public final class Screens {
 
     public static final class ResonanceStatistics extends Screen {
         public final Mark resonanceBoostTitle = Mark.of(Pictures.RESONANCE_BOOST_TITLE);
-        public final Button resonanceBoostOutside = Button.beside(Pictures.RESONANCE_BOOST_TITLE, 0.0, 31.0);
+        public final Button resonanceBoostOutside = Button.beside(Pictures.RESONANCE_BOOST_TITLE, 0.0, 31.0).free();
 
         @Override
         public Setup setup() {
@@ -1601,8 +1601,8 @@ public final class Screens {
 
     public static final class RollaInfo extends Screen {
         public final Mark rollaInfoCoin = Mark.of(Pictures.ROLLA_INFO_COIN);
-        public final Button itemSourceGo = Button.of(Pictures.ITEM_SOURCE_GO);
-        public final Button rollaInfoOutside = Button.beside(Pictures.ROLLA_INFO_COIN, 0.0, 5.0);
+        public final Button itemSourceGo = Button.of(Pictures.ITEM_SOURCE_GO).free();
+        public final Button rollaInfoOutside = Button.beside(Pictures.ROLLA_INFO_COIN, 0.0, 5.0).free();
 
         @Override
         public Setup setup() {
@@ -1619,7 +1619,7 @@ public final class Screens {
 
     public static final class StaminaInfo extends Screen {
         public final Mark staminaInfoBolt = Mark.of(Pictures.STAMINA_INFO_BOLT);
-        public final Button staminaInfoOutside = Button.beside(Pictures.STAMINA_INFO_BOLT, 0.0, 5.0);
+        public final Button staminaInfoOutside = Button.beside(Pictures.STAMINA_INFO_BOLT, 0.0, 5.0).free();
 
         @Override
         public Setup setup() {

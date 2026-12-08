@@ -1287,7 +1287,8 @@ public final class Screens {
                     .selected(Groups.NAV_BAR.home)
                     .shot("screens/HOME.png")
                     .takes(Duration.ofMillis(4900L))
-                    .has(List.of(Groups.NAV_BAR));
+                    .has(List.of(Groups.NAV_BAR))
+                    .from(Groups.NAV_BAR.home);
         }
     }
 

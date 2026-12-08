@@ -62,6 +62,7 @@ public final class Groups {
         public final Button packageIcon = Button.of(Pictures.STAGE_PACKAGE);
         public final Button questTracker = Button.of(Pictures.STAGE_QUEST_TRACKER);
         public final Button downloadReward = Button.of(Pictures.STAGE_DOWNLOAD_REWARD).occasional();
+        public final Button energy = Button.of(Pictures.ENERGY_ICON);
 
         @Override
         public GroupSetup setup() {

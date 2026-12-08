@@ -1264,7 +1264,6 @@ public final class Screens {
                 .staleAfter(Duration.ofMillis(3600000L));
         public final Button homeGate = Button.of(Pictures.HOME_GATE).tried();
         public final Button rollaIcon = Button.of(Pictures.ROLLA_ICON);
-        public final Button energyIcon = Button.of(Pictures.ENERGY_ICON);
         public final Button houseStorageChest = Button.of(Pictures.HOUSE_STORAGE_CHEST).free();
         public final Button housePackageCard = Button.of(Pictures.HOUSE_PACKAGE_CARD).free();
         @Override
@@ -1628,9 +1627,9 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Stamina info")
-                    .takes(Duration.ofMillis(8100L))
                     .shot("screens/ENERGY_ICON.png")
-                    .from(Screens.HOME.energyIcon);
+                    .takes(Duration.ofMillis(8100L))
+                    .from(Groups.ISLAND_HUD.energy);
         }
     }
 

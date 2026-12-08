@@ -37,7 +37,7 @@ public final class Groups {
     public static final ConfirmDialog CONFIRM_DIALOG = new ConfirmDialog();
 
     public static final class Back extends Group {
-        public final Button close = Button.of(Pictures.EXPLORATION_BACK);
+        public final Button close = Button.of(Pictures.EXPLORATION_BACK).free();
 
         @Override
         public GroupSetup setup() {
@@ -48,7 +48,7 @@ public final class Groups {
     public static final Back BACK = new Back();
 
     public static final class TopBar extends Group {
-        public final Button avatar = Button.beside(Pictures.TOP_POWER_ICON, -2.66, -1.35);
+        public final Button avatar = Button.beside(Pictures.TOP_POWER_ICON, -2.66, -1.35).free();
 
         @Override
         public GroupSetup setup() {
@@ -59,11 +59,11 @@ public final class Groups {
     public static final TopBar TOP_BAR = new TopBar();
 
     public static final class IslandHud extends Group {
-        public final Button packageIcon = Button.of(Pictures.STAGE_PACKAGE);
-        public final Button questTracker = Button.of(Pictures.STAGE_QUEST_TRACKER);
-        public final Button downloadReward = Button.of(Pictures.STAGE_DOWNLOAD_REWARD).occasional();
-        public final Button energy = Button.of(Pictures.ENERGY_ICON);
-        public final Button rolla = Button.of(Pictures.ROLLA_ICON);
+        public final Button packageIcon = Button.of(Pictures.STAGE_PACKAGE).free();
+        public final Button questTracker = Button.of(Pictures.STAGE_QUEST_TRACKER).free();
+        public final Button downloadReward = Button.of(Pictures.STAGE_DOWNLOAD_REWARD).free().occasional();
+        public final Button energy = Button.of(Pictures.ENERGY_ICON).free();
+        public final Button rolla = Button.of(Pictures.ROLLA_ICON).free();
 
         @Override
         public GroupSetup setup() {

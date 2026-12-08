@@ -909,6 +909,7 @@ public final class Screens {
         public final Mark stageQuestIcon = Mark.of(Pictures.STAGE_QUEST_ICON);
         public final Button topPowerIcon = Button.of(Pictures.TOP_POWER_ICON).tried();
         public final Button topAvatarSpot = Button.beside(Pictures.TOP_POWER_ICON, -2.66, -1.35);
+        public final Mark navHomeSelected = Mark.of(Pictures.NAV_HOME_SELECTED).absent();
         @Override
         public Setup setup() {
             return Setup

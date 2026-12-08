@@ -59,6 +59,8 @@ public final class Groups {
     public static final ConfirmDialog CONFIRM_DIALOG = new ConfirmDialog();
 
     public static final class Back extends Group {
+        public final Button close = Button.of(Pictures.EXPLORATION_BACK);
+
         @Override
         public GroupSetup setup() {
             return GroupSetup.named("Back");

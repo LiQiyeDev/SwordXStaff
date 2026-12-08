@@ -1457,7 +1457,6 @@ public final class Screens {
 
     public static final class WorldChest extends Screen {
         public final Mark explorationGoalsTitle = Mark.of(Pictures.EXPLORATION_GOALS_TITLE);
-        public final Button explorationBack = Button.of(Pictures.EXPLORATION_BACK);
         public final Button explorationProgressTab = Button.of(Pictures.EXPLORATION_PROGRESS_TAB).tried();
         public final Button explorationExploreTab = Button.of(Pictures.EXPLORATION_EXPLORE_TAB);
 
@@ -1465,9 +1464,10 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("World chest")
-                    .back(Screens.WORLD_CHEST.explorationBack)
-                    .takes(Duration.ofMillis(3800L))
+                    .back(Groups.BACK.close)
                     .shot("screens/WORLD_CHEST.png")
+                    .takes(Duration.ofMillis(3800L))
+                    .has(List.of(Groups.BACK))
                     .from(Screens.WORLD.worldChest);
         }
     }
@@ -1476,15 +1476,15 @@ public final class Screens {
 
     public static final class DestinyExploration extends Screen {
         public final Mark destinyExplorationTitle = Mark.of(Pictures.DESTINY_EXPLORATION_TITLE);
-        public final Button explorationBack = Button.of(Pictures.EXPLORATION_BACK);
         public final Button destinyProgressTab = Button.of(Pictures.DESTINY_PROGRESS_TAB).tried();
 
         @Override
         public Setup setup() {
             return Setup
                     .named("Destiny exploration")
-                    .back(Screens.DESTINY_EXPLORATION.explorationBack)
+                    .back(Groups.BACK.close)
                     .shot("screens/DESTINY_EXPLORATION.png")
+                    .has(List.of(Groups.BACK))
                     .from(Screens.WORLD_CHEST.explorationExploreTab);
         }
     }

@@ -137,7 +137,7 @@ public final class Screens {
                     .popup()
                     .reached(Reached.SURVEYED)
                     .shot("screens/NOTICE.png")
-                    .has(List.of(Groups.NOTICE_FRAME, Groups.BACK));
+                    .has(List.of(Groups.BACK));
         }
     }
 

@@ -962,7 +962,7 @@ public final class Screens {
                     .reached(Reached.SURVEYED)
                     .shot("screens/BATTLE.png")
                     .takes(Duration.ofMillis(4500L))
-                    .has(List.of(Groups.NOTICE_FRAME, Groups.BACK))
+                    .has(List.of(Groups.BACK))
                     .from(Screens.STAGE.stageBoar);
         }
     }

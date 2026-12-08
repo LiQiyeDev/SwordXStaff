@@ -951,7 +951,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Battle")
-                    .back(Groups.NOTICE_FRAME.close)
                     .notes("""
                             The pre-fight view, reached by tapping an enemy on Stage (through the loading wallpaper).
                             Shows Round 0/15, the enemy above, the hero below, Start Battle, the camera and lock buttons, and Loadout 1 with its skill slots.

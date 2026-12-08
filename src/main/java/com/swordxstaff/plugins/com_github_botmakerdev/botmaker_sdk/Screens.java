@@ -30,8 +30,8 @@ import com.botmaker.sdk.api.screens.TextField;
 public final class Screens {
     public static final class Consent extends Screen {
         public final Mark consentTitleText = Mark.of(Pictures.CONSENT_TITLE_TEXT);
-        public final Button consentUserAgreement = Button.of(Pictures.CONSENT_USER_AGREEMENT);
-        public final Button consentPrivacyPolicy = Button.of(Pictures.CONSENT_PRIVACY_POLICY);
+        public final Button consentUserAgreement = Button.of(Pictures.CONSENT_USER_AGREEMENT).free();
+        public final Button consentPrivacyPolicy = Button.of(Pictures.CONSENT_PRIVACY_POLICY).free();
         public final Button consentCancel = Button.of(Pictures.CONSENT_CANCEL).never("Declines the agreement and quits the game");
         public final Button consentConfirm = Button.of(Pictures.CONSENT_CONFIRM).free();
 
@@ -65,7 +65,7 @@ public final class Screens {
     public static final TutorialDialogue TUTORIAL_DIALOGUE = new TutorialDialogue();
 
     public static final class PrivacyPolicy extends Screen {
-        public final Button policyBackArrow = Button.of(Pictures.POLICY_BACK_ARROW);
+        public final Button policyBackArrow = Button.of(Pictures.POLICY_BACK_ARROW).free();
         public final Mark boltrayPageLogo = Mark.of(Pictures.BOLTRAY_PAGE_LOGO);
         public final Mark boltrayGamesPrivacyPolicy = Mark.of(Elements.BOLTRAY_GAMES_PRIVACY_POLICY);
 
@@ -84,7 +84,7 @@ public final class Screens {
     public static final PrivacyPolicy PRIVACY_POLICY = new PrivacyPolicy();
 
     public static final class UserAgreement extends Screen {
-        public final Button policyBackArrow = Button.of(Pictures.POLICY_BACK_ARROW);
+        public final Button policyBackArrow = Button.of(Pictures.POLICY_BACK_ARROW).free();
         public final Mark boltrayGamesLicenseAgreement = Mark.of(Elements.BOLTRAY_GAMES_LICENSE_AGREEMENT);
 
         @Override
@@ -118,14 +118,14 @@ public final class Screens {
     public static final StartupLoading STARTUP_LOADING = new StartupLoading();
 
     public static final class Notice extends Screen {
-        public final Button noticeTabSystem = Button.of(Pictures.NOTICE_TAB_SYSTEM).tried();
-        public final Button noticeTabNews = Button.of(Pictures.NOTICE_TAB_NEWS).tried();
+        public final Button noticeTabSystem = Button.of(Pictures.NOTICE_TAB_SYSTEM).free().tried();
+        public final Button noticeTabNews = Button.of(Pictures.NOTICE_TAB_NEWS).free().tried();
         public final Button noticeHideToday = Button.of(Pictures.NOTICE_HIDE_TODAY).tried();
-        public final Button noticeItem1 = Button.of(Pictures.NOTICE_ITEM_1).tried().occasional();
-        public final Button noticeItem2 = Button.of(Pictures.NOTICE_ITEM_2).tried().occasional();
-        public final Button noticeItem3 = Button.of(Pictures.NOTICE_ITEM_3).tried().occasional();
-        public final Button noticeItem4 = Button.of(Pictures.NOTICE_ITEM_4).tried().occasional();
-        public final Button noticeTabNotice = Button.of(Pictures.NOTICE_TAB_NOTICE).tried();
+        public final Button noticeItem1 = Button.of(Pictures.NOTICE_ITEM_1).free().occasional().tried();
+        public final Button noticeItem2 = Button.of(Pictures.NOTICE_ITEM_2).free().occasional().tried();
+        public final Button noticeItem3 = Button.of(Pictures.NOTICE_ITEM_3).free().occasional().tried();
+        public final Button noticeItem4 = Button.of(Pictures.NOTICE_ITEM_4).free().occasional().tried();
+        public final Button noticeTabNotice = Button.of(Pictures.NOTICE_TAB_NOTICE).free().tried();
         public final Mark noticeTitle = Mark.of(Pictures.NOTICE_TITLE);
 
         @Override
@@ -144,20 +144,20 @@ public final class Screens {
     public static final Notice NOTICE = new Notice();
 
     public static final class Title extends Screen {
-        public final Button titleTapToPlay = Button.of(Pictures.TITLE_TAP_TO_PLAY);
-        public final Button titleServers = Button.of(Pictures.TITLE_SERVERS);
-        public final Button titleSettings = Button.of(Pictures.TITLE_SETTINGS);
-        public final Button titleFollowUs = Button.of(Pictures.TITLE_FOLLOW_US);
-        public final Button titleCustomerService = Button.of(Pictures.TITLE_CUSTOMER_SERVICE);
-        public final Button titleNotice = Button.of(Pictures.TITLE_NOTICE).tried();
-        public final Button titleUserCenter = Button.of(Pictures.TITLE_USER_CENTER).marking();
+        public final Button titleTapToPlay = Button.of(Pictures.TITLE_TAP_TO_PLAY).free();
+        public final Button titleServers = Button.of(Pictures.TITLE_SERVERS).free();
+        public final Button titleSettings = Button.of(Pictures.TITLE_SETTINGS).free();
+        public final Button titleFollowUs = Button.of(Pictures.TITLE_FOLLOW_US).free();
+        public final Button titleCustomerService = Button.of(Pictures.TITLE_CUSTOMER_SERVICE).free();
+        public final Button titleNotice = Button.of(Pictures.TITLE_NOTICE).free().tried();
+        public final Button titleUserCenter = Button.of(Pictures.TITLE_USER_CENTER).marking().free();
         public final Button titleSubmitLogs = Button
                 .of(Pictures.TITLE_SUBMIT_LOGS)
                 .never("Sends logs to the game's maker; no bot use");
         public final Button titleRepairClient = Button
                 .of(Pictures.TITLE_REPAIR_CLIENT)
                 .never("Can re-download the game's files; only for a broken install");
-        public final Hotkey keyEsc = Hotkey.of(Key.ESCAPE);
+        public final Hotkey keyEsc = Hotkey.of(Key.ESCAPE).free();
 
         @Override
         public Setup setup() {
@@ -174,16 +174,15 @@ public final class Screens {
     public static final Title TITLE = new Title();
 
     public static final class Servers extends Screen {
-        public final Button serversRowSelected = Button.of(Pictures.SERVERS_ROW_SELECTED);
+        public final Button serversRowSelected = Button.of(Pictures.SERVERS_ROW_SELECTED).free();
         public final Button serversRowOther = Button
                 .of(Pictures.SERVERS_ROW_OTHER)
                 .never(
                         "Picking another server moves the account to a new start; the run stays on the one the game chose");
-        public final Button serversTabAvailable = Button.of(Pictures.SERVERS_TAB_AVAILABLE).tried();
-        public final Button serversTabCharacters = Button.of(Pictures.SERVERS_TAB_CHARACTERS).tried();
-        public final TextField serversSearch = TextField.of(Pictures.SERVERS_SEARCH).tried().clearing().submitting()
-                .types(Texts.CLOUDWOLD);
-        public final Button serversSearchGo = Button.of(Pictures.SERVERS_SEARCH_GO).tried();
+        public final Button serversTabAvailable = Button.of(Pictures.SERVERS_TAB_AVAILABLE).free().tried();
+        public final Button serversTabCharacters = Button.of(Pictures.SERVERS_TAB_CHARACTERS).free().tried();
+        public final TextField serversSearch = TextField.of(Pictures.SERVERS_SEARCH).clearing().free().submitting().tried().types(Texts.CLOUDWOLD);
+        public final Button serversSearchGo = Button.of(Pictures.SERVERS_SEARCH_GO).free().tried();
         public final Mark serversTitle = Mark.of(Pictures.SERVERS_TITLE);
 
         @Override
@@ -209,18 +208,18 @@ public final class Screens {
     public static final Servers SERVERS = new Servers();
 
     public static final class Settings extends Screen {
-        public final Button settingsTabSound = Button.of(Pictures.SETTINGS_TAB_SOUND).tried();
-        public final Button settingsTabOther = Button.of(Pictures.SETTINGS_TAB_OTHER).tried();
+        public final Button settingsTabSound = Button.of(Pictures.SETTINGS_TAB_SOUND).free().tried();
+        public final Button settingsTabOther = Button.of(Pictures.SETTINGS_TAB_OTHER).free().tried();
         public final Button settingsTextLanguage = Button
                 .of(Pictures.SETTINGS_TEXT_LANGUAGE)
                 .never("Stays English: the bot reads the game's words");
         public final Button settingsToggleServerChannel = Button
                 .of(Pictures.SETTINGS_TOGGLE_SERVER_CHANNEL)
                 .never("Only hides chat channels on Home; no bot use, left as the game sets it");
-        public final Button settingsTabGame = Button.of(Pictures.SETTINGS_TAB_GAME).tried();
-        public final Button settingsTabGraphics = Button.of(Pictures.SETTINGS_TAB_GRAPHICS).tried().occasional();
+        public final Button settingsTabGame = Button.of(Pictures.SETTINGS_TAB_GAME).free().tried();
+        public final Button settingsTabGraphics = Button.of(Pictures.SETTINGS_TAB_GRAPHICS).free().occasional().tried();
         public final Mark settingsTitle = Mark.of(Pictures.SETTINGS_TITLE);
-        public final Button settingsOutside = Button.beside(Pictures.SETTINGS_TITLE, 0.0, 24.5);
+        public final Button settingsOutside = Button.beside(Pictures.SETTINGS_TITLE, 0.0, 24.5).free();
 
         @Override
         public Setup setup() {
@@ -256,7 +255,7 @@ public final class Screens {
                 .never("Outside link, leaves the game");
         public final Button communityX = Button.of(Pictures.COMMUNITY_X).never("Outside link, leaves the game");
         public final Mark communityTitle = Mark.of(Pictures.COMMUNITY_TITLE);
-        public final Button communityOutside = Button.beside(Pictures.COMMUNITY_TITLE, 0.0, 16.5);
+        public final Button communityOutside = Button.beside(Pictures.COMMUNITY_TITLE, 0.0, 16.5).free();
 
         @Override
         public Setup setup() {
@@ -276,7 +275,7 @@ public final class Screens {
     public static final OfficialCommunity OFFICIAL_COMMUNITY = new OfficialCommunity();
 
     public static final class CustomerService extends Screen {
-        public final Button supportBack = Button.of(Pictures.SUPPORT_BACK);
+        public final Button supportBack = Button.of(Pictures.SUPPORT_BACK).free();
         public final Mark supportAvatar = Mark.of(Pictures.SUPPORT_AVATAR);
 
         @Override
@@ -300,7 +299,7 @@ public final class Screens {
                 .of(Elements.LINK_ACCOUNT)
                 .never("Binds the guest account to an outside account; the user's call");
         public final Button unlink = Button.of(Elements.UNLINK).never("Changes the account's login; the user's call");
-        public final Button userCenterClose = Button.of(Pictures.USER_CENTER_CLOSE);
+        public final Button userCenterClose = Button.of(Pictures.USER_CENTER_CLOSE).free();
         public final Button contactSupport = Button.of(Elements.CONTACT_SUPPORT).tried();
         public final Button termsAndConditions = Button.of(Elements.TERMS_AND_CONDITIONS).tried();
         public final Button manageCookies = Button.of(Elements.MANAGE_COOKIES).tried();

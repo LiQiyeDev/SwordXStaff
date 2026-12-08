@@ -896,7 +896,6 @@ public final class Screens {
     public static final World WORLD = new World();
 
     public static final class Stage extends Screen {
-        public final Button stagePackage = Button.of(Pictures.STAGE_PACKAGE);
         public final Button stageDownloadReward = Button.of(Pictures.STAGE_DOWNLOAD_REWARD).occasional();
         public final Button stageBoar = Button.of(Pictures.STAGE_BOAR);
         public final Button stageOreNode = Button.of(Pictures.STAGE_ORE_NODE).tried().occasional();
@@ -932,7 +931,7 @@ public final class Screens {
                                     "stage_plant_monster — monsters animate; cut from leaves, weak; needs a still part or several looks"))
                     .reached(Reached.SURVEYED)
                     .shot("screens/STAGE.png")
-                    .has(List.of(Groups.BACK, Groups.TOP_BAR))
+                    .has(List.of(Groups.BACK, Groups.TOP_BAR, Groups.ISLAND_HUD))
                     .after(Screens.SCENE_LOADING);
         }
     }
@@ -1113,11 +1112,10 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Stage package")
-                    .alsoFrom(List.of(Way.of(Screens.HOME.stagePackage)))
                     .shot("screens/STAGE_PACKAGE.png")
                     .takes(Duration.ofMillis(6600L))
                     .has(List.of(Groups.BACK))
-                    .from(Screens.STAGE.stagePackage);
+                    .from(Groups.ISLAND_HUD.packageIcon);
         }
     }
 
@@ -1260,7 +1258,6 @@ public final class Screens {
         public final Button navLockedLeft = Button.of(Pictures.NAV_LOCKED_LEFT).locked(Pictures.NAV_LOCKED_LEFT);
         public final Button navLockedRight = Button.of(Pictures.NAV_LOCKED_RIGHT).locked(Pictures.NAV_LOCKED_RIGHT);
         public final Button stageQuestTracker = Button.of(Pictures.STAGE_QUEST_TRACKER);
-        public final Button stagePackage = Button.of(Pictures.STAGE_PACKAGE);
         public final Button homeSideIcon = Button.of(Pictures.HOME_SIDE_ICON).tried();
         public final Button stageDownloadReward = Button.of(Pictures.STAGE_DOWNLOAD_REWARD).occasional();
         public final Mark navHomeSelected = Mark.of(Pictures.NAV_HOME_SELECTED);
@@ -1282,7 +1279,7 @@ public final class Screens {
                     .selected(Groups.NAV_BAR.home)
                     .shot("screens/HOME.png")
                     .takes(Duration.ofMillis(4900L))
-                    .has(List.of(Groups.NAV_BAR, Groups.TOP_BAR))
+                    .has(List.of(Groups.NAV_BAR, Groups.TOP_BAR, Groups.ISLAND_HUD))
                     .from(Groups.NAV_BAR.home);
         }
     }

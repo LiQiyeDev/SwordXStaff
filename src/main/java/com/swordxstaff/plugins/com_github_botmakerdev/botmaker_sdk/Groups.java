@@ -59,6 +59,8 @@ public final class Groups {
     public static final TopBar TOP_BAR = new TopBar();
 
     public static final class IslandHud extends Group {
+        public final Button packageIcon = Button.of(Pictures.STAGE_PACKAGE);
+
         @Override
         public GroupSetup setup() {
             return GroupSetup.named("Island HUD");

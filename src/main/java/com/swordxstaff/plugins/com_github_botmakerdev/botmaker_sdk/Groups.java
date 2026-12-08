@@ -58,6 +58,15 @@ public final class Groups {
 
     public static final TopBar TOP_BAR = new TopBar();
 
+    public static final class IslandHud extends Group {
+        @Override
+        public GroupSetup setup() {
+            return GroupSetup.named("Island HUD");
+        }
+    }
+
+    public static final IslandHud ISLAND_HUD = new IslandHud();
+
     private Groups() {
     }
 }

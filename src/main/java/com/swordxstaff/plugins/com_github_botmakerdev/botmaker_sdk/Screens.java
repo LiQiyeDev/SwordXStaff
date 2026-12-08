@@ -733,7 +733,7 @@ public final class Screens {
                     .reached(Reached.SURVEYED)
                     .shot("screens/STORAGE_CHEST.png")
                     .takes(Duration.ofMillis(12100L))
-                    .has(List.of(Groups.UPGRADE_FRAME))
+                    .has(List.of(Groups.UPGRADE_FRAME, Groups.BACK))
                     .from(Screens.HOUSE.houseStorageChest);
         }
     }

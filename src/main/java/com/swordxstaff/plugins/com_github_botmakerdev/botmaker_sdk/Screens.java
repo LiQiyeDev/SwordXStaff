@@ -132,7 +132,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Notice")
-                    .back(Groups.NOTICE_FRAME.close)
                     .notes(
                             "Opens by itself after startup loading. Only news: no rewards, no bot work. Tabs Notice, System, News; each lists changing articles, so items come and go. Don't show again today hides it for the day. News holds outside links (Discord, X, Facebook, YouTube), not clicked.")
                     .popup()

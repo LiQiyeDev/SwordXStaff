@@ -1347,7 +1347,7 @@ public final class Screens {
                     .back(Groups.NOTICE_FRAME.close)
                     .shot("screens/RESONANCE.png")
                     .takes(Duration.ofMillis(2700L))
-                    .has(List.of(Groups.NOTICE_FRAME))
+                    .has(List.of(Groups.NOTICE_FRAME, Groups.BACK))
                     .from(Screens.ENHANCE.enhanceResonance);
         }
     }

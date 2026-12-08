@@ -1308,7 +1308,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Enhance")
-                    .back(Groups.NOTICE_FRAME.close)
                     .shot("screens/ENHANCE.png")
                     .takes(Duration.ofMillis(7100L))
                     .has(List.of(Groups.NOTICE_FRAME, Groups.BACK))

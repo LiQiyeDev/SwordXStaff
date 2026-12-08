@@ -13,9 +13,9 @@ import com.botmaker.sdk.api.screens.Button;
 @SdkValue(SdkValue.Id.GROUPS)
 public final class Groups {
     public static final class NavBar extends Group {
-        public final Button home = Button.of(Pictures.NAV_HOME).tried();
-        public final Button portal = Button.of(Pictures.NAV_PORTAL);
-        public final Button character = Button.of(Pictures.NAV_CHARACTER);
+        public final Button home = Button.of(Pictures.NAV_HOME).free().tried();
+        public final Button portal = Button.of(Pictures.NAV_PORTAL).free();
+        public final Button character = Button.of(Pictures.NAV_CHARACTER).free();
 
         @Override
         public GroupSetup setup() {
@@ -26,7 +26,7 @@ public final class Groups {
     public static final NavBar NAV_BAR = new NavBar();
 
     public static final class ConfirmDialog extends Group {
-        public final Button cancel = Button.of(Pictures.RESET_CONFIRM_CANCEL).tried();
+        public final Button cancel = Button.of(Pictures.RESET_CONFIRM_CANCEL).free().tried();
 
         @Override
         public GroupSetup setup() {

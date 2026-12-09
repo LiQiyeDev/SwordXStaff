@@ -1992,6 +1992,7 @@ public final class Screens {
         public final Button linkAccountClose = Button.of(Pictures.LINK_ACCOUNT_CLOSE).free();
         public final Button linkFacebookIcon = Button.of(Pictures.LINK_FACEBOOK_ICON).never("Links the account to Facebook; no Facebook account for this game");
         public final Button linkGoogleIcon = Button.of(Pictures.LINK_GOOGLE_ICON).free().tried();
+        public final Button linkGoogle = Button.beside(Pictures.LINK_GOOGLE_ICON, 8.7, 0.0);
 
         @Override
         public Setup setup() {

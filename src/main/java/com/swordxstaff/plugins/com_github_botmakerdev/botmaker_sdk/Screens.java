@@ -1791,6 +1791,8 @@ public final class Screens {
         public final Mark itemInfoOwned = Mark.of(Pictures.ITEM_INFO_OWNED);
         public final Mark itemInfoSource = Mark.of(Pictures.ITEM_INFO_SOURCE);
         public final Mark destinyFruitApple = Mark.of(Pictures.DESTINY_FRUIT_APPLE).absent();
+        public final Mark staminaInfoBolt = Mark.of(Pictures.STAMINA_INFO_BOLT).absent();
+        public final Mark rollaInfoCoin = Mark.of(Pictures.ROLLA_INFO_COIN).absent();
 
         @Override
         public Setup setup() {

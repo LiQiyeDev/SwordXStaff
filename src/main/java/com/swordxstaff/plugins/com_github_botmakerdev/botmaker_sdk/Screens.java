@@ -1674,7 +1674,7 @@ public final class Screens {
 
     public static final GameUpdated GAME_UPDATED = new GameUpdated();
 
-    public static final class StorageTabGear extends Screen {
+    public static final class StorageGear extends Screen {
         public final Mark storageGearTitle = Mark.of(Pictures.STORAGE_GEAR_TITLE);
         public final Mark storageTabGearSelected = Mark.of(Pictures.STORAGE_TAB_GEAR_SELECTED);
         public final Button storageTabBagIdle = Button.of(Pictures.STORAGE_TAB_BAG_IDLE).unlike(List.of(Pictures.STORAGE_TAB_GEM, Pictures.STORAGE_TAB_POT))
@@ -1683,14 +1683,14 @@ public final class Screens {
         @Override
         public Setup setup() {
             return Setup
-                    .named("Storage tab gear")
+                    .named("Storage gear")
                     .shot("screens/STORAGE_TAB_GEAR.png")
                     .takes(Duration.ofMillis(4800L))
                     .from(Screens.STORAGE_CHEST.storageTabGear);
         }
     }
 
-    public static final StorageTabGear STORAGE_TAB_GEAR = new StorageTabGear();
+    public static final StorageGear STORAGE_GEAR = new StorageGear();
 
     private Screens() {
     }

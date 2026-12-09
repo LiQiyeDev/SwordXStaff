@@ -1285,6 +1285,7 @@ public final class Screens {
             return Setup
                     .named("Home")
                     .selected(Groups.NAV_BAR.home)
+                    .alsoFrom(List.of(Way.of(Screens.STAMINA_INFO.staminaInfoOutside)))
                     .shot("screens/HOME.png")
                     .takes(Duration.ofMillis(4900L))
                     .has(List.of(Groups.NAV_BAR, Groups.TOP_BAR, Groups.ISLAND_HUD))

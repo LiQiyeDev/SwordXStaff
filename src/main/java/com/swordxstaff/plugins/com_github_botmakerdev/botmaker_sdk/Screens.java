@@ -24,6 +24,8 @@ import com.botmaker.sdk.api.screens.Scrolling;
 import com.botmaker.sdk.api.screens.Scroll;
 import com.botmaker.sdk.api.screens.Axes;
 import com.botmaker.sdk.api.screens.Inside;
+import com.botmaker.sdk.api.screens.Do;
+import com.swordxstaff.calls.Bots;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -1995,6 +1997,8 @@ public final class Screens {
         public final Button linkGoogleIcon = Button.of(Pictures.LINK_GOOGLE_ICON).free().tried();
         public final Button linkGoogle = Button.beside(Pictures.LINK_GOOGLE_ICON, 8.7, 0.0).free().tried();
         public final Readout googleBound = Readout.text(Area.of(Pictures.LINK_GOOGLE_ICON, 6.949, 0.128, 4.231, 0.769)).into(Progress::googleBound);
+        public final Do linkGoogleAccount = Do.press(linkGoogle).serves(Goals.GOOGLE_LINKED)
+                .then(Bots.GOOGLE_CHOOSE_ACCOUNT);
 
         @Override
         public Setup setup() {

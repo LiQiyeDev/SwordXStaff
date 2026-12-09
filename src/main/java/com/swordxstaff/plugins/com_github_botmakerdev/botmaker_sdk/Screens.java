@@ -1697,6 +1697,7 @@ public final class Screens {
                     .named("Storage gem")
                     .shot("screens/STORAGE_GEM.png")
                     .tab()
+                    .has(List.of(Groups.STORAGE_TABS))
                     .from(Groups.STORAGE_TABS.storageTabGem);
         }
     }

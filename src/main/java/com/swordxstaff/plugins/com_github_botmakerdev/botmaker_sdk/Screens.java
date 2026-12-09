@@ -70,7 +70,6 @@ public final class Screens {
 
     public static final class PrivacyPolicy extends Screen {
         public final Button policyBackArrow = Button.of(Pictures.POLICY_BACK_ARROW).free();
-        public final Mark boltrayGamesPrivacyPolicy = Mark.of(Elements.BOLTRAY_GAMES_PRIVACY_POLICY);
         public final Mark privacyPolicyHeader = Mark.of(Pictures.PRIVACY_POLICY_HEADER);
 
         @Override

@@ -137,6 +137,7 @@ public final class Groups {
         public final Button chatTabPrivate = Button.of(Pictures.CHAT_TAB_PRIVATE).free();
         public final Button chatTabServer = Button.of(Pictures.CHAT_TAB_SERVER).free();
         public final Button chatTabPrivateSelected = Button.of(Pictures.CHAT_TAB_PRIVATE_SELECTED);
+        public final Button chatTabServerSelected = Button.of(Pictures.CHAT_TAB_SERVER_SELECTED);
 
         @Override
         public GroupSetup setup() {

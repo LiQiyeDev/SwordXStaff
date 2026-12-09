@@ -1695,6 +1695,15 @@ public final class Screens {
 
     public static final StorageGear STORAGE_GEAR = new StorageGear();
 
+    public static final class StorageGem extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("Storage gem").from(Screens.STORAGE_CHEST.storageTabGem);
+        }
+    }
+
+    public static final StorageGem STORAGE_GEM = new StorageGem();
+
     private Screens() {
     }
 }

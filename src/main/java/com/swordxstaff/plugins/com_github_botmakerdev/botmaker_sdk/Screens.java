@@ -1883,6 +1883,7 @@ public final class Screens {
                     .named("Private Chat")
                     .shot("screens/PRIVATE_CHAT.png")
                     .takes(Duration.ofMillis(5200L))
+                    .has(List.of(Groups.CHAT_BAR))
                     .from(Screens.CHAT.chatTabPrivate);
         }
     }

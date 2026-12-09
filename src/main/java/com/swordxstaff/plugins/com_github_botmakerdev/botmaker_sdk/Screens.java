@@ -344,7 +344,7 @@ public final class Screens {
         public final Button ucSubscriptionEmailIcon = Button.of(Pictures.UC_SUBSCRIPTION_EMAIL_ICON).free();
         public final Button ucSwitchButton = Button.of(Pictures.UC_SWITCH_BUTTON)
                 .never("Switches the guest account; the game warns in-game progress is lost, the user's call");
-        public final Readout gameId = Readout.text(Area.of(Pictures.UC_PAGE_LOGO, -0.643, 2.185, 2.286, 0.338));
+        public final Readout gameId = Readout.text(Area.of(Pictures.UC_PAGE_LOGO, -0.643, 2.185, 2.286, 0.338)).into(Progress::gameId);
 
         @Override
         public Setup setup() {

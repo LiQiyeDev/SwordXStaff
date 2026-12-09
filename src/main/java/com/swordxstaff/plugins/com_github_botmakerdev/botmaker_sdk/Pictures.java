@@ -473,6 +473,12 @@ public final class Pictures {
             .at(new Rect(695, 1790, 90, 80));
     public static final ImageTemplate STORAGE_TAB_POT = new ImageTemplate("images/storage_tab_pot.png")
             .at(new Rect(895, 1790, 90, 80));
+    public static final ImageTemplate STORAGE_GEAR_TITLE = new ImageTemplate("images/storage_gear_title.png")
+            .at(new Rect(50, 52, 120, 62));
+    public static final ImageTemplate STORAGE_TAB_GEAR_SELECTED = new ImageTemplate(
+            "images/storage_tab_gear_selected.png").at(new Rect(437, 1778, 208, 100));
+    public static final ImageTemplate STORAGE_TAB_BAG_IDLE = new ImageTemplate("images/storage_tab_bag_idle.png")
+            .at(new Rect(290, 1790, 90, 80));
     private Pictures() {
     }
 }

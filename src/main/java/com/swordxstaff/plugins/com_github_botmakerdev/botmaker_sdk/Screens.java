@@ -1675,6 +1675,10 @@ public final class Screens {
     public static final GameUpdated GAME_UPDATED = new GameUpdated();
 
     public static final class StorageTabGear extends Screen {
+        public final Mark storageGearTitle = Mark.of(Pictures.STORAGE_GEAR_TITLE);
+        public final Mark storageTabGearSelected = Mark.of(Pictures.STORAGE_TAB_GEAR_SELECTED);
+        public final Button storageTabBagIdle = Button.of(Pictures.STORAGE_TAB_BAG_IDLE).free();
+
         @Override
         public Setup setup() {
             return Setup

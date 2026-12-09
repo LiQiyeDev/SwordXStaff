@@ -1624,7 +1624,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Rolla info")
-                    .alsoFrom(List.of(Way.of(Screens.CART.cartoutside)))
                     .back(Screens.ROLLA_INFO.rollaInfoOutside)
                     .shot("screens/ROLLA_ICON.png")
                     .takes(Duration.ofMillis(6400L))

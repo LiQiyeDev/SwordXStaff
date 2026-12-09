@@ -1725,7 +1725,7 @@ public final class Screens {
 
     public static final class StorageGear extends Screen {
         public final Mark storageGearTitle = Mark.of(Pictures.STORAGE_GEAR_TITLE);
-        public final Mark storageTabGearSelected = Mark.of(Pictures.STORAGE_TAB_GEAR_SELECTED);
+        public final Mark storageTabGemSelected = Mark.of(Pictures.STORAGE_TAB_GEM_SELECTED).absent();
         @Override
         public Setup setup() {
             return Setup

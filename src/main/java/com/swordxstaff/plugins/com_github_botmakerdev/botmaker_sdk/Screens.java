@@ -1294,7 +1294,6 @@ public final class Screens {
                         Inside.of(Pictures.HOUSE_PACKAGE_CARD, 0.33, 0.45, 0.34, 0.04).column(6).row(0)));
         public final Button homeTreasureCart = Button.of(Pictures.HOME_TREASURE_CART).free().occasional().tried();
         public final Button homeChat = Button.beside(Pictures.NAV_HOME_SELECTED, 0.0, -1.8);
-        public final Button homeChat2 = Button.beside(Pictures.NAV_HOME_SELECTED, 3.0, -1.8).tried();
         @Override
         public Setup setup() {
             return Setup

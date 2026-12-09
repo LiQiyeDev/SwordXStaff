@@ -1674,6 +1674,19 @@ public final class Screens {
 
     public static final GameUpdated GAME_UPDATED = new GameUpdated();
 
+    public static final class StorageTabGear extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup
+                    .named("Storage tab gear")
+                    .shot("screens/STORAGE_TAB_GEAR.png")
+                    .takes(Duration.ofMillis(4800L))
+                    .from(Screens.STORAGE_CHEST.storageTabGear);
+        }
+    }
+
+    public static final StorageTabGear STORAGE_TAB_GEAR = new StorageTabGear();
+
     private Screens() {
     }
 }

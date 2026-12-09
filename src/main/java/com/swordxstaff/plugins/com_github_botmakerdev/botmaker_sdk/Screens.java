@@ -1864,7 +1864,16 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Chat")
+                    .allCut()
                     .back(Groups.CHAT_BAR.chatClose)
+                    .notes("""
+                            Server Chat, opened from Home's chat strip (homeChat2: the [Server] tag at a line's start). The chat reopens on the tab used last, so Home's way in may land on Private Chat.
+                            Message rows: players' lines; an underlined <name> in a line is a link that opens Travel confirm (travel to another island), so the bot never presses message text. Rows and their @ buttons are not cut.
+                            Bottom bar (Groups.CHAT_BAR, shared with Private Chat): close chevron (way back), message field, emoji, +, Send. Posting is never done by the bot.
+                            Gear top left opens Settings (Game tab, Social Settings: which channels show on Home's chat).
+                            Spends nothing, earns nothing.\
+                            """)
+                    .reached(Reached.SURVEYED)
                     .shot("screens/CHAT.png")
                     .takes(Duration.ofMillis(8100L))
                     .has(List.of(Groups.CHAT_BAR))

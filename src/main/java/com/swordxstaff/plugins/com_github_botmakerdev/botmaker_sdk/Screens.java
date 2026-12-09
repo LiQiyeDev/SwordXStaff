@@ -1790,7 +1790,7 @@ public final class Screens {
     public static final class ItemInfo extends Screen {
         public final Mark itemInfoOwned = Mark.of(Pictures.ITEM_INFO_OWNED);
         public final Mark itemInfoSource = Mark.of(Pictures.ITEM_INFO_SOURCE);
-        public final Button itemInfoOutside = Button.beside(Pictures.ITEM_INFO_OWNED, 2.79, 20.8);
+        public final Button itemInfoOutside = Button.beside(Pictures.ITEM_INFO_OWNED, 2.79, 20.8).free();
         public final Button itemSourceShop = Button.of(Pictures.ITEM_SOURCE_SHOP).free().locked(Pictures.DESTINY_FRUIT_SOURCE_LOCK);
         public final Button destinyFruitSourceCommission = Button.of(Pictures.DESTINY_FRUIT_SOURCE_COMMISSION).free().locked(Pictures.DESTINY_FRUIT_SOURCE_LOCK);
 

@@ -487,6 +487,8 @@ public final class Pictures {
             .at(new Rect(50, 52, 120, 62));
     public static final ImageTemplate STORAGE_TAB_POT_SELECTED = new ImageTemplate(
             "images/storage_tab_pot_selected.png").at(new Rect(842, 1778, 210, 100));
+    public static final ImageTemplate WORLD_APPLE_ICON = new ImageTemplate("images/world_apple_icon.png")
+            .at(new Rect(716, 56, 46, 48));
     private Pictures() {
     }
 }

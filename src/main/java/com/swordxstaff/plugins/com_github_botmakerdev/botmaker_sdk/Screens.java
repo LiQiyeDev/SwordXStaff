@@ -888,6 +888,7 @@ public final class Screens {
         public final Button worldIslandOriginisle = Button.of(Pictures.WORLD_ISLAND_ORIGINISLE).free();
         public final Button worldChest = Button.of(Pictures.WORLD_CHEST).free();
         public final Mark worldTabSelected = Mark.of(Pictures.WORLD_TAB_SELECTED);
+        public final Button worldAppleIcon = Button.of(Pictures.WORLD_APPLE_ICON).free();
         @Override
         public Setup setup() {
             return Setup

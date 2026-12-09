@@ -541,6 +541,8 @@ public final class Pictures {
             .at(new Rect(18, 172, 84, 84));
     public static final ImageTemplate PRIVACY_POLICY_HEADER = new ImageTemplate("images/privacy_policy_header.png")
             .at(new Rect(195, 190, 690, 75));
+    public static final ImageTemplate USER_AGREEMENT_HEADER = new ImageTemplate("images/user_agreement_header.png")
+            .at(new Rect(100, 195, 800, 120));
     private Pictures() {
     }
 }

@@ -1891,6 +1891,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Private Chat")
+                    .selected(Groups.CHAT_BAR.chatTabPrivateSelected)
                     .allCut()
                     .notes("""
                             Private tab of Chat: "No chat messages." on 2026-12-09. Same bottom bar (Groups.CHAT_BAR). Its gear sits lower than Server Chat's (chat_settings_private) and opens Settings.

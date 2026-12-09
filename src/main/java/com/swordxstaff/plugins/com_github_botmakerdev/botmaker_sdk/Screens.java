@@ -1863,6 +1863,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Chat")
+                    .selected(Groups.CHAT_BAR.chatTabServerSelected)
                     .allCut()
                     .back(Groups.CHAT_BAR.chatClose)
                     .notes("""

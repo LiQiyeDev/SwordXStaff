@@ -643,7 +643,6 @@ public final class Screens {
                     .named("Cart")
                     .alsoFrom(List.of(Way.of(Screens.ROLLA_INFO.itemSourceGo)))
                     .back(Screens.CART.cartoutside)
-                    .backTo(Screens.ROLLA_INFO)
                     .notes("""
                             Cart: AFK resources pile up here. Rows: Rolla (+1000/h at Lv.1), Wood and Stone (+50/h each); Raw Ore and Battle Essence unlock at Lv. 3.
                             Tutorial: each row is unlocked free with its Unlock button, then Claim All gives what piled up (You received).

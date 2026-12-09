@@ -1461,6 +1461,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("World chest")
+                    .selected(Groups.EXPLORATION_TABS.explorationProgressTab)
                     .allCut()
                     .back(Groups.BACK.close)
                     .notes("""

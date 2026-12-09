@@ -1712,21 +1712,21 @@ public final class Screens {
 
     public static final StorageGem STORAGE_GEM = new StorageGem();
 
-    public static final class StoragePot extends Screen {
+    public static final class StorageDish extends Screen {
         public final Mark storageDishTitle = Mark.of(Pictures.STORAGE_DISH_TITLE);
         public final Mark storageTabPotSelected = Mark.of(Pictures.STORAGE_TAB_POT_SELECTED);
 
         @Override
         public Setup setup() {
             return Setup
-                    .named("Storage pot")
+                    .named("Storage dish")
                     .shot("screens/STORAGE_POT.png")
                     .takes(Duration.ofMillis(8300L))
                     .from(Screens.STORAGE_CHEST.storageTabPot);
         }
     }
 
-    public static final StoragePot STORAGE_POT = new StoragePot();
+    public static final StorageDish STORAGE_DISH = new StorageDish();
 
     private Screens() {
     }

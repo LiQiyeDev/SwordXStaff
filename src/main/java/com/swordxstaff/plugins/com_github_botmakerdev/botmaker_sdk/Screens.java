@@ -1863,12 +1863,11 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Chat")
-                    .alsoFrom(List.of(Way.of(Screens.HOME.homeChat2)))
                     .back(Groups.CHAT_BAR.chatClose)
                     .shot("screens/CHAT.png")
                     .takes(Duration.ofMillis(8100L))
                     .has(List.of(Groups.CHAT_BAR))
-                    .from(Screens.HOME.homeChat);
+                    .from(Screens.HOME.homeChat2);
         }
     }
 

@@ -1652,6 +1652,11 @@ public final class Screens {
         public final Mark rollaInfoCoin = Mark.of(Pictures.ROLLA_INFO_COIN);
         public final Button itemSourceGo = Button.of(Pictures.ITEM_SOURCE_GO).free();
         public final Button rollaInfoOutside = Button.beside(Pictures.ROLLA_INFO_COIN, 0.0, 5.0).free();
+        public final Button itemSourceGildedDepths = Button.of(Pictures.ITEM_SOURCE_GILDED_DEPTHS).free();
+        public final Button itemSourceGoldMining = Button.of(Pictures.ITEM_SOURCE_GOLD_MINING).free();
+        public final Button itemSourceShopRollaInfo = Button.of(Pictures.ITEM_SOURCE_SHOP_ROLLA_INFO);
+        public final Button destinyFruitSourceCommissionRollaInfo = Button
+                .of(Pictures.DESTINY_FRUIT_SOURCE_COMMISSION_ROLLA_INFO);
 
         @Override
         public Setup setup() {

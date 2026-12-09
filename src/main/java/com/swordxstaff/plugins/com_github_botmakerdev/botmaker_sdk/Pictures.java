@@ -509,6 +509,14 @@ public final class Pictures {
             "images/world_chest_goal_reward_scroll.png").at(new Rect(262, 536, 96, 92));
     public static final ImageTemplate EXPLORATION_EXPLORE_TAB_SELECTED = new ImageTemplate(
             "images/exploration_explore_tab_selected.png").at(new Rect(700, 1790, 290, 70));
+    public static final ImageTemplate ITEM_SOURCE_SHOP_ROLLA_INFO = new ImageTemplate(
+            "images/item_source_shop_rolla_info.png").at(new Rect(160, 1036, 760, 66));
+    public static final ImageTemplate DESTINY_FRUIT_SOURCE_COMMISSION_ROLLA_INFO = new ImageTemplate(
+            "images/destiny_fruit_source_commission_rolla_info.png").at(new Rect(160, 1297, 760, 66));
+    public static final ImageTemplate ITEM_SOURCE_GILDED_DEPTHS = new ImageTemplate(
+            "images/item_source_gilded_depths.png").at(new Rect(160, 1212, 760, 62));
+    public static final ImageTemplate ITEM_SOURCE_GOLD_MINING = new ImageTemplate("images/item_source_gold_mining.png")
+            .at(new Rect(160, 1384, 760, 62));
     private Pictures() {
     }
 }

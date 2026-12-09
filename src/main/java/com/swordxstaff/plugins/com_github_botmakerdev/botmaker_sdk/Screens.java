@@ -1957,10 +1957,16 @@ public final class Screens {
     public static final PrivateChat PRIVATE_CHAT = new PrivateChat();
 
     public static final class EmailSubscriptionCenter extends Screen {
+        public final Mark emailSubHeader = Mark.of(Pictures.EMAIL_SUB_HEADER);
+        public final Button emailSubClose = Button.of(Pictures.EMAIL_SUB_CLOSE).free();
+        public final Button emailSubField = Button.of(Pictures.EMAIL_SUB_FIELD).never("Subscribes an email to the game's mail; the bot types no email");
+        public final Button emailSubSendCode = Button.of(Pictures.EMAIL_SUB_SEND_CODE).never("Sends a code to an email; the bot types no email");
+
         @Override
         public Setup setup() {
             return Setup
                     .named("Email Subscription Center")
+                    .back(Screens.EMAIL_SUBSCRIPTION_CENTER.emailSubClose)
                     .shot("screens/UC_SUBSCRIPTION_EMAIL_ICON.png")
                     .takes(Duration.ofMillis(26400L))
                     .from(Screens.USER_CENTER.ucSubscriptionEmailIcon);

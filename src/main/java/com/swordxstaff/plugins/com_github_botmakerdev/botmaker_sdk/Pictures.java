@@ -565,6 +565,14 @@ public final class Pictures {
             "images/uc_subscription_email_icon.png").at(new Rect(115, 1605, 70, 70));
     public static final ImageTemplate SUPPORT_HEADER_LOGO = new ImageTemplate("images/support_header_logo.png")
             .at(new Rect(490, 75, 95, 90));
+    public static final ImageTemplate EMAIL_SUB_HEADER = new ImageTemplate("images/email_sub_header.png")
+            .at(new Rect(160, 75, 420, 48));
+    public static final ImageTemplate EMAIL_SUB_CLOSE = new ImageTemplate("images/email_sub_close.png")
+            .at(new Rect(900, 1820, 85, 80));
+    public static final ImageTemplate EMAIL_SUB_FIELD = new ImageTemplate("images/email_sub_field.png")
+            .at(new Rect(90, 1615, 900, 85));
+    public static final ImageTemplate EMAIL_SUB_SEND_CODE = new ImageTemplate("images/email_sub_send_code.png")
+            .at(new Rect(735, 1745, 255, 60));
     private Pictures() {
     }
 }

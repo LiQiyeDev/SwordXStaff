@@ -2041,10 +2041,16 @@ public final class Screens {
     public static final SwitchReminder SWITCH_REMINDER = new SwitchReminder();
 
     public static final class SwitchAccount extends Screen {
+        public final Mark switchAccountLogo = Mark.of(Pictures.SWITCH_ACCOUNT_LOGO);
+        public final Button switchAccountClose = Button.of(Pictures.SWITCH_ACCOUNT_CLOSE).free();
+        public final Button switchAccountFacebook = Button.of(Pictures.SWITCH_ACCOUNT_FACEBOOK).never("no Facebook account for this game");
+        public final Button switchAccountGoogle = Button.of(Pictures.SWITCH_ACCOUNT_GOOGLE).free();
+
         @Override
         public Setup setup() {
             return Setup
                     .named("Switch Account")
+                    .back(Screens.SWITCH_ACCOUNT.switchAccountClose)
                     .shot("screens/SWITCH_ACCOUNT.png")
                     .takes(Duration.ofMillis(8000L))
                     .from(Screens.SWITCH_REMINDER.switchReminderConfirm);

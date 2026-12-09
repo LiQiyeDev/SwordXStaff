@@ -1685,7 +1685,6 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Storage gear")
-                    .alsoFrom(List.of(Way.of(Screens.STORAGE_CHEST.storageTabGem)))
                     .back(Screens.STORAGE_GEAR.storageTabBagIdle)
                     .shot("screens/STORAGE_TAB_GEAR.png")
                     .tab()

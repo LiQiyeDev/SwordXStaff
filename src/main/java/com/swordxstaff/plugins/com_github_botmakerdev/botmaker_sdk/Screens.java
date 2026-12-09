@@ -1787,18 +1787,18 @@ public final class Screens {
 
     public static final DestinyFruit DESTINY_FRUIT = new DestinyFruit();
 
-    public static final class WorldChestGoalReward extends Screen {
+    public static final class ItemInfo extends Screen {
         @Override
         public Setup setup() {
             return Setup
-                    .named("World chest goal reward")
+                    .named("Item info")
                     .shot("screens/WORLD_CHEST_GOAL_REWARD.png")
                     .takes(Duration.ofMillis(5900L))
                     .from(Screens.WORLD_CHEST.worldChestGoalReward);
         }
     }
 
-    public static final WorldChestGoalReward WORLD_CHEST_GOAL_REWARD = new WorldChestGoalReward();
+    public static final ItemInfo ITEM_INFO = new ItemInfo();
 
     private Screens() {
     }

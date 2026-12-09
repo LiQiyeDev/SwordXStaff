@@ -1712,6 +1712,19 @@ public final class Screens {
 
     public static final StorageGem STORAGE_GEM = new StorageGem();
 
+    public static final class StoragePot extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup
+                    .named("Storage pot")
+                    .shot("screens/STORAGE_POT.png")
+                    .takes(Duration.ofMillis(8300L))
+                    .from(Screens.STORAGE_CHEST.storageTabPot);
+        }
+    }
+
+    public static final StoragePot STORAGE_POT = new StoragePot();
+
     private Screens() {
     }
 }

@@ -307,7 +307,7 @@ public final class Screens {
 
     public static final class CustomerService extends Screen {
         public final Button supportBack = Button.of(Pictures.SUPPORT_BACK).free();
-        public final Mark supportAvatar = Mark.of(Pictures.SUPPORT_AVATAR);
+        public final Mark supportHeaderLogo = Mark.of(Pictures.SUPPORT_HEADER_LOGO);
 
         @Override
         public Setup setup() {

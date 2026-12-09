@@ -563,6 +563,8 @@ public final class Pictures {
             .at(new Rect(115, 1462, 70, 70));
     public static final ImageTemplate UC_SUBSCRIPTION_EMAIL_ICON = new ImageTemplate(
             "images/uc_subscription_email_icon.png").at(new Rect(115, 1605, 70, 70));
+    public static final ImageTemplate SUPPORT_HEADER_LOGO = new ImageTemplate("images/support_header_logo.png")
+            .at(new Rect(490, 75, 95, 90));
     private Pictures() {
     }
 }

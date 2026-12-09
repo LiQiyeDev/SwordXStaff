@@ -721,6 +721,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Storage chest")
+                    .alsoFrom(List.of(Way.of(Screens.HOME.houseStorageChest)))
                     .notes("""
                             The bag ("Item"): what the AFK Cart gathered (Wood 50, Stone 50 after the tutorial claim). Currencies along the top: Rolla and two others at 0.
                             A Type filter at the top right; tabs along the bottom: bag, gear, gem, pot.

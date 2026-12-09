@@ -1700,6 +1700,12 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Storage gem")
+                    .allCut()
+                    .notes("""
+                            Storage chest's Gem tab: empty on 2026-12-09. Same bar and Type sort as the bag.
+                            Marker: storage_gem_title + its yellow pill; the title alone passes on Gear (0.89).\
+                            """)
+                    .reached(Reached.TRIED)
                     .shot("screens/STORAGE_GEM.png")
                     .tab()
                     .has(List.of(Groups.STORAGE_TABS))

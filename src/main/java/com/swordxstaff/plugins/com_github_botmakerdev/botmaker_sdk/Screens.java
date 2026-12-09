@@ -280,10 +280,12 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Official Community")
+                    .allCut()
                     .back(Screens.OFFICIAL_COMMUNITY.communityOutside)
                     .notes("""
                             Opened from Title. Links to the game's community pages; nothing to collect.
-                            No close button: a tap outside the panel closes it (communityOutside).\
+                            No close button: a tap outside the panel closes it (communityOutside).
+                            Discord, Facebook and X leave the game: never pressed.\
                             """)
                     .reached(Reached.SURVEYED)
                     .shot("screens/OFFICIAL_COMMUNITY.png")

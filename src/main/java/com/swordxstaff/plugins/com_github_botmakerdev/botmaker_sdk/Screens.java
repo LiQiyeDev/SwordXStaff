@@ -347,6 +347,7 @@ public final class Screens {
         public final Mark ltTvDialogTitle = Mark.of(Elements.LT_TV_DIALOG_TITLE);
         public final Mark subscriptionEmail = Mark.of(Elements.SUBSCRIPTION_EMAIL);
         public final Mark ucPageHeader = Mark.of(Pictures.UC_PAGE_HEADER);
+        public final Button ucLinkAccountIcon = Button.of(Pictures.UC_LINK_ACCOUNT_ICON).never("Binds the guest account to an outside account; the user's call");
 
         @Override
         public Setup setup() {

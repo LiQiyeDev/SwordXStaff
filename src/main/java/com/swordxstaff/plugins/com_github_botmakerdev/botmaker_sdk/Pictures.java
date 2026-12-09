@@ -547,6 +547,8 @@ public final class Pictures {
             .at(new Rect(560, 1052, 345, 72));
     public static final ImageTemplate UC_PAGE_HEADER = new ImageTemplate("images/uc_page_header.png")
             .at(new Rect(420, 30, 280, 70));
+    public static final ImageTemplate UC_LINK_ACCOUNT_ICON = new ImageTemplate("images/uc_link_account_icon.png")
+            .at(new Rect(115, 752, 70, 70));
     private Pictures() {
     }
 }

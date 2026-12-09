@@ -101,10 +101,14 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("User Agreement")
+                    .allCut()
                     .alsoFrom(List.of(Way.of(Screens.CONSENT.consentUserAgreement)))
                     .back(Screens.USER_AGREEMENT.policyBackArrow)
-                    .notes("Legal page, no bot work. Back arrow returns to Consent; first tap on the link after returning from a page may do nothing.")
-                    .owes(List.of("marker — the text marker also matches Consent's shot (tree holds covered views)"))
+                    .notes("""
+                            Legal page, no bot work. The back arrow (top left) returns to its opener (Menu user center, or Consent on a first start); the first tap on the link after returning from a page may do nothing.
+                            Its body scrolls legal text only; nothing in it to press.\
+                            """)
+                    .reached(Reached.SURVEYED)
                     .shot("screens/USER_AGREEMENT.png")
                     .takes(Duration.ofMillis(2000L))
                     .from(Screens.MENU_USER_CENTER.ucUserAgreement);

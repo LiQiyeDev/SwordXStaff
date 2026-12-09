@@ -229,7 +229,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Settings")
-                    .alsoFrom(List.of(Way.of(Screens.STAGE_PACKAGE.menuSettings)))
+                    .alsoFrom(List.of(Way.of(Screens.STAGE_PACKAGE.menuSettings), Way.of(Screens.CHAT.chatSettings)))
                     .back(Screens.SETTINGS.settingsOutside)
                     .notes("""
                             Opened from Title's Settings (tabs Game, Sound, Other) or, in game, from Stage's menu (tabs Game, Graphics, Sound, Other).
@@ -240,10 +240,10 @@ public final class Screens {
                             Other: Vibration, Network Boost, Auto-Download Resources (Off, Wi-Fi Only, Cellular Data & Wi-Fi).
                             The game's own language setting is here, separate from Android's.\
                             """)
-                    .reached(Reached.SURVEYED)
                     .owes(List.of("graphics options: not cut; never changed by the bot"))
-                    .takes(Duration.ofMillis(4700L))
+                    .reached(Reached.SURVEYED)
                     .shot("screens/SETTINGS.png")
+                    .takes(Duration.ofMillis(4700L))
                     .from(Screens.TITLE.titleSettings);
         }
     }

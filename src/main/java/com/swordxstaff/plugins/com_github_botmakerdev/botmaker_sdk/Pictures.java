@@ -47,7 +47,7 @@ public final class Pictures {
     public static final ImageTemplate COMMUNITY_DISCORD = new ImageTemplate("images/community_discord.png").at(new Rect(222, 845, 164, 160));
     public static final ImageTemplate COMMUNITY_FACEBOOK = new ImageTemplate("images/community_facebook.png").at(new Rect(459, 845, 164, 160));
     public static final ImageTemplate COMMUNITY_X = new ImageTemplate("images/community_x.png").at(new Rect(694, 845, 164, 160));
-    public static final ImageTemplate SUPPORT_BACK = new ImageTemplate("images/support_back.png").at(new Rect(12, 10, 24, 30));
+    public static final ImageTemplate SUPPORT_BACK = new ImageTemplate("images/support_back.png").at(new Rect(25, 90, 55, 65));
     public static final ImageTemplate USER_CENTER_CLOSE = new ImageTemplate("images/user_center_close.png").at(new Rect(35, 30, 70, 70));
     public static final ImageTemplate SERVERS_TAB_AVAILABLE = new ImageTemplate("images/servers_tab_available.png")
             .at(new Rect(713, 347, 150, 46));

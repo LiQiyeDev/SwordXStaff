@@ -1805,12 +1805,17 @@ public final class Screens {
                     .alsoFrom(List.of(Way.of(Screens.WORLD_CHEST.worldChestGoalRewardScroll)))
                     .back(Screens.ITEM_INFO.itemInfoOutside)
                     .notes("""
-                            Generic item popup (seen for the Iron Hammer, a World chest goal reward): item name, kind, Owned count, use line, description, Source rows.
+                            Generic item popup (Iron Hammer, Auroral Badge seen; both World chest goal rewards): item name, kind, Owned count, use line, description, Source rows.
                             Iron Hammer: mines iron ore in the Realm's Ironvein Pit; breaks after one use. Owned 0 on 2026-12-09.
+                            Auroral Badge: 10 give a capsule from the Rare Aeonic Gacha. Owned 0 on 2026-12-09.
                             Source rows Shop Purchase and Commission are locked (padlock) on this account.
-                            Marked by the Owned and Source labels where they sit; Stamina info, Rolla info and Destiny Fruit are this same popup for their own item, told apart by their item picture.
-                            No close button: a tap below the panel (itemInfoOutside) closes it, back to the screen it opened over.\
+                            Stamina info, Rolla info and Destiny Fruit are this same popup for their own item, told apart by their item picture.
+                            No close button: a tap below the panel (itemInfoOutside) closes it, back to the screen it opened over.
+                            Not relit: which_screen proposed relit-item_info because the model found the moved Source label; do not learn it.\
                             """)
+                    .owes(List
+                            .of(
+                                    "marker: Source label moves with the description's length (y 1050 Iron Hammer, 958 Auroral Badge); Owned alone is refused by add_marker's check though Stamina info and Destiny Fruit now carry Owned in larger sets (more markers wins); needs that check fixed in the SDK or a still part of the panel"))
                     .reached(Reached.SURVEYED)
                     .shot("screens/WORLD_CHEST_GOAL_REWARD.png")
                     .takes(Duration.ofMillis(5900L))

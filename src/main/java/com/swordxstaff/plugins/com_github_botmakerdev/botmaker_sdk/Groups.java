@@ -99,6 +99,9 @@ public final class Groups {
     public static final StorageTabs STORAGE_TABS = new StorageTabs();
 
     public static final class ItemPopup extends Group {
+        public final Button destinyFruitSourceCommission = Button.of(Pictures.DESTINY_FRUIT_SOURCE_COMMISSION).free()
+                .locked(Pictures.DESTINY_FRUIT_SOURCE_LOCK);
+
         @Override
         public GroupSetup setup() {
             return GroupSetup.named("Item popup");

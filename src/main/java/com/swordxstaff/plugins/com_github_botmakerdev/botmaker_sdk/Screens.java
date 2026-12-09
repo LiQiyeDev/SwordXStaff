@@ -1775,7 +1775,6 @@ public final class Screens {
 
     public static final class DestinyFruit extends Screen {
         public final Mark destinyFruitApple = Mark.of(Pictures.DESTINY_FRUIT_APPLE);
-        public final Button destinyFruitSourceCommission = Button.of(Pictures.DESTINY_FRUIT_SOURCE_COMMISSION).free().locked(Pictures.DESTINY_FRUIT_SOURCE_LOCK);
         public final Button destinyFruitOutside = Button.beside(Pictures.DESTINY_FRUIT_APPLE, -1.09, 5.2);
         public final Mark itemInfoOwned = Mark.of(Pictures.ITEM_INFO_OWNED);
 
@@ -1794,6 +1793,7 @@ public final class Screens {
                     .reached(Reached.SURVEYED)
                     .shot("screens/APPLE_INFO.png")
                     .takes(Duration.ofMillis(5400L))
+                    .has(List.of(Groups.ITEM_POPUP))
                     .from(Screens.WORLD.worldAppleIcon);
         }
     }
@@ -1805,7 +1805,6 @@ public final class Screens {
         public final Mark itemInfoSource = Mark.of(Pictures.ITEM_INFO_SOURCE);
         public final Button itemInfoOutside = Button.beside(Pictures.ITEM_INFO_OWNED, 2.79, 20.8).free();
         public final Button itemSourceShop = Button.of(Pictures.ITEM_SOURCE_SHOP).free().locked(Pictures.DESTINY_FRUIT_SOURCE_LOCK);
-        public final Button destinyFruitSourceCommission = Button.of(Pictures.DESTINY_FRUIT_SOURCE_COMMISSION).free().locked(Pictures.DESTINY_FRUIT_SOURCE_LOCK);
         @Override
         public Setup setup() {
             return Setup
@@ -1828,6 +1827,7 @@ public final class Screens {
                     .reached(Reached.SURVEYED)
                     .shot("screens/WORLD_CHEST_GOAL_REWARD.png")
                     .takes(Duration.ofMillis(5900L))
+                    .has(List.of(Groups.ITEM_POPUP))
                     .from(Screens.WORLD_CHEST.worldChestGoalReward);
         }
     }

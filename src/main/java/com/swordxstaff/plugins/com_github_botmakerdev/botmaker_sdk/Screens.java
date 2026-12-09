@@ -1486,6 +1486,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Destiny exploration")
+                    .selected(Groups.EXPLORATION_TABS.explorationExploreTabSelected)
                     .back(Groups.BACK.close)
                     .shot("screens/DESTINY_EXPLORATION.png")
                     .tab()

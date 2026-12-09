@@ -489,6 +489,12 @@ public final class Pictures {
             "images/storage_tab_pot_selected.png").at(new Rect(842, 1778, 210, 100));
     public static final ImageTemplate WORLD_APPLE_ICON = new ImageTemplate("images/world_apple_icon.png")
             .at(new Rect(716, 56, 46, 48));
+    public static final ImageTemplate DESTINY_FRUIT_APPLE = new ImageTemplate("images/destiny_fruit_apple.png")
+            .at(new Rect(640, 560, 170, 200));
+    public static final ImageTemplate DESTINY_FRUIT_SOURCE_LOCK = new ImageTemplate(
+            "images/destiny_fruit_source_lock.png").at(new Rect(862, 1212, 36, 38));
+    public static final ImageTemplate DESTINY_FRUIT_SOURCE_COMMISSION = new ImageTemplate(
+            "images/destiny_fruit_source_commission.png").at(new Rect(160, 1198, 760, 66));
     private Pictures() {
     }
 }

@@ -1685,6 +1685,7 @@ public final class Screens {
             return Setup
                     .named("Storage gear")
                     .shot("screens/STORAGE_TAB_GEAR.png")
+                    .tab()
                     .takes(Duration.ofMillis(4800L))
                     .from(Screens.STORAGE_CHEST.storageTabGear);
         }

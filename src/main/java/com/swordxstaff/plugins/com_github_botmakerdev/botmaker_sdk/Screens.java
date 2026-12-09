@@ -1490,6 +1490,7 @@ public final class Screens {
                     .named("Destiny exploration")
                     .back(Groups.BACK.close)
                     .shot("screens/DESTINY_EXPLORATION.png")
+                    .tab()
                     .has(List.of(Groups.BACK, Groups.EXPLORATION_TABS))
                     .from(Groups.EXPLORATION_TABS.explorationExploreTab);
         }

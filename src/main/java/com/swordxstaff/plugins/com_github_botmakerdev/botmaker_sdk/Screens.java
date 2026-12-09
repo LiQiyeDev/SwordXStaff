@@ -331,9 +331,6 @@ public final class Screens {
 
     public static final class UserCenter extends Screen {
         public final Button userCenterClose = Button.of(Pictures.USER_CENTER_CLOSE).free();
-        public final Button deleteAccount = Button
-                .of(Elements.DELETE_ACCOUNT)
-                .never("Deletes the account for good; the user's call");
         public final Button switchInput = Button
                 .of(Elements.LT_LY_SWITCH_ACCOUNT)
                 .never("Switches the guest account; it warns the in-game progress is lost, the user's call");

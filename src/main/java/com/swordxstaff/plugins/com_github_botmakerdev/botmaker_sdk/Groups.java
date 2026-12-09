@@ -139,7 +139,7 @@ public final class Groups {
 
         @Override
         public GroupSetup setup() {
-            return GroupSetup.named("CHAT_BAR");
+            return GroupSetup.named("CHAT_BAR").back(Groups.CHAT_BAR.chatClose);
         }
     }
 

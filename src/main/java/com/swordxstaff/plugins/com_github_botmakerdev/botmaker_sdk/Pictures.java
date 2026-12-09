@@ -505,6 +505,8 @@ public final class Pictures {
             .at(new Rect(152, 1050, 102, 46));
     public static final ImageTemplate ITEM_SOURCE_SHOP = new ImageTemplate("images/item_source_shop.png")
             .at(new Rect(160, 1106, 760, 66));
+    public static final ImageTemplate WORLD_CHEST_GOAL_REWARD_SCROLL = new ImageTemplate(
+            "images/world_chest_goal_reward_scroll.png").at(new Rect(262, 536, 96, 92));
     private Pictures() {
     }
 }

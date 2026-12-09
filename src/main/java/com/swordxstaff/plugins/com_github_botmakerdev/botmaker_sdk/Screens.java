@@ -1999,6 +1999,16 @@ public final class Screens {
             return Setup
                     .named("Link Account")
                     .back(Screens.LINK_ACCOUNT.linkAccountClose)
+                    .notes("""
+                            A dialog over Menu user center (the User Center page closes): rows Facebook and Google, each with "Link Account ›" on the right; the X closes it.
+                            The row's icon does nothing; the "Link Account ›" text is the button (linkGoogle, a spot beside link_google_icon).
+                            Google uses Android's Credential Manager: with no Google account signed into Android it only toasts "[-101]No credentials available" and stays.
+                            Facebook never pressed: no Facebook account for this game.\
+                            """)
+                    .owes(List
+                            .of(
+                                    "linkGoogle with a Google account signed into Android: the credential sheet it raises is not mapped yet"))
+                    .reached(Reached.TRIED)
                     .shot("screens/LINK_ACCOUNT.png")
                     .takes(Duration.ofMillis(5600L))
                     .from(Screens.USER_CENTER.ucLinkAccountIcon);

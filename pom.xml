@@ -8,6 +8,7 @@
   <properties>
     <maven.compiler.release>25</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <botmaker.call.BOTMAKER_GOOGLE_SIGN_IN>com.github.BotMakerDev:botmaker-google-sign-in:0.1.0-SNAPSHOT</botmaker.call.BOTMAKER_GOOGLE_SIGN_IN>
   </properties>
   <dependencies>
     <dependency>

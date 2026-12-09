@@ -113,7 +113,13 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Startup loading")
+                    .allCut()
                     .loads(Duration.ofMillis(600000L))
+                    .notes("""
+                            A loading band: wallpaper, "Initializing resources..." and a progress bar; no input of its own.
+                            Title (or Game updated) follows it on its own; nothing to press while it loads.\
+                            """)
+                    .reached(Reached.SURVEYED)
                     .shot("screens/LOADING_PATCH.png")
                     .from(Screens.CONSENT.consentConfirm);
         }

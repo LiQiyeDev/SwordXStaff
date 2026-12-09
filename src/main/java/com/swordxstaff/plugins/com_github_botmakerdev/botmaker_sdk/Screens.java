@@ -1956,18 +1956,18 @@ public final class Screens {
 
     public static final PrivateChat PRIVATE_CHAT = new PrivateChat();
 
-    public static final class UcSubscriptionEmailIcon extends Screen {
+    public static final class EmailSubscriptionCenter extends Screen {
         @Override
         public Setup setup() {
             return Setup
-                    .named("Uc subscription email icon")
+                    .named("Email Subscription Center")
                     .shot("screens/UC_SUBSCRIPTION_EMAIL_ICON.png")
                     .takes(Duration.ofMillis(26400L))
                     .from(Screens.USER_CENTER.ucSubscriptionEmailIcon);
         }
     }
 
-    public static final UcSubscriptionEmailIcon UC_SUBSCRIPTION_EMAIL_ICON = new UcSubscriptionEmailIcon();
+    public static final EmailSubscriptionCenter EMAIL_SUBSCRIPTION_CENTER = new EmailSubscriptionCenter();
 
     private Screens() {
     }

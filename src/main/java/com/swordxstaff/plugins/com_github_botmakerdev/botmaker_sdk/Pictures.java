@@ -583,6 +583,14 @@ public final class Pictures {
             .at(new Rect(112, 900, 90, 90));
     public static final ImageTemplate LINK_GOOGLE_ICON = new ImageTemplate("images/link_google_icon.png")
             .at(new Rect(118, 1060, 78, 78));
+    public static final ImageTemplate SWITCH_REMINDER_TEXT = new ImageTemplate("images/switch_reminder_text.png")
+            .at(new Rect(149, 856, 782, 52));
+    public static final ImageTemplate SWITCH_REMINDER_CLOSE = new ImageTemplate("images/switch_reminder_close.png")
+            .at(new Rect(890, 676, 80, 80));
+    public static final ImageTemplate SWITCH_REMINDER_LINK_ACCOUNT = new ImageTemplate(
+            "images/switch_reminder_link_account.png").at(new Rect(149, 1068, 371, 116));
+    public static final ImageTemplate SWITCH_REMINDER_CONFIRM = new ImageTemplate("images/switch_reminder_confirm.png")
+            .at(new Rect(559, 1068, 372, 116));
     private Pictures() {
     }
 }

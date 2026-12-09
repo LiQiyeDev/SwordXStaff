@@ -2023,9 +2023,18 @@ public final class Screens {
     public static final LinkAccount LINK_ACCOUNT = new LinkAccount();
 
     public static final class SwitchReminder extends Screen {
+        public final Mark switchReminderText = Mark.of(Pictures.SWITCH_REMINDER_TEXT);
+        public final Button switchReminderClose = Button.of(Pictures.SWITCH_REMINDER_CLOSE).free();
+        public final Button switchReminderLinkAccount = Button.of(Pictures.SWITCH_REMINDER_LINK_ACCOUNT).free();
+        public final Button switchReminderConfirm = Button.of(Pictures.SWITCH_REMINDER_CONFIRM).free();
+
         @Override
         public Setup setup() {
-            return Setup.named("Switch Reminder").from(Screens.USER_CENTER.ucSwitchButton);
+            return Setup
+                    .named("Switch Reminder")
+                    .back(Screens.SWITCH_REMINDER.switchReminderClose)
+                    .shot("screens/SWITCH_REMINDER.png")
+                    .from(Screens.USER_CENTER.ucSwitchButton);
         }
     }
 

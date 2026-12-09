@@ -458,6 +458,8 @@ public final class Pictures {
             .at(new Rect(264, 1478, 262, 104));
     public static final ImageTemplate CONSENT_CONFIRM = new ImageTemplate("images/consent_confirm.png")
             .at(new Rect(556, 1478, 266, 104));
+    public static final ImageTemplate ITEM_TITLE = new ImageTemplate("images/item_title.png")
+            .at(new Rect(55, 55, 105, 50));
     private Pictures() {
     }
 }

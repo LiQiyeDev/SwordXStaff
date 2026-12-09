@@ -533,6 +533,10 @@ public final class Pictures {
             .at(new Rect(128, 1804, 540, 76));
     public static final ImageTemplate CHAT_SETTINGS = new ImageTemplate("images/chat_settings.png")
             .at(new Rect(33, 23, 84, 84));
+    public static final ImageTemplate CHAT_TAB_PRIVATE_SELECTED = new ImageTemplate(
+            "images/chat_tab_private_selected.png").at(new Rect(0, 1584, 140, 136));
+    public static final ImageTemplate CHAT_TAB_SERVER = new ImageTemplate("images/chat_tab_server.png")
+            .at(new Rect(44, 1426, 64, 64));
     private Pictures() {
     }
 }

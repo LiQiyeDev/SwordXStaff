@@ -1747,21 +1747,21 @@ public final class Screens {
 
     public static final StorageDish STORAGE_DISH = new StorageDish();
 
-    public static final class AppleInfo extends Screen {
+    public static final class DestinyFruit extends Screen {
         public final Mark destinyFruitApple = Mark.of(Pictures.DESTINY_FRUIT_APPLE);
         public final Button destinyFruitSourceCommission = Button.of(Pictures.DESTINY_FRUIT_SOURCE_COMMISSION).free();
 
         @Override
         public Setup setup() {
             return Setup
-                    .named("Apple info")
+                    .named("Destiny Fruit")
                     .shot("screens/APPLE_INFO.png")
                     .takes(Duration.ofMillis(5400L))
                     .from(Screens.WORLD.worldAppleIcon);
         }
     }
 
-    public static final AppleInfo APPLE_INFO = new AppleInfo();
+    public static final DestinyFruit DESTINY_FRUIT = new DestinyFruit();
 
     private Screens() {
     }

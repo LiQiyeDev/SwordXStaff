@@ -894,7 +894,7 @@ public final class Screens {
                     .named("World")
                     .shot("screens/NAV_PORTAL.png")
                     .takes(Duration.ofMillis(8600L))
-                    .has(List.of(Groups.NAV_BAR))
+                    .has(List.of(Groups.NAV_BAR, Groups.TOP_BAR))
                     .from(Groups.NAV_BAR.portal);
         }
     }

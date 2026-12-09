@@ -115,6 +115,7 @@ public final class Groups {
     public static final class ExplorationTabs extends Group {
         public final Button explorationExploreTab = Button.of(Pictures.EXPLORATION_EXPLORE_TAB).free();
         public final Button destinyProgressTab = Button.of(Pictures.DESTINY_PROGRESS_TAB).free().tried();
+        public final Button explorationExploreTabSelected = Button.of(Pictures.EXPLORATION_EXPLORE_TAB_SELECTED).free();
 
         @Override
         public GroupSetup setup() {

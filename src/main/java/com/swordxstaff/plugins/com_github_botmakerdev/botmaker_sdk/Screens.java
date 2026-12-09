@@ -1677,7 +1677,8 @@ public final class Screens {
     public static final class StorageTabGear extends Screen {
         public final Mark storageGearTitle = Mark.of(Pictures.STORAGE_GEAR_TITLE);
         public final Mark storageTabGearSelected = Mark.of(Pictures.STORAGE_TAB_GEAR_SELECTED);
-        public final Button storageTabBagIdle = Button.of(Pictures.STORAGE_TAB_BAG_IDLE).free();
+        public final Button storageTabBagIdle = Button.of(Pictures.STORAGE_TAB_BAG_IDLE).unlike(List.of(Pictures.STORAGE_TAB_GEM, Pictures.STORAGE_TAB_POT))
+                .free();
 
         @Override
         public Setup setup() {

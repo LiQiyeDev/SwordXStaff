@@ -1642,7 +1642,15 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Stamina info")
+                    .allCut()
                     .back(Screens.STAMINA_INFO.staminaInfoOutside)
+                    .notes("""
+                            Stamina popup from the Island HUD's energy: Owned (187/1.2K on 2026-12-09).
+                            Stamina is spent in Terrain Quest's Blessed Lands to mine ores and defeat monsters.
+                            Restores 5 per hour; passive recovery stops at 300; holds up to 1,200.
+                            No close button: a tap below the panel closes it (staminaInfoOutside), back to the screen it opened over.\
+                            """)
+                    .reached(Reached.SURVEYED)
                     .shot("screens/ENERGY_ICON.png")
                     .takes(Duration.ofMillis(8100L))
                     .from(Groups.ISLAND_HUD.energy);

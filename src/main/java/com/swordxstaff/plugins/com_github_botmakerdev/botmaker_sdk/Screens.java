@@ -1793,6 +1793,7 @@ public final class Screens {
         public final Mark destinyFruitApple = Mark.of(Pictures.DESTINY_FRUIT_APPLE).absent();
         public final Mark staminaInfoBolt = Mark.of(Pictures.STAMINA_INFO_BOLT).absent();
         public final Mark rollaInfoCoin = Mark.of(Pictures.ROLLA_INFO_COIN).absent();
+        public final Button itemInfoOutside = Button.beside(Pictures.ITEM_INFO_OWNED, 2.79, 20.8);
 
         @Override
         public Setup setup() {

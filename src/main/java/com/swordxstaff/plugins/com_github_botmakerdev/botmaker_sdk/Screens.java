@@ -1675,7 +1675,13 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Storage gear")
+                    .allCut()
                     .back(Groups.STORAGE_TABS.storageTabBagIdle)
+                    .notes("""
+                            Storage chest's Gear tab: spare gear (2026-12-09: one sword, +4). Same bar and Type sort as the bag.
+                            Marker: storage_gear_title + its yellow pill; the title alone also passes on Gem (0.89) and Resonance.\
+                            """)
+                    .reached(Reached.TRIED)
                     .shot("screens/STORAGE_TAB_GEAR.png")
                     .tab()
                     .takes(Duration.ofMillis(4800L))

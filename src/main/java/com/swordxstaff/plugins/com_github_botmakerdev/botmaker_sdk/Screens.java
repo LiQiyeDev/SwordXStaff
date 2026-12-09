@@ -1722,6 +1722,7 @@ public final class Screens {
             return Setup
                     .named("Storage dish")
                     .shot("screens/STORAGE_POT.png")
+                    .tab()
                     .takes(Duration.ofMillis(8300L))
                     .from(Screens.STORAGE_CHEST.storageTabPot);
         }

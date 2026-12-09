@@ -1456,8 +1456,8 @@ public final class Screens {
         public final Button explorationExploreTab = Button.of(Pictures.EXPLORATION_EXPLORE_TAB).free();
         public final Button worldChestGoalChest = Button.of(Pictures.WORLD_CHEST_GOAL_CHEST).free().info().tried();
         public final Button worldChestGoalReward = Button.of(Pictures.WORLD_CHEST_GOAL_REWARD).free().info();
-        public final Button worldChestGoalRewardScroll = Button.of(Pictures.WORLD_CHEST_GOAL_REWARD_SCROLL).free();
-        public final Button goalIncomplete = Button.of(Pictures.GOAL_INCOMPLETE);
+        public final Button worldChestGoalRewardScroll = Button.of(Pictures.WORLD_CHEST_GOAL_REWARD_SCROLL).free().info();
+        public final Button goalIncomplete = Button.of(Pictures.GOAL_INCOMPLETE).tried();
 
         @Override
         public Setup setup() {
@@ -1801,6 +1801,7 @@ public final class Screens {
             return Setup
                     .named("Item info")
                     .allCut()
+                    .alsoFrom(List.of(Way.of(Screens.WORLD_CHEST.worldChestGoalRewardScroll)))
                     .back(Screens.ITEM_INFO.itemInfoOutside)
                     .notes("""
                             Generic item popup (seen for the Iron Hammer, a World chest goal reward): item name, kind, Owned count, use line, description, Source rows.

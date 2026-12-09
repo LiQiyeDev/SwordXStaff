@@ -1799,6 +1799,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Item info")
+                    .back(Screens.ITEM_INFO.itemInfoOutside)
                     .shot("screens/WORLD_CHEST_GOAL_REWARD.png")
                     .takes(Duration.ofMillis(5900L))
                     .from(Screens.WORLD_CHEST.worldChestGoalReward);

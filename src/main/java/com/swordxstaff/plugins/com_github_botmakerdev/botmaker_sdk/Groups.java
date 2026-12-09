@@ -128,6 +128,15 @@ public final class Groups {
 
     public static final ExplorationTabs EXPLORATION_TABS = new ExplorationTabs();
 
+    public static final class ChatBar extends Group {
+        @Override
+        public GroupSetup setup() {
+            return GroupSetup.named("CHAT_BAR");
+        }
+    }
+
+    public static final ChatBar CHAT_BAR = new ChatBar();
+
     private Groups() {
     }
 }

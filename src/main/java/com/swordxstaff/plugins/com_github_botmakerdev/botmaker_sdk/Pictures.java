@@ -460,6 +460,8 @@ public final class Pictures {
             .at(new Rect(556, 1478, 266, 104));
     public static final ImageTemplate ITEM_TITLE = new ImageTemplate("images/item_title.png")
             .at(new Rect(55, 55, 105, 50));
+    public static final ImageTemplate PACKAGE_UNLOCKS_LV3 = new ImageTemplate("images/package_unlocks_lv3.png")
+            .at(new Rect(200, 868, 296, 44));
     private Pictures() {
     }
 }

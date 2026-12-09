@@ -1715,6 +1715,7 @@ public final class Screens {
                     .shot("screens/STORAGE_POT.png")
                     .tab()
                     .takes(Duration.ofMillis(8300L))
+                    .has(List.of(Groups.STORAGE_TABS))
                     .from(Groups.STORAGE_TABS.storageTabPot);
         }
     }

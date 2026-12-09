@@ -1642,6 +1642,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Stamina info")
+                    .back(Screens.STAMINA_INFO.staminaInfoOutside)
                     .shot("screens/ENERGY_ICON.png")
                     .takes(Duration.ofMillis(8100L))
                     .from(Groups.ISLAND_HUD.energy);

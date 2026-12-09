@@ -1280,7 +1280,7 @@ public final class Screens {
                         Inside.of(Pictures.HOUSE_STORAGE_CHEST, 0.28, 0.7, 0.13, 0.06).column(6).row(0),
                         Inside.of(Pictures.HOME_TREASURE_CART, 0.72, 0.68, 0.25, 0.09).column(2).row(0),
                         Inside.of(Pictures.HOUSE_PACKAGE_CARD, 0.33, 0.45, 0.34, 0.04).column(6).row(0)));
-        public final Button homeTreasureCart = Button.of(Pictures.HOME_TREASURE_CART).free().tried();
+        public final Button homeTreasureCart = Button.of(Pictures.HOME_TREASURE_CART).free().occasional().tried();
         @Override
         public Setup setup() {
             return Setup

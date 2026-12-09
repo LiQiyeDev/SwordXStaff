@@ -1660,19 +1660,6 @@ public final class Screens {
 
     public static final GameUpdated GAME_UPDATED = new GameUpdated();
 
-    public static final class HouseStorageChest extends Screen {
-        @Override
-        public Setup setup() {
-            return Setup
-                    .named("House storage chest")
-                    .shot("screens/HOUSE_STORAGE_CHEST.png")
-                    .takes(Duration.ofMillis(5000L))
-                    .from(Screens.HOME.houseStorageChest);
-        }
-    }
-
-    public static final HouseStorageChest HOUSE_STORAGE_CHEST = new HouseStorageChest();
-
     private Screens() {
     }
 }

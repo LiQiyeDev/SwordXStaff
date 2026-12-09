@@ -517,6 +517,22 @@ public final class Pictures {
             "images/item_source_gilded_depths.png").at(new Rect(160, 1212, 760, 62));
     public static final ImageTemplate ITEM_SOURCE_GOLD_MINING = new ImageTemplate("images/item_source_gold_mining.png")
             .at(new Rect(160, 1384, 760, 62));
+    public static final ImageTemplate CHAT_TAB_SERVER_SELECTED = new ImageTemplate(
+            "images/chat_tab_server_selected.png").at(new Rect(0, 1422, 140, 136));
+    public static final ImageTemplate CHAT_TAB_PRIVATE = new ImageTemplate("images/chat_tab_private.png")
+            .at(new Rect(30, 1585, 80, 75));
+    public static final ImageTemplate CHAT_CLOSE = new ImageTemplate("images/chat_close.png")
+            .at(new Rect(30, 1810, 70, 65));
+    public static final ImageTemplate CHAT_EMOJI = new ImageTemplate("images/chat_emoji.png")
+            .at(new Rect(680, 1798, 84, 84));
+    public static final ImageTemplate CHAT_PLUS = new ImageTemplate("images/chat_plus.png")
+            .at(new Rect(774, 1798, 84, 84));
+    public static final ImageTemplate CHAT_SEND = new ImageTemplate("images/chat_send.png")
+            .at(new Rect(868, 1798, 184, 88));
+    public static final ImageTemplate CHAT_MESSAGE_FIELD = new ImageTemplate("images/chat_message_field.png")
+            .at(new Rect(128, 1804, 540, 76));
+    public static final ImageTemplate CHAT_SETTINGS = new ImageTemplate("images/chat_settings.png")
+            .at(new Rect(33, 23, 84, 84));
     private Pictures() {
     }
 }

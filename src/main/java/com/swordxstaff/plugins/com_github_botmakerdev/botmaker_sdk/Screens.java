@@ -355,10 +355,12 @@ public final class Screens {
                     .alsoFrom(List.of(Way.of(Screens.MENU_USER_CENTER.ucAccountCenter)))
                     .back(Screens.USER_CENTER.userCenterClose)
                     .notes("""
-                            The account's page, a native Android view: Guest, its ID, version, and rows Link Account, Contact Support, Terms and Conditions, Manage Cookies, Unlink, Delete Account, Subscription Email; a Switch button below them (scroll down a little to see it; the rows move up about 140 px).
+                            The account's page, a native Android view: Guest or the bound account, its ID (read as Progress.gameId), version, and rows Link Account, Contact Support, Terms and Conditions, Manage Cookies, Unlink, Delete Account, Subscription Email; a Switch button below them (scroll down a little to see it; the rows move up about 140 px).
                             Mapped by pictures: the header "User Center" and the big logo are its marker; each row by its icon.
                             Contact Support opens the support chat (Customer Service). Terms and Conditions and Manage Cookies raise Consent's agreement dialog (Cancel, Confirm) over this page; Escape closes it without choosing. Subscription Email opens Email Subscription Center (a web form the bot never fills).
-                            Link Account, Unlink, Delete Account and Switch are never pressed by a run: the user's call. Linking to Google is planned as a bot of its own.\
+                            Link Account opens Link Account, whose Google row links the game account to Google (plan LINK_GOOGLE, then GoogleChooseAccount picks the account). Switch opens Switch Reminder, whose Confirm opens Switch Account, whose "Sign in with Google" signs in (plan PROVE_GOOGLE_LINK).
+                            Those presses are never for a run exploring alone; a plan presses them when it serves its goal, the user's choice by plan(). Unlink and Delete Account are never pressed.
+                            Once linked, the game ID is kept in Progress.boundGameId; a Google row that later reads unbound waits for the user, never links again.\
                             """)
                     .reached(Reached.SURVEYED)
                     .shot("screens/USER_CENTER.png")

@@ -1795,7 +1795,7 @@ public final class Screens {
 
     public static final class DestinyFruit extends Screen {
         public final Mark destinyFruitApple = Mark.of(Pictures.DESTINY_FRUIT_APPLE);
-        public final Button destinyFruitOutside = Button.beside(Pictures.DESTINY_FRUIT_APPLE, -1.09, 5.2);
+        public final Button destinyFruitOutside = Button.beside(Pictures.DESTINY_FRUIT_APPLE, -1.09, 5.2).free();
         public final Mark itemInfoOwned = Mark.of(Pictures.ITEM_INFO_OWNED);
 
         @Override

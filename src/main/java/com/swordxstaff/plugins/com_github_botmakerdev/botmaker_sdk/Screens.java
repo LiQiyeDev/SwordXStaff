@@ -2045,6 +2045,7 @@ public final class Screens {
         public final Button switchAccountClose = Button.of(Pictures.SWITCH_ACCOUNT_CLOSE).free();
         public final Button switchAccountFacebook = Button.of(Pictures.SWITCH_ACCOUNT_FACEBOOK).never("no Facebook account for this game");
         public final Button switchAccountGoogle = Button.of(Pictures.SWITCH_ACCOUNT_GOOGLE).free();
+        public final Button switchAccountGuest = Button.of(Pictures.SWITCH_ACCOUNT_GUEST).never("starts a new guest account; the user's call");
 
         @Override
         public Setup setup() {

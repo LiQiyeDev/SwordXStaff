@@ -599,6 +599,8 @@ public final class Pictures {
             .at(new Rect(216, 740, 648, 150));
     public static final ImageTemplate SWITCH_ACCOUNT_GOOGLE = new ImageTemplate("images/switch_account_google.png")
             .at(new Rect(216, 924, 648, 150));
+    public static final ImageTemplate SWITCH_ACCOUNT_GUEST = new ImageTemplate("images/switch_account_guest.png")
+            .at(new Rect(476, 1184, 126, 112));
     private Pictures() {
     }
 }

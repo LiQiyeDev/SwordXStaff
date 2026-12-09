@@ -314,7 +314,9 @@ public final class Screens {
             return Setup
                     .named("Customer Service")
                     .allCut()
-                    .alsoFrom(List.of(Way.of(Screens.MENU_USER_CENTER.ucHelpCenter)))
+                    .alsoFrom(List
+                            .of(Way.of(Screens.MENU_USER_CENTER.ucHelpCenter),
+                                    Way.of(Screens.USER_CENTER.ucContactSupportIcon)))
                     .back(Screens.CUSTOMER_SERVICE.supportBack)
                     .notes("""
                             Live chat with the game's support, full screen with Android's keyboard up. The bot never types or sends here.
@@ -335,8 +337,8 @@ public final class Screens {
         public final Button ucLinkAccountIcon = Button.of(Pictures.UC_LINK_ACCOUNT_ICON).never("Binds the guest account to an outside account; the user's call");
         public final Mark ucPageLogo = Mark.of(Pictures.UC_PAGE_LOGO);
         public final Button ucContactSupportIcon = Button.of(Pictures.UC_CONTACT_SUPPORT_ICON).free();
-        public final Button ucTermsIcon = Button.of(Pictures.UC_TERMS_ICON).free();
-        public final Button ucCookiesIcon = Button.of(Pictures.UC_COOKIES_ICON).free();
+        public final Button ucTermsIcon = Button.of(Pictures.UC_TERMS_ICON).free().leaving();
+        public final Button ucCookiesIcon = Button.of(Pictures.UC_COOKIES_ICON).free().leaving();
         public final Button ucUnlinkIcon = Button.of(Pictures.UC_UNLINK_ICON).never("Changes the account's login; the user's call");
         public final Button ucDeleteAccountIcon = Button.of(Pictures.UC_DELETE_ACCOUNT_ICON).never("Deletes the account for good; the user's call");
         public final Button ucSubscriptionEmailIcon = Button.of(Pictures.UC_SUBSCRIPTION_EMAIL_ICON).free();
@@ -1953,6 +1955,19 @@ public final class Screens {
     }
 
     public static final PrivateChat PRIVATE_CHAT = new PrivateChat();
+
+    public static final class UcSubscriptionEmailIcon extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup
+                    .named("Uc subscription email icon")
+                    .shot("screens/UC_SUBSCRIPTION_EMAIL_ICON.png")
+                    .takes(Duration.ofMillis(26400L))
+                    .from(Screens.USER_CENTER.ucSubscriptionEmailIcon);
+        }
+    }
+
+    public static final UcSubscriptionEmailIcon UC_SUBSCRIPTION_EMAIL_ICON = new UcSubscriptionEmailIcon();
 
     private Screens() {
     }

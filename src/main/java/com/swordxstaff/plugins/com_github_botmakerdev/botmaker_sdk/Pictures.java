@@ -549,6 +549,20 @@ public final class Pictures {
             .at(new Rect(420, 30, 280, 70));
     public static final ImageTemplate UC_LINK_ACCOUNT_ICON = new ImageTemplate("images/uc_link_account_icon.png")
             .at(new Rect(115, 752, 70, 70));
+    public static final ImageTemplate UC_PAGE_LOGO = new ImageTemplate("images/uc_page_logo.png")
+            .at(new Rect(470, 300, 140, 130));
+    public static final ImageTemplate UC_CONTACT_SUPPORT_ICON = new ImageTemplate("images/uc_contact_support_icon.png")
+            .at(new Rect(115, 892, 70, 70));
+    public static final ImageTemplate UC_TERMS_ICON = new ImageTemplate("images/uc_terms_icon.png")
+            .at(new Rect(115, 1035, 70, 70));
+    public static final ImageTemplate UC_COOKIES_ICON = new ImageTemplate("images/uc_cookies_icon.png")
+            .at(new Rect(115, 1177, 70, 70));
+    public static final ImageTemplate UC_UNLINK_ICON = new ImageTemplate("images/uc_unlink_icon.png")
+            .at(new Rect(115, 1320, 70, 70));
+    public static final ImageTemplate UC_DELETE_ACCOUNT_ICON = new ImageTemplate("images/uc_delete_account_icon.png")
+            .at(new Rect(115, 1462, 70, 70));
+    public static final ImageTemplate UC_SUBSCRIPTION_EMAIL_ICON = new ImageTemplate(
+            "images/uc_subscription_email_icon.png").at(new Rect(115, 1605, 70, 70));
     private Pictures() {
     }
 }

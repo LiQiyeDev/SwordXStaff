@@ -348,6 +348,13 @@ public final class Screens {
         public final Mark subscriptionEmail = Mark.of(Elements.SUBSCRIPTION_EMAIL);
         public final Mark ucPageHeader = Mark.of(Pictures.UC_PAGE_HEADER);
         public final Button ucLinkAccountIcon = Button.of(Pictures.UC_LINK_ACCOUNT_ICON).never("Binds the guest account to an outside account; the user's call");
+        public final Mark ucPageLogo = Mark.of(Pictures.UC_PAGE_LOGO);
+        public final Button ucContactSupportIcon = Button.of(Pictures.UC_CONTACT_SUPPORT_ICON).free();
+        public final Button ucTermsIcon = Button.of(Pictures.UC_TERMS_ICON).free();
+        public final Button ucCookiesIcon = Button.of(Pictures.UC_COOKIES_ICON).free();
+        public final Button ucUnlinkIcon = Button.of(Pictures.UC_UNLINK_ICON).never("Changes the account's login; the user's call");
+        public final Button ucDeleteAccountIcon = Button.of(Pictures.UC_DELETE_ACCOUNT_ICON).never("Deletes the account for good; the user's call");
+        public final Button ucSubscriptionEmailIcon = Button.of(Pictures.UC_SUBSCRIPTION_EMAIL_ICON).free();
 
         @Override
         public Setup setup() {

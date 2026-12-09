@@ -893,6 +893,18 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("World")
+                    .notes("""
+                            The world map, the Nav bar's portal tab: a sea with Originisle in the middle ("03 Originisle, Ahead of 33.1% of Players" on 2026-12-09).
+                            The island card opens Scene loading, then Stage (Originisle I).
+                            Top bar: avatar, power; top right: Destiny Fruit (apple, opens its item popup) and energy.
+                            Bottom left: the world chest icon (World chest).
+                            Other islands show at the edges, under cloud: not yet open on this account.\
+                            """)
+                    .owes(List
+                            .of("other islands (top right, left edge) and panning the sea map: untried; drag needed",
+                                    "energy (top right) here: likely Stamina info, as Island HUD's; Island HUD is not on World",
+                                    "nav bar's locked middle icons: Home's navLockedLeft/Right, not a group's"))
+                    .reached(Reached.SURVEYED)
                     .shot("screens/NAV_PORTAL.png")
                     .takes(Duration.ofMillis(8600L))
                     .has(List.of(Groups.NAV_BAR, Groups.TOP_BAR))

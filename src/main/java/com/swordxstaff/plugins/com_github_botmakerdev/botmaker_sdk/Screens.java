@@ -1463,7 +1463,16 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("World chest")
+                    .allCut()
                     .back(Groups.BACK.close)
+                    .notes("""
+                            Exploration Goals, from World's chest icon; tabs Progress (this) and Explore (Destiny exploration).
+                            Five goal rows, no scroll: Originisle Exploration 3/100 (reward Iron Hammer x5), Verdantglade Exploration 0/5, 0/10, 0/15, 0/20 (reward Auroral Badge x2 each), on 2026-12-09.
+                            Each row's button reads Incomplete, greyed, until its goal is met; pressing it does nothing. The chest icon does nothing; the reward icon opens Item info.
+                            Earns: the rewards above, once an island's exploration reaches each mark. Work badge: not seen yet.\
+                            """)
+                    .owes(List.of("claim look of a met goal's button: only greyed Incomplete seen"))
+                    .reached(Reached.SURVEYED)
                     .shot("screens/WORLD_CHEST.png")
                     .takes(Duration.ofMillis(3800L))
                     .has(List.of(Groups.BACK))

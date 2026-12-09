@@ -483,6 +483,10 @@ public final class Pictures {
             .at(new Rect(50, 52, 120, 62));
     public static final ImageTemplate STORAGE_TAB_GEM_SELECTED = new ImageTemplate(
             "images/storage_tab_gem_selected.png").at(new Rect(642, 1778, 208, 100));
+    public static final ImageTemplate STORAGE_DISH_TITLE = new ImageTemplate("images/storage_dish_title.png")
+            .at(new Rect(50, 52, 120, 62));
+    public static final ImageTemplate STORAGE_TAB_POT_SELECTED = new ImageTemplate(
+            "images/storage_tab_pot_selected.png").at(new Rect(842, 1778, 210, 100));
     private Pictures() {
     }
 }

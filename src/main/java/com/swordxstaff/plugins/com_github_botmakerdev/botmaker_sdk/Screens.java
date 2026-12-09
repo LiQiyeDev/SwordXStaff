@@ -1713,6 +1713,9 @@ public final class Screens {
     public static final StorageGem STORAGE_GEM = new StorageGem();
 
     public static final class StoragePot extends Screen {
+        public final Mark storageDishTitle = Mark.of(Pictures.STORAGE_DISH_TITLE);
+        public final Mark storageTabPotSelected = Mark.of(Pictures.STORAGE_TAB_POT_SELECTED);
+
         @Override
         public Setup setup() {
             return Setup

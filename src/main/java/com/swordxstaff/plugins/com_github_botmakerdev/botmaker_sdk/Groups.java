@@ -118,6 +118,7 @@ public final class Groups {
         public final Button explorationExploreTabSelected = Button.of(Pictures.EXPLORATION_EXPLORE_TAB_SELECTED).free();
         public final Button explorationProgressTab = Button.of(Pictures.EXPLORATION_PROGRESS_TAB).free().tried();
         public final Button worldChestGoalChest = Button.of(Pictures.WORLD_CHEST_GOAL_CHEST).free().info().tried();
+        public final Button worldChestGoalReward = Button.of(Pictures.WORLD_CHEST_GOAL_REWARD).free().info();
 
         @Override
         public GroupSetup setup() {

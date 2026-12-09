@@ -1452,7 +1452,6 @@ public final class Screens {
 
     public static final class WorldChest extends Screen {
         public final Mark explorationGoalsTitle = Mark.of(Pictures.EXPLORATION_GOALS_TITLE);
-        public final Button worldChestGoalReward = Button.of(Pictures.WORLD_CHEST_GOAL_REWARD).free().info();
         public final Button worldChestGoalRewardScroll = Button.of(Pictures.WORLD_CHEST_GOAL_REWARD_SCROLL).free().info();
         public final Button goalIncomplete = Button.of(Pictures.GOAL_INCOMPLETE).tried();
 
@@ -1825,7 +1824,7 @@ public final class Screens {
                     .shot("screens/WORLD_CHEST_GOAL_REWARD.png")
                     .takes(Duration.ofMillis(5900L))
                     .has(List.of(Groups.ITEM_POPUP))
-                    .from(Screens.WORLD_CHEST.worldChestGoalReward);
+                    .from(Groups.EXPLORATION_TABS.worldChestGoalReward);
         }
     }
 

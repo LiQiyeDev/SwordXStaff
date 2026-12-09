@@ -507,6 +507,8 @@ public final class Pictures {
             .at(new Rect(160, 1106, 760, 66));
     public static final ImageTemplate WORLD_CHEST_GOAL_REWARD_SCROLL = new ImageTemplate(
             "images/world_chest_goal_reward_scroll.png").at(new Rect(262, 536, 96, 92));
+    public static final ImageTemplate EXPLORATION_EXPLORE_TAB_SELECTED = new ImageTemplate(
+            "images/exploration_explore_tab_selected.png").at(new Rect(700, 1790, 290, 70));
     private Pictures() {
     }
 }

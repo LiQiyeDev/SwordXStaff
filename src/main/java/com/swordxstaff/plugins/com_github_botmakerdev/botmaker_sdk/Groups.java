@@ -87,6 +87,8 @@ public final class Groups {
                 .looks(List.of(Look.of(Pictures.STORAGE_TAB_POT_SELECTED, State.SELECTED)))
                 .unlike(List.of(Pictures.STORAGE_TAB_GEM)).free();
         public final Button storageTypeFilter = Button.of(Pictures.STORAGE_TYPE_FILTER).free();
+        public final Button storageTabBagIdle = Button.of(Pictures.STORAGE_TAB_BAG_IDLE)
+                .unlike(List.of(Pictures.STORAGE_TAB_GEM, Pictures.STORAGE_TAB_POT)).free();
 
         @Override
         public GroupSetup setup() {

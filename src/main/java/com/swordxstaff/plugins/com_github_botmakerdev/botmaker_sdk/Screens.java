@@ -1473,6 +1473,7 @@ public final class Screens {
                     .owes(List.of("claim look of a met goal's button: only greyed Incomplete seen"))
                     .reached(Reached.SURVEYED)
                     .shot("screens/WORLD_CHEST.png")
+                    .tab()
                     .takes(Duration.ofMillis(3800L))
                     .has(List.of(Groups.BACK, Groups.EXPLORATION_TABS))
                     .from(Screens.WORLD.worldChest);

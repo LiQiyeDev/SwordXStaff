@@ -1877,6 +1877,19 @@ public final class Screens {
 
     public static final Chat CHAT = new Chat();
 
+    public static final class PrivateChat extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup
+                    .named("Private Chat")
+                    .shot("screens/PRIVATE_CHAT.png")
+                    .takes(Duration.ofMillis(5200L))
+                    .from(Screens.CHAT.chatTabPrivate);
+        }
+    }
+
+    public static final PrivateChat PRIVATE_CHAT = new PrivateChat();
+
     private Screens() {
     }
 }

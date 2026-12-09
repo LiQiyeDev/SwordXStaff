@@ -1856,7 +1856,6 @@ public final class Screens {
 
     public static final class Chat extends Screen {
         public final Mark chatTabServerSelected = Mark.of(Pictures.CHAT_TAB_SERVER_SELECTED);
-        public final Button chatClose = Button.of(Pictures.CHAT_CLOSE).free();
         public final Button chatTabPrivate = Button.of(Pictures.CHAT_TAB_PRIVATE).free();
         public final Button chatEmoji = Button.of(Pictures.CHAT_EMOJI).never("posts to the public chat");
         public final Button chatPlus = Button.of(Pictures.CHAT_PLUS).never("posts to the public chat");
@@ -1868,9 +1867,10 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Chat")
-                    .back(Screens.CHAT.chatClose)
+                    .back(Groups.CHAT_BAR.chatClose)
                     .shot("screens/CHAT.png")
                     .takes(Duration.ofMillis(8100L))
+                    .has(List.of(Groups.CHAT_BAR))
                     .from(Screens.HOME.homeChat);
         }
     }

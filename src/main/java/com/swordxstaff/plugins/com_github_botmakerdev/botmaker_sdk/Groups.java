@@ -129,6 +129,8 @@ public final class Groups {
     public static final ExplorationTabs EXPLORATION_TABS = new ExplorationTabs();
 
     public static final class ChatBar extends Group {
+        public final Button chatClose = Button.of(Pictures.CHAT_CLOSE).free();
+
         @Override
         public GroupSetup setup() {
             return GroupSetup.named("CHAT_BAR");

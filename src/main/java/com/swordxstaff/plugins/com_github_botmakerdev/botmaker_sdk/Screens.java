@@ -346,6 +346,7 @@ public final class Screens {
                 .never("Switches the guest account; it warns the in-game progress is lost, the user's call");
         public final Mark ltTvDialogTitle = Mark.of(Elements.LT_TV_DIALOG_TITLE);
         public final Mark subscriptionEmail = Mark.of(Elements.SUBSCRIPTION_EMAIL);
+        public final Mark ucPageHeader = Mark.of(Pictures.UC_PAGE_HEADER);
 
         @Override
         public Setup setup() {

@@ -1482,7 +1482,6 @@ public final class Screens {
     public static final class GiftCode extends Screen {
         public final Mark giftCodeTitle = Mark.of(Pictures.GIFT_CODE_TITLE);
         public final Button giftCodeField = Button.of(Pictures.GIFT_CODE_FIELD).never("Needs a gift code the game hands out; none known, the user's call");
-        public final Button resetConfirmOk = Button.of(Pictures.RESET_CONFIRM_OK).never("Redeems the code typed; with none typed it only refuses");
         public final Button giftCodeOk = Button.of(Pictures.GIFT_CODE_OK).never("Redeems the code typed; none known, the user's call");
 
         @Override

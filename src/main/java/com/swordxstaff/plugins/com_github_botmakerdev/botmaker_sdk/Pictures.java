@@ -479,6 +479,10 @@ public final class Pictures {
             "images/storage_tab_gear_selected.png").at(new Rect(437, 1778, 208, 100));
     public static final ImageTemplate STORAGE_TAB_BAG_IDLE = new ImageTemplate("images/storage_tab_bag_idle.png")
             .at(new Rect(290, 1790, 90, 80));
+    public static final ImageTemplate STORAGE_GEM_TITLE = new ImageTemplate("images/storage_gem_title.png")
+            .at(new Rect(50, 52, 120, 62));
+    public static final ImageTemplate STORAGE_TAB_GEM_SELECTED = new ImageTemplate(
+            "images/storage_tab_gem_selected.png").at(new Rect(642, 1778, 208, 100));
     private Pictures() {
     }
 }

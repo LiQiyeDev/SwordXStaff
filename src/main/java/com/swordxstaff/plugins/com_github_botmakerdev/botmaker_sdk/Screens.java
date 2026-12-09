@@ -1696,9 +1696,12 @@ public final class Screens {
     public static final StorageGear STORAGE_GEAR = new StorageGear();
 
     public static final class StorageGem extends Screen {
+        public final Mark storageGemTitle = Mark.of(Pictures.STORAGE_GEM_TITLE);
+        public final Mark storageTabGemSelected = Mark.of(Pictures.STORAGE_TAB_GEM_SELECTED);
+
         @Override
         public Setup setup() {
-            return Setup.named("Storage gem").from(Screens.STORAGE_CHEST.storageTabGem);
+            return Setup.named("Storage gem").shot("screens/STORAGE_GEM.png").from(Screens.STORAGE_CHEST.storageTabGem);
         }
     }
 

@@ -1750,6 +1750,7 @@ public final class Screens {
     public static final class DestinyFruit extends Screen {
         public final Mark destinyFruitApple = Mark.of(Pictures.DESTINY_FRUIT_APPLE);
         public final Button destinyFruitSourceCommission = Button.of(Pictures.DESTINY_FRUIT_SOURCE_COMMISSION).free();
+        public final Button destinyFruitOutside = Button.beside(Pictures.DESTINY_FRUIT_APPLE, -1.09, 5.2);
 
         @Override
         public Setup setup() {

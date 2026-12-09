@@ -1898,6 +1898,7 @@ public final class Screens {
                             """)
                     .reached(Reached.SURVEYED)
                     .shot("screens/PRIVATE_CHAT.png")
+                    .tab()
                     .takes(Duration.ofMillis(5200L))
                     .has(List.of(Groups.CHAT_BAR))
                     .from(Groups.CHAT_BAR.chatTabPrivate);

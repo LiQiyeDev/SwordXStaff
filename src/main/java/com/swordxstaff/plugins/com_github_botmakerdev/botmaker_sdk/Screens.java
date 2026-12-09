@@ -2040,6 +2040,19 @@ public final class Screens {
 
     public static final SwitchReminder SWITCH_REMINDER = new SwitchReminder();
 
+    public static final class SwitchAccount extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup
+                    .named("Switch Account")
+                    .shot("screens/SWITCH_ACCOUNT.png")
+                    .takes(Duration.ofMillis(8000L))
+                    .from(Screens.SWITCH_REMINDER.switchReminderConfirm);
+        }
+    }
+
+    public static final SwitchAccount SWITCH_ACCOUNT = new SwitchAccount();
+
     private Screens() {
     }
 }

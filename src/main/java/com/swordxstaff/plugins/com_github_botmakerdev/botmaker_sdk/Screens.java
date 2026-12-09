@@ -1489,7 +1489,13 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Gift code")
+                    .allCut()
                     .back(Groups.CONFIRM_DIALOG.cancel)
+                    .notes("""
+                            A dialog over Menu user center: a field for a gift code, Cancel and OK. Redeeming needs a code the game hands out; the bot types none (the user's call).
+                            Cancel closes it. Its OK is the confirm dialogs' yellow OK at another place (gift_code_ok, unlike reset_confirm_ok).\
+                            """)
+                    .reached(Reached.SURVEYED)
                     .shot("screens/UC_GIFT_CODE.png")
                     .takes(Duration.ofMillis(2600L))
                     .has(List.of(Groups.CONFIRM_DIALOG))

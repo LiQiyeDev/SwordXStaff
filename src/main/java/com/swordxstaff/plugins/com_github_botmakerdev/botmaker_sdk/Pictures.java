@@ -573,6 +573,8 @@ public final class Pictures {
             .at(new Rect(90, 1615, 900, 85));
     public static final ImageTemplate EMAIL_SUB_SEND_CODE = new ImageTemplate("images/email_sub_send_code.png")
             .at(new Rect(735, 1745, 255, 60));
+    public static final ImageTemplate UC_SWITCH_BUTTON = new ImageTemplate("images/uc_switch_button.png")
+            .at(new Rect(440, 1655, 200, 72));
     private Pictures() {
     }
 }

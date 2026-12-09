@@ -342,6 +342,8 @@ public final class Screens {
         public final Button ucUnlinkIcon = Button.of(Pictures.UC_UNLINK_ICON).never("Changes the account's login; the user's call");
         public final Button ucDeleteAccountIcon = Button.of(Pictures.UC_DELETE_ACCOUNT_ICON).never("Deletes the account for good; the user's call");
         public final Button ucSubscriptionEmailIcon = Button.of(Pictures.UC_SUBSCRIPTION_EMAIL_ICON).free();
+        public final Button ucSwitchButton = Button.of(Pictures.UC_SWITCH_BUTTON)
+                .never("Switches the guest account; the game warns in-game progress is lost, the user's call");
 
         @Override
         public Setup setup() {

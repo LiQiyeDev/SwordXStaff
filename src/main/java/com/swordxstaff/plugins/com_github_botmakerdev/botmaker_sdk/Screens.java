@@ -344,8 +344,7 @@ public final class Screens {
         public final Button ucUnlinkIcon = Button.of(Pictures.UC_UNLINK_ICON).never("Changes the account's login; the user's call");
         public final Button ucDeleteAccountIcon = Button.of(Pictures.UC_DELETE_ACCOUNT_ICON).never("Deletes the account for good; the user's call");
         public final Button ucSubscriptionEmailIcon = Button.of(Pictures.UC_SUBSCRIPTION_EMAIL_ICON).free();
-        public final Button ucSwitchButton = Button.of(Pictures.UC_SWITCH_BUTTON)
-                .never("Switches the guest account; the game warns in-game progress is lost, the user's call");
+        public final Button ucSwitchButton = Button.of(Pictures.UC_SWITCH_BUTTON);
         public final Readout gameId = Readout.text(Area.of(Pictures.UC_PAGE_LOGO, -0.643, 2.185, 2.286, 0.338)).into(Progress::gameId);
 
         @Override
@@ -2022,6 +2021,15 @@ public final class Screens {
     }
 
     public static final LinkAccount LINK_ACCOUNT = new LinkAccount();
+
+    public static final class SwitchReminder extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup.named("Switch Reminder").from(Screens.USER_CENTER.ucSwitchButton);
+        }
+    }
+
+    public static final SwitchReminder SWITCH_REMINDER = new SwitchReminder();
 
     private Screens() {
     }

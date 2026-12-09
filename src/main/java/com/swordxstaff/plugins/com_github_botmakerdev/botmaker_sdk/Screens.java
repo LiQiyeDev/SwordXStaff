@@ -331,7 +331,6 @@ public final class Screens {
 
     public static final class UserCenter extends Screen {
         public final Button userCenterClose = Button.of(Pictures.USER_CENTER_CLOSE).free();
-        public final Button termsAndConditions = Button.of(Elements.TERMS_AND_CONDITIONS).free().tried();
         public final Button manageCookies = Button.of(Elements.MANAGE_COOKIES).free().tried();
         public final Button deleteAccount = Button
                 .of(Elements.DELETE_ACCOUNT)

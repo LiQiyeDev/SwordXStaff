@@ -80,6 +80,9 @@ public final class Groups {
     public static final class StorageTabs extends Group {
         public final Button storageTabGear = Button.of(Pictures.STORAGE_TAB_GEAR)
                 .looks(List.of(Look.of(Pictures.STORAGE_TAB_GEAR_SELECTED, State.SELECTED))).free();
+        public final Button storageTabGem = Button.of(Pictures.STORAGE_TAB_GEM)
+                .looks(List.of(Look.of(Pictures.STORAGE_TAB_GEM_SELECTED, State.SELECTED)))
+                .unlike(List.of(Pictures.STORAGE_TAB_POT)).free();
 
         @Override
         public GroupSetup setup() {

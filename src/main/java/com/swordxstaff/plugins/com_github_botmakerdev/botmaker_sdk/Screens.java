@@ -720,8 +720,6 @@ public final class Screens {
         public final Mark itemTitle = Mark.of(Pictures.ITEM_TITLE);
         public final Mark storageTabBag = Mark.of(Pictures.STORAGE_TAB_BAG);
         public final Button storageTypeFilter = Button.of(Pictures.STORAGE_TYPE_FILTER).free();
-        public final Button storageTabGem = Button.of(Pictures.STORAGE_TAB_GEM).looks(List.of(Look.of(Pictures.STORAGE_TAB_GEM_SELECTED, State.SELECTED)))
-                .unlike(List.of(Pictures.STORAGE_TAB_POT)).free();
         public final Button storageTabPot = Button.of(Pictures.STORAGE_TAB_POT).looks(List.of(Look.of(Pictures.STORAGE_TAB_POT_SELECTED, State.SELECTED)))
                 .unlike(List.of(Pictures.STORAGE_TAB_GEM)).free();
 
@@ -1705,7 +1703,7 @@ public final class Screens {
                     .named("Storage gem")
                     .shot("screens/STORAGE_GEM.png")
                     .tab()
-                    .from(Screens.STORAGE_CHEST.storageTabGem);
+                    .from(Groups.STORAGE_TABS.storageTabGem);
         }
     }
 

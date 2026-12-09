@@ -1888,19 +1888,6 @@ public final class Screens {
 
     public static final PrivateChat PRIVATE_CHAT = new PrivateChat();
 
-    public static final class ChatSettings extends Screen {
-        @Override
-        public Setup setup() {
-            return Setup
-                    .named("Chat Settings")
-                    .shot("screens/CHAT_SETTINGS.png")
-                    .takes(Duration.ofMillis(5300L))
-                    .from(Screens.CHAT.chatSettings);
-        }
-    }
-
-    public static final ChatSettings CHAT_SETTINGS = new ChatSettings();
-
     private Screens() {
     }
 }

@@ -1891,6 +1891,12 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Private Chat")
+                    .allCut()
+                    .notes("""
+                            Private tab of Chat: "No chat messages." on 2026-12-09. Same bottom bar (Groups.CHAT_BAR). Its gear sits lower than Server Chat's (chat_settings_private) and opens Settings.
+                            Spends nothing, earns nothing.\
+                            """)
+                    .reached(Reached.SURVEYED)
                     .shot("screens/PRIVATE_CHAT.png")
                     .takes(Duration.ofMillis(5200L))
                     .has(List.of(Groups.CHAT_BAR))

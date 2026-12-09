@@ -1994,7 +1994,7 @@ public final class Screens {
         public final Button linkFacebookIcon = Button.of(Pictures.LINK_FACEBOOK_ICON).never("Links the account to Facebook; no Facebook account for this game");
         public final Button linkGoogleIcon = Button.of(Pictures.LINK_GOOGLE_ICON).free().tried();
         public final Button linkGoogle = Button.beside(Pictures.LINK_GOOGLE_ICON, 8.7, 0.0).free().tried();
-        public final Readout googleBound = Readout.text(Area.of(Pictures.LINK_GOOGLE_ICON, 6.949, 0.128, 4.231, 0.769));
+        public final Readout googleBound = Readout.text(Area.of(Pictures.LINK_GOOGLE_ICON, 6.949, 0.128, 4.231, 0.769)).into(Progress::googleBound);
 
         @Override
         public Setup setup() {

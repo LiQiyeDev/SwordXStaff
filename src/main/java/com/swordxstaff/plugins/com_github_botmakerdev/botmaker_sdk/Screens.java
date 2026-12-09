@@ -1702,7 +1702,11 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup.named("Storage gem").shot("screens/STORAGE_GEM.png").from(Screens.STORAGE_CHEST.storageTabGem);
+            return Setup
+                    .named("Storage gem")
+                    .shot("screens/STORAGE_GEM.png")
+                    .tab()
+                    .from(Screens.STORAGE_CHEST.storageTabGem);
         }
     }
 

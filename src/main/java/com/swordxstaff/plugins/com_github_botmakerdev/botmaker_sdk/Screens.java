@@ -2048,6 +2048,8 @@ public final class Screens {
         public final Button switchAccountGoogle = Button.of(Pictures.SWITCH_ACCOUNT_GOOGLE)
                 .never("signs in with Google; only when the user's sign-in choice asks");
         public final Button switchAccountGuest = Button.of(Pictures.SWITCH_ACCOUNT_GUEST).never("starts a new guest account; the user's call");
+        public final Do signInWithGoogle = Do.press(switchAccountGoogle).serves(Goals.GOOGLE_SIGNED_IN)
+                .then(Bots.GOOGLE_CHOOSE_ACCOUNT);
 
         @Override
         public Setup setup() {

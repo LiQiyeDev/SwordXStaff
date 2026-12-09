@@ -1749,7 +1749,7 @@ public final class Screens {
 
     public static final class StorageGem extends Screen {
         public final Mark storageGemTitle = Mark.of(Pictures.STORAGE_GEM_TITLE);
-        public final Mark storageTabGemSelected = Mark.of(Pictures.STORAGE_TAB_GEM_SELECTED);
+        public final Mark storageTabGear = Mark.of(Pictures.STORAGE_TAB_GEAR);
 
         @Override
         public Setup setup() {

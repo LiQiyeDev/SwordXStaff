@@ -503,6 +503,8 @@ public final class Pictures {
             .at(new Rect(152, 672, 118, 46));
     public static final ImageTemplate ITEM_INFO_SOURCE = new ImageTemplate("images/item_info_source.png")
             .at(new Rect(152, 1050, 102, 46));
+    public static final ImageTemplate ITEM_SOURCE_SHOP = new ImageTemplate("images/item_source_shop.png")
+            .at(new Rect(160, 1106, 760, 66));
     private Pictures() {
     }
 }

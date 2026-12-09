@@ -1487,7 +1487,16 @@ public final class Screens {
             return Setup
                     .named("Destiny exploration")
                     .selected(Groups.EXPLORATION_TABS.explorationExploreTabSelected)
+                    .allCut()
                     .back(Groups.BACK.close)
+                    .notes("""
+                            Destiny Exploration Goals: World chest's Explore tab (Groups.EXPLORATION_TABS, selected look tells it).
+                            Five goal rows, no scroll: Destiny Explorations 0/20, 0/40, 0/60, 0/80, 0/100 on 2026-12-09; rewards Iron Hammer x3, a pickaxe x3, a glove x3, a blade x3, a red fruit x1.
+                            Destiny explorations are the World map's apple pickups (Destiny Fruit).
+                            Row parts are World chest's (chest icon does nothing, reward icon opens Item info, Incomplete greyed until met).\
+                            """)
+                    .owes(List.of("claim look of a met goal's button: only greyed Incomplete seen"))
+                    .reached(Reached.SURVEYED)
                     .shot("screens/DESTINY_EXPLORATION.png")
                     .tab()
                     .has(List.of(Groups.BACK, Groups.EXPLORATION_TABS))

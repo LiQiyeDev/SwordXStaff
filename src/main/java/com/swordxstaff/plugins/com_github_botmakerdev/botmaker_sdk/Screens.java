@@ -1229,9 +1229,16 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Menu user center")
+                    .allCut()
                     .back(Screens.MENU_USER_CENTER.userCenterOutside)
-                    .takes(Duration.ofMillis(3400L))
+                    .notes("""
+                            A panel of account and support links, opened from the in-game menu. A tap outside the panel closes it.
+                            Account Center (User Center), Help Center (Customer Service), Privacy Policy, User Agreement, Self-Service Query: info only. Gift Code redeems a code. Submit Logs never pressed.
+                            Spends nothing, earns nothing by itself.\
+                            """)
+                    .reached(Reached.SURVEYED)
                     .shot("screens/MENU_USER_CENTER.png")
+                    .takes(Duration.ofMillis(3400L))
                     .from(Screens.STAGE_PACKAGE.menuUserCenter);
         }
     }

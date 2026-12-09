@@ -722,7 +722,8 @@ public final class Screens {
         public final Button storageTypeFilter = Button.of(Pictures.STORAGE_TYPE_FILTER).free();
         public final Button storageTabGear = Button.of(Pictures.STORAGE_TAB_GEAR).looks(List.of(Look.of(Pictures.STORAGE_TAB_GEAR_SELECTED, State.SELECTED)))
                 .free();
-        public final Button storageTabGem = Button.of(Pictures.STORAGE_TAB_GEM).unlike(List.of(Pictures.STORAGE_TAB_POT)).free();
+        public final Button storageTabGem = Button.of(Pictures.STORAGE_TAB_GEM).looks(List.of(Look.of(Pictures.STORAGE_TAB_GEM_SELECTED, State.SELECTED)))
+                .unlike(List.of(Pictures.STORAGE_TAB_POT)).free();
         public final Button storageTabPot = Button.of(Pictures.STORAGE_TAB_POT).unlike(List.of(Pictures.STORAGE_TAB_GEM)).free();
 
         @Override

@@ -539,6 +539,8 @@ public final class Pictures {
             .at(new Rect(44, 1426, 64, 64));
     public static final ImageTemplate CHAT_SETTINGS_PRIVATE = new ImageTemplate("images/chat_settings_private.png")
             .at(new Rect(18, 172, 84, 84));
+    public static final ImageTemplate PRIVACY_POLICY_HEADER = new ImageTemplate("images/privacy_policy_header.png")
+            .at(new Rect(195, 190, 690, 75));
     private Pictures() {
     }
 }

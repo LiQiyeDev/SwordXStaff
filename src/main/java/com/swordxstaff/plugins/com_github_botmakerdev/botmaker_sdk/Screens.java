@@ -173,7 +173,14 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Title")
+                    .allCut()
                     .alsoFrom(List.of(Way.of(Screens.CONSENT.consentConfirm)))
+                    .notes("""
+                            The game's title: Tap to Play enters (Scene loading); a column of round buttons on the right: Servers (the current server's name beside it), Settings, Follow Us, Customer Service, Notice, User Center, Repair Client, Submit Logs.
+                            Repair Client and Submit Logs are never pressed by the bot. Esc asks to quit.
+                            Spends nothing, earns nothing.\
+                            """)
+                    .reached(Reached.SURVEYED)
                     .ready()
                     .shot("screens/TITLE.png")
                     .takes(Duration.ofMillis(8700L))

@@ -1988,10 +1988,16 @@ public final class Screens {
     public static final EmailSubscriptionCenter EMAIL_SUBSCRIPTION_CENTER = new EmailSubscriptionCenter();
 
     public static final class LinkAccount extends Screen {
+        public final Mark linkAccountTitle = Mark.of(Pictures.LINK_ACCOUNT_TITLE);
+        public final Button linkAccountClose = Button.of(Pictures.LINK_ACCOUNT_CLOSE).free();
+        public final Button linkFacebookIcon = Button.of(Pictures.LINK_FACEBOOK_ICON).never("Links the account to Facebook; no Facebook account for this game");
+        public final Button linkGoogleIcon = Button.of(Pictures.LINK_GOOGLE_ICON).free();
+
         @Override
         public Setup setup() {
             return Setup
                     .named("Link Account")
+                    .back(Screens.LINK_ACCOUNT.linkAccountClose)
                     .shot("screens/LINK_ACCOUNT.png")
                     .takes(Duration.ofMillis(5600L))
                     .from(Screens.USER_CENTER.ucLinkAccountIcon);

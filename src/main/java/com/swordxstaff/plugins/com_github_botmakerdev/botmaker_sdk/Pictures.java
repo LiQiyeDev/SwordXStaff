@@ -575,6 +575,14 @@ public final class Pictures {
             .at(new Rect(735, 1745, 255, 60));
     public static final ImageTemplate UC_SWITCH_BUTTON = new ImageTemplate("images/uc_switch_button.png")
             .at(new Rect(440, 1655, 200, 72));
+    public static final ImageTemplate LINK_ACCOUNT_TITLE = new ImageTemplate("images/link_account_title.png")
+            .at(new Rect(405, 740, 270, 60));
+    public static final ImageTemplate LINK_ACCOUNT_CLOSE = new ImageTemplate("images/link_account_close.png")
+            .at(new Rect(890, 670, 80, 80));
+    public static final ImageTemplate LINK_FACEBOOK_ICON = new ImageTemplate("images/link_facebook_icon.png")
+            .at(new Rect(112, 900, 90, 90));
+    public static final ImageTemplate LINK_GOOGLE_ICON = new ImageTemplate("images/link_google_icon.png")
+            .at(new Rect(118, 1060, 78, 78));
     private Pictures() {
     }
 }

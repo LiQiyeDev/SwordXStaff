@@ -543,6 +543,8 @@ public final class Pictures {
             .at(new Rect(195, 190, 690, 75));
     public static final ImageTemplate USER_AGREEMENT_HEADER = new ImageTemplate("images/user_agreement_header.png")
             .at(new Rect(100, 195, 800, 120));
+    public static final ImageTemplate GIFT_CODE_OK = new ImageTemplate("images/gift_code_ok.png")
+            .at(new Rect(560, 1052, 345, 72));
     private Pictures() {
     }
 }

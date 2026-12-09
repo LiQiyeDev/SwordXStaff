@@ -135,6 +135,7 @@ public final class Groups {
         public final Button chatSend = Button.of(Pictures.CHAT_SEND).never("posts to the public chat");
         public final Button chatMessageField = Button.of(Pictures.CHAT_MESSAGE_FIELD).never("posts to the public chat");
         public final Button chatTabPrivate = Button.of(Pictures.CHAT_TAB_PRIVATE).free();
+        public final Button chatTabServer = Button.of(Pictures.CHAT_TAB_SERVER).free();
 
         @Override
         public GroupSetup setup() {

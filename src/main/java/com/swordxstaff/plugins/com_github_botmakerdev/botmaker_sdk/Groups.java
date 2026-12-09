@@ -74,6 +74,15 @@ public final class Groups {
 
     public static final IslandHud ISLAND_HUD = new IslandHud();
 
+    public static final class StorageTabs extends Group {
+        @Override
+        public GroupSetup setup() {
+            return GroupSetup.named("Storage tabs");
+        }
+    }
+
+    public static final StorageTabs STORAGE_TABS = new StorageTabs();
+
     private Groups() {
     }
 }

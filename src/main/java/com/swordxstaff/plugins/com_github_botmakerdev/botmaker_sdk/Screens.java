@@ -1887,7 +1887,6 @@ public final class Screens {
         public final Mark chatTabPrivateSelected = Mark.of(Pictures.CHAT_TAB_PRIVATE_SELECTED);
         public final Button chatTabServer = Button.of(Pictures.CHAT_TAB_SERVER).leaving();
         public final Button chatSettingsPrivate = Button.of(Pictures.CHAT_SETTINGS_PRIVATE).free();
-        public final Button chatTabPrivateSelected2 = Button.of(Pictures.CHAT_TAB_PRIVATE_SELECTED);
         @Override
         public Setup setup() {
             return Setup

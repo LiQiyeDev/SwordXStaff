@@ -497,6 +497,8 @@ public final class Pictures {
             "images/destiny_fruit_source_commission.png").at(new Rect(160, 1198, 760, 66));
     public static final ImageTemplate WORLD_CHEST_GOAL_CHEST = new ImageTemplate("images/world_chest_goal_chest.png")
             .at(new Rect(52, 190, 176, 205));
+    public static final ImageTemplate WORLD_CHEST_GOAL_REWARD = new ImageTemplate("images/world_chest_goal_reward.png")
+            .at(new Rect(262, 282, 96, 92));
     private Pictures() {
     }
 }

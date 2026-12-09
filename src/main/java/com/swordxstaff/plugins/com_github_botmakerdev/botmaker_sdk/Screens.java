@@ -1455,6 +1455,7 @@ public final class Screens {
         public final Button explorationProgressTab = Button.of(Pictures.EXPLORATION_PROGRESS_TAB).free().tried();
         public final Button explorationExploreTab = Button.of(Pictures.EXPLORATION_EXPLORE_TAB).free();
         public final Button worldChestGoalChest = Button.of(Pictures.WORLD_CHEST_GOAL_CHEST).free();
+        public final Button worldChestGoalReward = Button.of(Pictures.WORLD_CHEST_GOAL_REWARD).free();
 
         @Override
         public Setup setup() {

@@ -16,6 +16,11 @@ public final class Bots {
      */
     public static final CalledBot BOTMAKER_GOOGLE_SIGN_IN = CalledBot
             .from("com.github.BotMakerDev:botmaker-google-sign-in:0.1.0-SNAPSHOT");
+    /**
+     * com.github.LiQiyeDev:GoogleChooseAccount, pinned in the pom (0.0.1-SNAPSHOT).
+     */
+    public static final CalledBot GOOGLE_CHOOSE_ACCOUNT = CalledBot
+            .from("com.github.LiQiyeDev:GoogleChooseAccount:0.0.1-SNAPSHOT");
 
     private Bots() {
     }
@@ -36,6 +41,29 @@ public final class Bots {
         public BotmakerGoogleSignIn account(com.botmaker.sdk.api.signin.GoogleAccount v) {
             call = call.set(new ParamKey(Coordinate.of("com.github.BotMakerDev", "botmaker-google-sign-in"), "ACCOUNT"),
                     v);
+            return this;
+        }
+
+        public CallResult run() {
+            return call.run();
+        }
+    }
+
+    public static GoogleChooseAccount googleChooseAccount() {
+        return new GoogleChooseAccount();
+    }
+
+    /**
+     * A call of com.github.LiQiyeDev:GoogleChooseAccount:0.0.1-SNAPSHOT, with what its parameters let a caller set: written by BotMaker, never by hand.
+     */
+    public static final class GoogleChooseAccount {
+        private Call call = Calls.bot(GOOGLE_CHOOSE_ACCOUNT);
+
+        private GoogleChooseAccount() {
+        }
+
+        public GoogleChooseAccount account(java.lang.String v) {
+            call = call.set(new ParamKey(Coordinate.of("com.github.LiQiyeDev", "GoogleChooseAccount"), "ACCOUNT"), v);
             return this;
         }
 

@@ -1261,7 +1261,7 @@ public final class Screens {
     public static final class Home extends Screen {
         public final Button navLockedLeft = Button.of(Pictures.NAV_LOCKED_LEFT).free().locked(Pictures.NAV_LOCKED_LEFT);
         public final Button navLockedRight = Button.of(Pictures.NAV_LOCKED_RIGHT).free().locked(Pictures.NAV_LOCKED_RIGHT);
-        public final Button homeSideIcon = Button.of(Pictures.HOME_SIDE_ICON).free().tried();
+        public final Button homeSideIcon = Button.of(Pictures.HOME_SIDE_ICON).free().occasional().tried();
         public final Mark navHomeSelected = Mark.of(Pictures.NAV_HOME_SELECTED);
         public final Readout gems = Readout.text(Area.of(Pictures.GEM_ICON, 1.125, 0.071, 2.0, 0.905)).into(Progress::gems)
                 .staleAfter(Duration.ofMillis(3600000L));

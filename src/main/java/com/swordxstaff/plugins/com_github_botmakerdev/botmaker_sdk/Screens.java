@@ -723,18 +723,17 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Storage chest")
+                    .allCut()
                     .alsoFrom(List.of(Way.of(Screens.HOME.houseStorageChest)))
                     .backTo(Screens.HOME)
                     .notes("""
-                            The bag ("Item"): what the AFK Cart gathered (Wood 50, Stone 50 after the tutorial claim). Currencies along the top: Rolla and two others at 0.
-                            A Type filter at the top right; tabs along the bottom: bag, gear, gem, pot.
+                            The bag ("Item"): materials the AFK Cart gathered and loot (2026-12-09: Wood 1.15K, Stone 1.15K, a red crystal 60, a dark ore 27, a purple orb 8). Currencies along the top: Rolla and two others.
+                            Bottom bar (Groups.STORAGE_TABS): Back, then four tabs bag (Item), gear (Gear), gem (Gem), pot (Dish); the selected one is a yellow pill. Each tab is its own tab screen.
+                            The Type pill opens a Sort dropdown in place (Type, Quality, Obtained Time); it only reorders the grid, no bot work; a second tap closes it.
+                            Marker: item_title + storage_tab_bag (the yellow bag pill); cut by day, undimmed.
                             Tutorial: opened from the House's storage chest; it dims all but Back.\
                             """)
-                    .owes(List
-                            .of(
-                                    "marker — the tutorial dimmed the screen; cut the Type filter or the bag tab when it is not",
-                                    "inputs — Type filter and the bottom tabs, untried"))
-                    .reached(Reached.SURVEYED)
+                    .reached(Reached.TRIED)
                     .shot("screens/STORAGE_CHEST.png")
                     .takes(Duration.ofMillis(12100L))
                     .has(List.of(Groups.BACK, Groups.STORAGE_TABS))

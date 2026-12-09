@@ -1453,7 +1453,7 @@ public final class Screens {
     public static final class WorldChest extends Screen {
         public final Mark explorationGoalsTitle = Mark.of(Pictures.EXPLORATION_GOALS_TITLE);
         public final Button worldChestGoalRewardScroll = Button.of(Pictures.WORLD_CHEST_GOAL_REWARD_SCROLL).free().info();
-        public final Button goalIncomplete = Button.of(Pictures.GOAL_INCOMPLETE).tried();
+        public final Button goalIncomplete = Button.of(Pictures.GOAL_INCOMPLETE).free().tried();
 
         @Override
         public Setup setup() {
@@ -1481,7 +1481,7 @@ public final class Screens {
 
     public static final class DestinyExploration extends Screen {
         public final Mark destinyExplorationTitle = Mark.of(Pictures.DESTINY_EXPLORATION_TITLE);
-        public final Button destinyProgressTab = Button.of(Pictures.DESTINY_PROGRESS_TAB).leaving();
+        public final Button destinyProgressTab = Button.of(Pictures.DESTINY_PROGRESS_TAB).free().leaving();
         @Override
         public Setup setup() {
             return Setup
@@ -1654,8 +1654,8 @@ public final class Screens {
         public final Button rollaInfoOutside = Button.beside(Pictures.ROLLA_INFO_COIN, 0.0, 5.0).free();
         public final Button itemSourceGildedDepths = Button.of(Pictures.ITEM_SOURCE_GILDED_DEPTHS).free().locked(Pictures.DESTINY_FRUIT_SOURCE_LOCK);
         public final Button itemSourceGoldMining = Button.of(Pictures.ITEM_SOURCE_GOLD_MINING).free().locked(Pictures.DESTINY_FRUIT_SOURCE_LOCK);
-        public final Button itemSourceShopRollaInfo = Button.of(Pictures.ITEM_SOURCE_SHOP_ROLLA_INFO).locked(Pictures.DESTINY_FRUIT_SOURCE_LOCK);
-        public final Button destinyFruitSourceCommissionRollaInfo = Button.of(Pictures.DESTINY_FRUIT_SOURCE_COMMISSION_ROLLA_INFO).locked(Pictures.DESTINY_FRUIT_SOURCE_LOCK);
+        public final Button itemSourceShopRollaInfo = Button.of(Pictures.ITEM_SOURCE_SHOP_ROLLA_INFO).free().locked(Pictures.DESTINY_FRUIT_SOURCE_LOCK);
+        public final Button destinyFruitSourceCommissionRollaInfo = Button.of(Pictures.DESTINY_FRUIT_SOURCE_COMMISSION_ROLLA_INFO).free().locked(Pictures.DESTINY_FRUIT_SOURCE_LOCK);
 
         @Override
         public Setup setup() {
@@ -1773,7 +1773,7 @@ public final class Screens {
     public static final class StorageDish extends Screen {
         public final Mark storageDishTitle = Mark.of(Pictures.STORAGE_DISH_TITLE);
         public final Mark storageTabPotSelected = Mark.of(Pictures.STORAGE_TAB_POT_SELECTED);
-        public final Button storageTypeFilter = Button.of(Pictures.STORAGE_TYPE_FILTER).tried();
+        public final Button storageTypeFilter = Button.of(Pictures.STORAGE_TYPE_FILTER).free().tried();
 
         @Override
         public Setup setup() {

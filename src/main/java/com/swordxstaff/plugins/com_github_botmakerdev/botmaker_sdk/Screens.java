@@ -361,6 +361,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Logging in")
+                    .allCut()
                     .loads(Duration.ofMillis(60000L))
                     .notes(
                             "\"Logging in...\" in a dark band over Title, after Tap to Play. No inputs: it leaves by itself to Scene loading within a few seconds.")

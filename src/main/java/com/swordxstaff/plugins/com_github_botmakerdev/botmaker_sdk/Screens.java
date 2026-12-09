@@ -1661,7 +1661,16 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Rolla info")
+                    .allCut()
                     .back(Screens.ROLLA_INFO.rollaInfoOutside)
+                    .notes("""
+                            Rolla (currency) popup from the Island HUD's rolla: Owned 23.2K on 2026-12-09.
+                            Spent on gear enhance, ascension, and shop purchases.
+                            Sources: Home AFK Yield (open, its Go leads to Cart); Shop Purchase, Realm: Gilded Depths, Commission, Verdantglade Gold Mining locked (padlock).
+                            The Item info popup for Rolla; source rows sit lower or higher with the description, so this screen keeps its own copies.
+                            No close button: a tap below the panel (rollaInfoOutside) closes it.\
+                            """)
+                    .reached(Reached.SURVEYED)
                     .shot("screens/ROLLA_ICON.png")
                     .takes(Duration.ofMillis(6400L))
                     .from(Groups.ISLAND_HUD.rolla);

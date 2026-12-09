@@ -1483,15 +1483,13 @@ public final class Screens {
 
     public static final class DestinyExploration extends Screen {
         public final Mark destinyExplorationTitle = Mark.of(Pictures.DESTINY_EXPLORATION_TITLE);
-        public final Button destinyProgressTab = Button.of(Pictures.DESTINY_PROGRESS_TAB).free().tried();
-
         @Override
         public Setup setup() {
             return Setup
                     .named("Destiny exploration")
                     .back(Groups.BACK.close)
                     .shot("screens/DESTINY_EXPLORATION.png")
-                    .has(List.of(Groups.BACK))
+                    .has(List.of(Groups.BACK, Groups.EXPLORATION_TABS))
                     .from(Groups.EXPLORATION_TABS.explorationExploreTab);
         }
     }

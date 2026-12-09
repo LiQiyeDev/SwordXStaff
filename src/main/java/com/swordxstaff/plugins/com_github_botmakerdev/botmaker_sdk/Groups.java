@@ -112,6 +112,15 @@ public final class Groups {
 
     public static final ItemPopup ITEM_POPUP = new ItemPopup();
 
+    public static final class ExplorationTabs extends Group {
+        @Override
+        public GroupSetup setup() {
+            return GroupSetup.named("Exploration tabs");
+        }
+    }
+
+    public static final ExplorationTabs EXPLORATION_TABS = new ExplorationTabs();
+
     private Groups() {
     }
 }

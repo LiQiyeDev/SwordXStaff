@@ -591,8 +591,7 @@ public final class Pictures {
             "images/switch_reminder_link_account.png").at(new Rect(149, 1068, 371, 116));
     public static final ImageTemplate SWITCH_REMINDER_CONFIRM = new ImageTemplate("images/switch_reminder_confirm.png")
             .at(new Rect(559, 1068, 372, 116));
-    public static final ImageTemplate SWITCH_ACCOUNT_LOGO = new ImageTemplate("images/switch_account_logo.png")
-            .at(new Rect(370, 578, 290, 120));
+    public static final ImageTemplate SWITCH_ACCOUNT_LOGO = new ImageTemplate("images/switch_account_logo.png").at(new Rect(360, 570, 330, 128));
     public static final ImageTemplate SWITCH_ACCOUNT_CLOSE = new ImageTemplate("images/switch_account_close.png")
             .at(new Rect(895, 570, 70, 70));
     public static final ImageTemplate SWITCH_ACCOUNT_FACEBOOK = new ImageTemplate("images/switch_account_facebook.png")

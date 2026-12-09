@@ -349,14 +349,18 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("User Center")
+                    .allCut()
                     .alsoFrom(List.of(Way.of(Screens.MENU_USER_CENTER.ucAccountCenter)))
                     .back(Screens.USER_CENTER.userCenterClose)
-                    .notes("The account's page, a native Android view the tree reads whole: Guest, its ID, version, and the rows Link Account, Contact Support, Terms and Conditions, Manage Cookies, Unlink, Delete Account, Subscription Email, and a Switch button. Contact Support opens the support chat (the same page as Customer Service; two Escapes come back). Terms and Conditions and Manage Cookies raise the agreement dialog (Cancel and Confirm) over this page; Escape closes it without choosing. Subscription Email opens a web email form that the bot never fills; Escape comes back. Switch raises a guest-account warning (Reminder, \"you'll lose your in-game progress\", Confirm); Escape closes it. Link Account, Unlink and Delete Account were not pressed: the user's call.")
-                    .owes(List
-                            .of(
-                                    "marker: Consent's agreement texts also show on its dialogs; need a part only User Center shows"))
-                    .takes(Duration.ofMillis(2300L))
+                    .notes("""
+                            The account's page, a native Android view: Guest, its ID, version, and rows Link Account, Contact Support, Terms and Conditions, Manage Cookies, Unlink, Delete Account, Subscription Email; a Switch button below them (scroll down a little to see it; the rows move up about 140 px).
+                            Mapped by pictures: the header "User Center" and the big logo are its marker; each row by its icon.
+                            Contact Support opens the support chat (Customer Service). Terms and Conditions and Manage Cookies raise Consent's agreement dialog (Cancel, Confirm) over this page; Escape closes it without choosing. Subscription Email opens Email Subscription Center (a web form the bot never fills).
+                            Link Account, Unlink, Delete Account and Switch are never pressed by a run: the user's call. Linking to Google is planned as a bot of its own.\
+                            """)
+                    .reached(Reached.SURVEYED)
                     .shot("screens/USER_CENTER.png")
+                    .takes(Duration.ofMillis(2300L))
                     .from(Screens.TITLE.titleUserCenter);
         }
     }

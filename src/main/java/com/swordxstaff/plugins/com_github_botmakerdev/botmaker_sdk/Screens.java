@@ -1216,11 +1216,11 @@ public final class Screens {
 
     public static final class MenuUserCenter extends Screen {
         public final Button ucAccountCenter = Button.of(Pictures.UC_ACCOUNT_CENTER).free();
-        public final Button ucHelpCenter = Button.of(Pictures.UC_HELP_CENTER).info();
+        public final Button ucHelpCenter = Button.of(Pictures.UC_HELP_CENTER).free().info();
         public final Button ucSubmitLogs = Button.of(Pictures.UC_SUBMIT_LOGS).never("Sends logs to the game's maker; no bot use");
-        public final Button ucPrivacyPolicy = Button.of(Pictures.UC_PRIVACY_POLICY).info();
-        public final Button ucUserAgreement = Button.of(Pictures.UC_USER_AGREEMENT).info();
-        public final Button ucSelfService = Button.of(Pictures.UC_SELF_SERVICE).info();
+        public final Button ucPrivacyPolicy = Button.of(Pictures.UC_PRIVACY_POLICY).free().info();
+        public final Button ucUserAgreement = Button.of(Pictures.UC_USER_AGREEMENT).free().info();
+        public final Button ucSelfService = Button.of(Pictures.UC_SELF_SERVICE).free().info();
         public final Button ucGiftCode = Button.of(Pictures.UC_GIFT_CODE).free();
         public final Mark userCenterTitle = Mark.of(Pictures.USER_CENTER_TITLE);
         public final Button userCenterOutside = Button.beside(Pictures.USER_CENTER_TITLE, 0.0, 17.7).free();

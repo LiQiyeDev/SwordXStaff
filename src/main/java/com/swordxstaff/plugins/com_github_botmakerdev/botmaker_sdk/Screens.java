@@ -1756,7 +1756,15 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Destiny Fruit")
+                    .allCut()
                     .back(Screens.DESTINY_FRUIT.destinyFruitOutside)
+                    .notes("""
+                            Item popup from World's apple (top right): Destiny Fruit, Owned 0 on 2026-12-09.
+                            "Search the world map for mysterious rewards. Uncollected destiny resources disappear after a while."
+                            Source: Commission, locked (padlock).
+                            No close button: a tap below the panel closes it (destinyFruitOutside).\
+                            """)
+                    .reached(Reached.SURVEYED)
                     .shot("screens/APPLE_INFO.png")
                     .takes(Duration.ofMillis(5400L))
                     .from(Screens.WORLD.worldAppleIcon);

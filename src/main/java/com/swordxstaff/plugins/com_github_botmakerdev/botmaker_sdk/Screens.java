@@ -1724,6 +1724,10 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Storage dish")
+                    .allCut()
+                    .notes(
+                            "Storage chest's Dish tab (pot icon): empty on 2026-12-09; dishes are what Top avatar's Dish picker uses. Same bar and Type sort as the bag.")
+                    .reached(Reached.TRIED)
                     .shot("screens/STORAGE_POT.png")
                     .tab()
                     .takes(Duration.ofMillis(8300L))

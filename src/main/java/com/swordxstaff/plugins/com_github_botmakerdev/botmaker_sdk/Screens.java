@@ -1757,10 +1757,10 @@ public final class Screens {
                     .named("Storage gem")
                     .allCut()
                     .notes("""
-                            Storage chest's Gem tab: empty on 2026-12-09. Same bar and Type sort as the bag.
-                            Marker: storage_gem_title + its yellow pill; the title alone passes on Gear (0.89).\
+                            Storage chest's Gem tab: empty on 2026-12-09. Same bar and Type sort as the bag (Storage tabs group).
+                            Marker: storage_gem_title + its yellow pill + the idle gear tab icon; the titles of Gear and Gem score 0.89 on each other, and Gear's is told by the idle gem icon.\
                             """)
-                    .reached(Reached.TRIED)
+                    .reached(Reached.SURVEYED)
                     .shot("screens/STORAGE_GEM.png")
                     .tab()
                     .has(List.of(Groups.STORAGE_TABS))

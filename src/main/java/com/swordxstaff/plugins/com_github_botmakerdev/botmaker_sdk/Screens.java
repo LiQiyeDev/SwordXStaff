@@ -718,6 +718,11 @@ public final class Screens {
 
     public static final class StorageChest extends Screen {
         public final Mark itemTitle = Mark.of(Pictures.ITEM_TITLE);
+        public final Mark storageTabBag = Mark.of(Pictures.STORAGE_TAB_BAG);
+        public final Button storageTypeFilter = Button.of(Pictures.STORAGE_TYPE_FILTER).free();
+        public final Button storageTabGear = Button.of(Pictures.STORAGE_TAB_GEAR).free();
+        public final Button storageTabGem = Button.of(Pictures.STORAGE_TAB_GEM).free();
+        public final Button storageTabPot = Button.of(Pictures.STORAGE_TAB_POT).free();
 
         @Override
         public Setup setup() {

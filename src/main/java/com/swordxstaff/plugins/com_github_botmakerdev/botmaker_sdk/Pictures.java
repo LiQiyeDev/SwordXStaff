@@ -463,6 +463,16 @@ public final class Pictures {
             .at(new Rect(615, 1240, 270, 145));
     public static final ImageTemplate HOUSE_CARD_UNLOCKS_LV3 = new ImageTemplate("images/house_card_unlocks_lv3.png")
             .at(new Rect(362, 858, 302, 38));
+    public static final ImageTemplate STORAGE_TAB_BAG = new ImageTemplate("images/storage_tab_bag.png")
+            .at(new Rect(232, 1778, 208, 100));
+    public static final ImageTemplate STORAGE_TYPE_FILTER = new ImageTemplate("images/storage_type_filter.png")
+            .at(new Rect(702, 164, 322, 50));
+    public static final ImageTemplate STORAGE_TAB_GEAR = new ImageTemplate("images/storage_tab_gear.png")
+            .at(new Rect(490, 1790, 90, 80));
+    public static final ImageTemplate STORAGE_TAB_GEM = new ImageTemplate("images/storage_tab_gem.png")
+            .at(new Rect(695, 1790, 90, 80));
+    public static final ImageTemplate STORAGE_TAB_POT = new ImageTemplate("images/storage_tab_pot.png")
+            .at(new Rect(895, 1790, 90, 80));
     private Pictures() {
     }
 }

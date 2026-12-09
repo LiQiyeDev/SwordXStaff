@@ -1966,7 +1966,13 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Email Subscription Center")
+                    .allCut()
                     .back(Screens.EMAIL_SUBSCRIPTION_CENTER.emailSubClose)
+                    .notes("""
+                            A web page in the game's browser: subscribe an email to the game's mail (email field, verification code, Send Code). The bot never types an email here.
+                            The bottom bar is the browser's: back, forward and reload move within the page only; the X closes it back to User Center.\
+                            """)
+                    .reached(Reached.SURVEYED)
                     .shot("screens/UC_SUBSCRIPTION_EMAIL_ICON.png")
                     .takes(Duration.ofMillis(26400L))
                     .from(Screens.USER_CENTER.ucSubscriptionEmailIcon);

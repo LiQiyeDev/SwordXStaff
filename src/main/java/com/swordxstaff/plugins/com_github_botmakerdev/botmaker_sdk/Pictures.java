@@ -462,6 +462,8 @@ public final class Pictures {
             .at(new Rect(55, 55, 105, 50));
     public static final ImageTemplate PACKAGE_UNLOCKS_LV3 = new ImageTemplate("images/package_unlocks_lv3.png")
             .at(new Rect(200, 868, 296, 44));
+    public static final ImageTemplate HOME_TREASURE_CART = new ImageTemplate("images/home_treasure_cart.png")
+            .at(new Rect(615, 1240, 270, 145));
     private Pictures() {
     }
 }

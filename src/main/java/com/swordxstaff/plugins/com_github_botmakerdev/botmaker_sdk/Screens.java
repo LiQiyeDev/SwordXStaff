@@ -1481,6 +1481,7 @@ public final class Screens {
 
     public static final class DestinyExploration extends Screen {
         public final Mark destinyExplorationTitle = Mark.of(Pictures.DESTINY_EXPLORATION_TITLE);
+        public final Button destinyProgressTab = Button.of(Pictures.DESTINY_PROGRESS_TAB).leaving();
         @Override
         public Setup setup() {
             return Setup

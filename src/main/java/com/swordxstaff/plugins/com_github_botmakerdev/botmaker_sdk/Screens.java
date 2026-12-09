@@ -1987,6 +1987,19 @@ public final class Screens {
 
     public static final EmailSubscriptionCenter EMAIL_SUBSCRIPTION_CENTER = new EmailSubscriptionCenter();
 
+    public static final class LinkAccount extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup
+                    .named("Link Account")
+                    .shot("screens/LINK_ACCOUNT.png")
+                    .takes(Duration.ofMillis(5600L))
+                    .from(Screens.USER_CENTER.ucLinkAccountIcon);
+        }
+    }
+
+    public static final LinkAccount LINK_ACCOUNT = new LinkAccount();
+
     private Screens() {
     }
 }

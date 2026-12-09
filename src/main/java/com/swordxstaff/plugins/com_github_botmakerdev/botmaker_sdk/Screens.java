@@ -1301,6 +1301,14 @@ public final class Screens {
             return Setup
                     .named("Home")
                     .selected(Groups.NAV_BAR.home)
+                    .allCut()
+                    .notes("""
+                            The player's house on their island; the nav bar's middle button. Night and day re-light it (relit-home shade; views picked by the picture model).
+                            The island pans sideways in 8 views (island area). Inputs: Storage chest, the package card (locked: Unlocks at Lv. 3), the gate, the treasure cart and the side icon (both come and go).
+                            Chat strip above the nav bar: pressing a line's [Server] tag opens Chat (homeChat2). An underlined <name> in a line opens Travel confirm instead, so never press the middle of the strip.
+                            The wall clock's face shows the time of day (moon at night); pressing it does nothing. The hero on the balcony is not an input.
+                            Nav bar's 2nd and 4th buttons are locked on this account.\
+                            """)
                     .shot("screens/HOME.png")
                     .takes(Duration.ofMillis(4900L))
                     .has(List.of(Groups.NAV_BAR, Groups.TOP_BAR, Groups.ISLAND_HUD))

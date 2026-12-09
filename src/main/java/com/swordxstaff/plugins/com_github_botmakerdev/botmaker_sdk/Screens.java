@@ -229,7 +229,9 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Settings")
-                    .alsoFrom(List.of(Way.of(Screens.STAGE_PACKAGE.menuSettings), Way.of(Screens.CHAT.chatSettings)))
+                    .alsoFrom(List
+                            .of(Way.of(Screens.STAGE_PACKAGE.menuSettings), Way.of(Screens.CHAT.chatSettings),
+                                    Way.of(Screens.PRIVATE_CHAT.chatSettingsPrivate)))
                     .back(Screens.SETTINGS.settingsOutside)
                     .notes("""
                             Opened from Title's Settings (tabs Game, Sound, Other) or, in game, from Stage's menu (tabs Game, Graphics, Sound, Other).

@@ -98,6 +98,15 @@ public final class Groups {
 
     public static final StorageTabs STORAGE_TABS = new StorageTabs();
 
+    public static final class ItemPopup extends Group {
+        @Override
+        public GroupSetup setup() {
+            return GroupSetup.named("Item popup");
+        }
+    }
+
+    public static final ItemPopup ITEM_POPUP = new ItemPopup();
+
     private Groups() {
     }
 }

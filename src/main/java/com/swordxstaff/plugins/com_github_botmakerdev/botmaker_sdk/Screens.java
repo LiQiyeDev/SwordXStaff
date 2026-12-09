@@ -1856,7 +1856,6 @@ public final class Screens {
 
     public static final class Chat extends Screen {
         public final Mark chatTabServerSelected = Mark.of(Pictures.CHAT_TAB_SERVER_SELECTED);
-        public final Button chatTabPrivate = Button.of(Pictures.CHAT_TAB_PRIVATE).free();
         public final Button chatSettings = Button.of(Pictures.CHAT_SETTINGS).free();
 
         @Override
@@ -1884,7 +1883,7 @@ public final class Screens {
                     .shot("screens/PRIVATE_CHAT.png")
                     .takes(Duration.ofMillis(5200L))
                     .has(List.of(Groups.CHAT_BAR))
-                    .from(Screens.CHAT.chatTabPrivate);
+                    .from(Groups.CHAT_BAR.chatTabPrivate);
         }
     }
 

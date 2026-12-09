@@ -1279,10 +1279,8 @@ public final class Screens {
                 .places(List.of(Inside.of(Pictures.HOME_GATE, 0.35, 0.68, 0.14, 0.06).column(5).row(0),
                         Inside.of(Pictures.HOUSE_STORAGE_CHEST, 0.14, 0.7, 0.13, 0.06).column(7).row(0),
                         Inside.of(Pictures.HOME_TREASURE_CART, 0.72, 0.68, 0.25, 0.09).column(2).row(0),
-                        Inside.of(Pictures.HOUSE_PACKAGE_CARD, 0.35, 0.45, 0.34, 0.06).column(6).row(0),
-                        Inside.of(Pictures.HOUSE_CARD_UNLOCKS_LV3, 0.34, 0.4, 0.28, 0.02).column(6).row(0)));
+                        Inside.of(Pictures.HOUSE_PACKAGE_CARD, 0.35, 0.45, 0.34, 0.06).column(6).row(0)));
         public final Button homeTreasureCart = Button.of(Pictures.HOME_TREASURE_CART).free().tried();
-        public final Button houseCardUnlocksLv3 = Button.of(Pictures.HOUSE_CARD_UNLOCKS_LV3);
         @Override
         public Setup setup() {
             return Setup

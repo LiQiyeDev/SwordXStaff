@@ -495,6 +495,8 @@ public final class Pictures {
             "images/destiny_fruit_source_lock.png").at(new Rect(862, 1212, 36, 38));
     public static final ImageTemplate DESTINY_FRUIT_SOURCE_COMMISSION = new ImageTemplate(
             "images/destiny_fruit_source_commission.png").at(new Rect(160, 1198, 760, 66));
+    public static final ImageTemplate WORLD_CHEST_GOAL_CHEST = new ImageTemplate("images/world_chest_goal_chest.png")
+            .at(new Rect(52, 190, 176, 205));
     private Pictures() {
     }
 }

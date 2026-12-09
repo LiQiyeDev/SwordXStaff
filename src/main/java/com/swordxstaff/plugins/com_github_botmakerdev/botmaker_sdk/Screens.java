@@ -303,12 +303,16 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Customer Service")
+                    .allCut()
                     .alsoFrom(List.of(Way.of(Screens.MENU_USER_CENTER.ucHelpCenter)))
                     .back(Screens.CUSTOMER_SERVICE.supportBack)
-                    .notes("Live chat with the game's support, full screen with Android's keyboard up. The bot never types or sends here.")
+                    .notes("""
+                            Live chat with the game's support, full screen with Android's keyboard up. The bot never types or sends here.
+                            Only input the bot uses: the back arrow (supportBack).\
+                            """)
                     .reached(Reached.SURVEYED)
-                    .takes(Duration.ofMillis(1800L))
                     .shot("screens/CUSTOMER_SERVICE.png")
+                    .takes(Duration.ofMillis(1800L))
                     .from(Screens.TITLE.titleCustomerService);
         }
     }

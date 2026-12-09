@@ -1455,7 +1455,7 @@ public final class Screens {
         public final Button explorationProgressTab = Button.of(Pictures.EXPLORATION_PROGRESS_TAB).free().tried();
         public final Button explorationExploreTab = Button.of(Pictures.EXPLORATION_EXPLORE_TAB).free();
         public final Button worldChestGoalChest = Button.of(Pictures.WORLD_CHEST_GOAL_CHEST).free();
-        public final Button worldChestGoalReward = Button.of(Pictures.WORLD_CHEST_GOAL_REWARD).free();
+        public final Button worldChestGoalReward = Button.of(Pictures.WORLD_CHEST_GOAL_REWARD).free().info();
 
         @Override
         public Setup setup() {
@@ -1786,6 +1786,19 @@ public final class Screens {
     }
 
     public static final DestinyFruit DESTINY_FRUIT = new DestinyFruit();
+
+    public static final class WorldChestGoalReward extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup
+                    .named("World chest goal reward")
+                    .shot("screens/WORLD_CHEST_GOAL_REWARD.png")
+                    .takes(Duration.ofMillis(5900L))
+                    .from(Screens.WORLD_CHEST.worldChestGoalReward);
+        }
+    }
+
+    public static final WorldChestGoalReward WORLD_CHEST_GOAL_REWARD = new WorldChestGoalReward();
 
     private Screens() {
     }

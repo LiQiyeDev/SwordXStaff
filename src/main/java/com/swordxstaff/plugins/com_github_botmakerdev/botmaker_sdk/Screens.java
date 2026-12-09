@@ -94,7 +94,6 @@ public final class Screens {
 
     public static final class UserAgreement extends Screen {
         public final Button policyBackArrow = Button.of(Pictures.POLICY_BACK_ARROW).free();
-        public final Mark boltrayGamesLicenseAgreement = Mark.of(Elements.BOLTRAY_GAMES_LICENSE_AGREEMENT);
         public final Mark userAgreementHeader = Mark.of(Pictures.USER_AGREEMENT_HEADER);
 
         @Override

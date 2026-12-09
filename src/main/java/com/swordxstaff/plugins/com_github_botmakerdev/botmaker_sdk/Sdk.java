@@ -43,10 +43,7 @@ public final class Sdk {
                         new Shade(Shade.Kind.BRIGHT, new Shade.Channels(1.98, 1.99, 2.0),
                                 new Shade.Channels(0.02, 0.02, 0.02),
                                 0.08, Shade.Cause.GAME, State.SELECTED, new Shade.Geometry(0, 1.0, 1.0, 0, 0)),
-                        new Shade(Shade.Kind.BRIGHT, new Shade.Channels(1.89, 1.88, 1.89),
-                                new Shade.Channels(0.05, 0.05, 0.05),
-                                0.08, Shade.Cause.GAME, States.Blocks.LOADOUT_1, new Shade.Geometry(0, 1.0, 1.0, 0, 0)),
-                        Shade.relit(Screens.HOME));
+                Shade.relit(Screens.HOME));
     }
 
     @SdkValue(SdkValue.Id.VM)

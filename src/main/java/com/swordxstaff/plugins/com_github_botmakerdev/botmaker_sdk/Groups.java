@@ -133,6 +133,7 @@ public final class Groups {
         public final Button chatEmoji = Button.of(Pictures.CHAT_EMOJI).never("posts to the public chat");
         public final Button chatPlus = Button.of(Pictures.CHAT_PLUS).never("posts to the public chat");
         public final Button chatSend = Button.of(Pictures.CHAT_SEND).never("posts to the public chat");
+        public final Button chatMessageField = Button.of(Pictures.CHAT_MESSAGE_FIELD).never("posts to the public chat");
 
         @Override
         public GroupSetup setup() {

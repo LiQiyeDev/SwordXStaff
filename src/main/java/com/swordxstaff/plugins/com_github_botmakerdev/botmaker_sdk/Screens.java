@@ -330,7 +330,6 @@ public final class Screens {
     public static final CustomerService CUSTOMER_SERVICE = new CustomerService();
 
     public static final class UserCenter extends Screen {
-        public final Button unlink = Button.of(Elements.UNLINK).never("Changes the account's login; the user's call");
         public final Button userCenterClose = Button.of(Pictures.USER_CENTER_CLOSE).free();
         public final Button contactSupport = Button.of(Elements.CONTACT_SUPPORT).free().tried();
         public final Button termsAndConditions = Button.of(Elements.TERMS_AND_CONDITIONS).free().tried();

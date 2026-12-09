@@ -717,6 +717,8 @@ public final class Screens {
     public static final House HOUSE = new House();
 
     public static final class StorageChest extends Screen {
+        public final Mark itemTitle = Mark.of(Pictures.ITEM_TITLE);
+
         @Override
         public Setup setup() {
             return Setup

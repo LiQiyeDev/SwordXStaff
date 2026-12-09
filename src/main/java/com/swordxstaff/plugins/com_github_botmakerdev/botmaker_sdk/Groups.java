@@ -131,6 +131,7 @@ public final class Groups {
     public static final class ChatBar extends Group {
         public final Button chatClose = Button.of(Pictures.CHAT_CLOSE).free();
         public final Button chatEmoji = Button.of(Pictures.CHAT_EMOJI).never("posts to the public chat");
+        public final Button chatPlus = Button.of(Pictures.CHAT_PLUS).never("posts to the public chat");
 
         @Override
         public GroupSetup setup() {

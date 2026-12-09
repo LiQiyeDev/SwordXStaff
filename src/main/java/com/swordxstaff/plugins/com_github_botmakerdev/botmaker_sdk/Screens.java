@@ -1804,7 +1804,6 @@ public final class Screens {
         public final Mark itemInfoOwned = Mark.of(Pictures.ITEM_INFO_OWNED);
         public final Mark itemInfoSource = Mark.of(Pictures.ITEM_INFO_SOURCE);
         public final Button itemInfoOutside = Button.beside(Pictures.ITEM_INFO_OWNED, 2.79, 20.8).free();
-        public final Button itemSourceShop = Button.of(Pictures.ITEM_SOURCE_SHOP).free().locked(Pictures.DESTINY_FRUIT_SOURCE_LOCK);
         @Override
         public Setup setup() {
             return Setup

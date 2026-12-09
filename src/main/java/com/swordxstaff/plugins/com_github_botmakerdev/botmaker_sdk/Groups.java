@@ -101,6 +101,8 @@ public final class Groups {
     public static final class ItemPopup extends Group {
         public final Button destinyFruitSourceCommission = Button.of(Pictures.DESTINY_FRUIT_SOURCE_COMMISSION).free()
                 .locked(Pictures.DESTINY_FRUIT_SOURCE_LOCK);
+        public final Button itemSourceShop = Button.of(Pictures.ITEM_SOURCE_SHOP).free()
+                .locked(Pictures.DESTINY_FRUIT_SOURCE_LOCK);
 
         @Override
         public GroupSetup setup() {

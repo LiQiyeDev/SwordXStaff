@@ -76,8 +76,14 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Privacy Policy")
+                    .allCut()
                     .alsoFrom(List.of(Way.of(Screens.CONSENT.consentPrivacyPolicy)))
                     .back(Screens.PRIVACY_POLICY.policyBackArrow)
+                    .notes("""
+                            Legal page, no bot work. The back arrow (top left) returns to its opener (Menu user center, or Consent on a first start).
+                            Its body scrolls legal text only; nothing in it to press.\
+                            """)
+                    .reached(Reached.SURVEYED)
                     .shot("screens/PRIVACY_POLICY.png")
                     .takes(Duration.ofMillis(3400L))
                     .from(Screens.MENU_USER_CENTER.ucPrivacyPolicy);

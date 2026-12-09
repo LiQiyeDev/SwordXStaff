@@ -720,9 +720,6 @@ public final class Screens {
         public final Mark itemTitle = Mark.of(Pictures.ITEM_TITLE);
         public final Mark storageTabBag = Mark.of(Pictures.STORAGE_TAB_BAG);
         public final Button storageTypeFilter = Button.of(Pictures.STORAGE_TYPE_FILTER).free();
-        public final Button storageTabPot = Button.of(Pictures.STORAGE_TAB_POT).looks(List.of(Look.of(Pictures.STORAGE_TAB_POT_SELECTED, State.SELECTED)))
-                .unlike(List.of(Pictures.STORAGE_TAB_GEM)).free();
-
         @Override
         public Setup setup() {
             return Setup
@@ -1720,7 +1717,7 @@ public final class Screens {
                     .shot("screens/STORAGE_POT.png")
                     .tab()
                     .takes(Duration.ofMillis(8300L))
-                    .from(Screens.STORAGE_CHEST.storageTabPot);
+                    .from(Groups.STORAGE_TABS.storageTabPot);
         }
     }
 

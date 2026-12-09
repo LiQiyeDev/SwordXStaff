@@ -1452,7 +1452,6 @@ public final class Screens {
 
     public static final class WorldChest extends Screen {
         public final Mark explorationGoalsTitle = Mark.of(Pictures.EXPLORATION_GOALS_TITLE);
-        public final Button explorationProgressTab = Button.of(Pictures.EXPLORATION_PROGRESS_TAB).free().tried();
         public final Button worldChestGoalChest = Button.of(Pictures.WORLD_CHEST_GOAL_CHEST).free().info().tried();
         public final Button worldChestGoalReward = Button.of(Pictures.WORLD_CHEST_GOAL_REWARD).free().info();
         public final Button worldChestGoalRewardScroll = Button.of(Pictures.WORLD_CHEST_GOAL_REWARD_SCROLL).free().info();

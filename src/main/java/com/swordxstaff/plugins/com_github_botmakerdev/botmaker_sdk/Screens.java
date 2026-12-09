@@ -1788,6 +1788,10 @@ public final class Screens {
     public static final DestinyFruit DESTINY_FRUIT = new DestinyFruit();
 
     public static final class ItemInfo extends Screen {
+        public final Mark itemInfoOwned = Mark.of(Pictures.ITEM_INFO_OWNED);
+        public final Mark itemInfoSource = Mark.of(Pictures.ITEM_INFO_SOURCE);
+        public final Mark destinyFruitApple = Mark.of(Pictures.DESTINY_FRUIT_APPLE).absent();
+
         @Override
         public Setup setup() {
             return Setup

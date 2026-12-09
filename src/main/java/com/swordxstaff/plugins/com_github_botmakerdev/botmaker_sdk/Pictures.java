@@ -499,6 +499,10 @@ public final class Pictures {
             .at(new Rect(52, 190, 176, 205));
     public static final ImageTemplate WORLD_CHEST_GOAL_REWARD = new ImageTemplate("images/world_chest_goal_reward.png")
             .at(new Rect(262, 282, 96, 92));
+    public static final ImageTemplate ITEM_INFO_OWNED = new ImageTemplate("images/item_info_owned.png")
+            .at(new Rect(152, 672, 118, 46));
+    public static final ImageTemplate ITEM_INFO_SOURCE = new ImageTemplate("images/item_info_source.png")
+            .at(new Rect(152, 1050, 102, 46));
     private Pictures() {
     }
 }

@@ -1755,6 +1755,7 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Storage gem")
+                    .selected(Groups.STORAGE_TABS.storageTabGem)
                     .allCut()
                     .notes("""
                             Storage chest's Gem tab: empty on 2026-12-09. Same bar and Type sort as the bag.

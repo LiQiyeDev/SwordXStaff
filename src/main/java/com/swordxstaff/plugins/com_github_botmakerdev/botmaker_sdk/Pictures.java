@@ -144,8 +144,7 @@ public final class Pictures {
             .at(new Rect(432, 186, 108, 84));
     public static final ImageTemplate HOUSE_ARCH_WINDOW = new ImageTemplate("images/house_arch_window.png")
             .at(new Rect(636, 672, 184, 176));
-    public static final ImageTemplate HOUSE_PACKAGE_CARD = new ImageTemplate("images/house_package_card.png")
-            .at(new Rect(100, 1282, 140, 106));
+    public static final ImageTemplate HOUSE_PACKAGE_CARD = new ImageTemplate("images/house_package_card.png").at(new Rect(346, 897, 362, 92));
     public static final ImageTemplate HOUSE_STORAGE_CHEST = new ImageTemplate("images/house_storage_chest.png")
             .at(new Rect(126, 1294, 144, 94));
     public static final ImageTemplate CHOICE_ARROW = new ImageTemplate("images/choice_arrow.png")

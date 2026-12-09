@@ -113,6 +113,8 @@ public final class Groups {
     public static final ItemPopup ITEM_POPUP = new ItemPopup();
 
     public static final class ExplorationTabs extends Group {
+        public final Button explorationExploreTab = Button.of(Pictures.EXPLORATION_EXPLORE_TAB).free();
+
         @Override
         public GroupSetup setup() {
             return GroupSetup.named("Exploration tabs");

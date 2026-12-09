@@ -334,7 +334,7 @@ public final class Screens {
     public static final class UserCenter extends Screen {
         public final Button userCenterClose = Button.of(Pictures.USER_CENTER_CLOSE).free();
         public final Mark ucPageHeader = Mark.of(Pictures.UC_PAGE_HEADER);
-        public final Button ucLinkAccountIcon = Button.of(Pictures.UC_LINK_ACCOUNT_ICON);
+        public final Button ucLinkAccountIcon = Button.of(Pictures.UC_LINK_ACCOUNT_ICON).free();
         public final Mark ucPageLogo = Mark.of(Pictures.UC_PAGE_LOGO);
         public final Button ucContactSupportIcon = Button.of(Pictures.UC_CONTACT_SUPPORT_ICON).free();
         public final Button ucTermsIcon = Button.of(Pictures.UC_TERMS_ICON).free().leaving();

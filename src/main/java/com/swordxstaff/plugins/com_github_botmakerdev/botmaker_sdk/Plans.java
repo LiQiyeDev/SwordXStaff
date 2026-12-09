@@ -11,6 +11,7 @@ import com.botmaker.sdk.api.plan.Plan;
 @SdkValue(SdkValue.Id.PLANS)
 public final class Plans {
     public static final Plan LINK_GOOGLE = Plan.of(Plan.tier(Goals.GOOGLE_LINKED));
+    public static final Plan PROVE_GOOGLE_LINK = Plan.of(Plan.tier(Goals.GOOGLE_SIGNED_IN));
 
     private Plans() {
     }

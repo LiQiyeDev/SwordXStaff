@@ -1707,6 +1707,7 @@ public final class Screens {
     public static final class StorageDish extends Screen {
         public final Mark storageDishTitle = Mark.of(Pictures.STORAGE_DISH_TITLE);
         public final Mark storageTabPotSelected = Mark.of(Pictures.STORAGE_TAB_POT_SELECTED);
+        public final Button storageTypeFilter = Button.of(Pictures.STORAGE_TYPE_FILTER).tried();
 
         @Override
         public Setup setup() {

@@ -1798,7 +1798,16 @@ public final class Screens {
         public Setup setup() {
             return Setup
                     .named("Item info")
+                    .allCut()
                     .back(Screens.ITEM_INFO.itemInfoOutside)
+                    .notes("""
+                            Generic item popup (seen for the Iron Hammer, a World chest goal reward): item name, kind, Owned count, use line, description, Source rows.
+                            Iron Hammer: mines iron ore in the Realm's Ironvein Pit; breaks after one use. Owned 0 on 2026-12-09.
+                            Source rows Shop Purchase and Commission are locked (padlock) on this account.
+                            Marked by the Owned and Source labels where they sit; Stamina info, Rolla info and Destiny Fruit are this same popup for their own item, told apart by their item picture.
+                            No close button: a tap below the panel (itemInfoOutside) closes it, back to the screen it opened over.\
+                            """)
+                    .reached(Reached.SURVEYED)
                     .shot("screens/WORLD_CHEST_GOAL_REWARD.png")
                     .takes(Duration.ofMillis(5900L))
                     .from(Screens.WORLD_CHEST.worldChestGoalReward);

@@ -344,7 +344,7 @@ public final class Screens {
         public final Button ucUnlinkIcon = Button.of(Pictures.UC_UNLINK_ICON).never("Changes the account's login; the user's call");
         public final Button ucDeleteAccountIcon = Button.of(Pictures.UC_DELETE_ACCOUNT_ICON).never("Deletes the account for good; the user's call");
         public final Button ucSubscriptionEmailIcon = Button.of(Pictures.UC_SUBSCRIPTION_EMAIL_ICON).free();
-        public final Button ucSwitchButton = Button.of(Pictures.UC_SWITCH_BUTTON);
+        public final Button ucSwitchButton = Button.of(Pictures.UC_SWITCH_BUTTON).free();
         public final Readout gameId = Readout.text(Area.of(Pictures.UC_PAGE_LOGO, -0.643, 2.185, 2.286, 0.338)).into(Progress::gameId);
 
         @Override
@@ -2026,7 +2026,8 @@ public final class Screens {
         public final Mark switchReminderText = Mark.of(Pictures.SWITCH_REMINDER_TEXT);
         public final Button switchReminderClose = Button.of(Pictures.SWITCH_REMINDER_CLOSE).free();
         public final Button switchReminderLinkAccount = Button.of(Pictures.SWITCH_REMINDER_LINK_ACCOUNT).free();
-        public final Button switchReminderConfirm = Button.of(Pictures.SWITCH_REMINDER_CONFIRM).free();
+        public final Button switchReminderConfirm = Button.of(Pictures.SWITCH_REMINDER_CONFIRM)
+                .never("leaves the guest account; only when the user's sign-in choice asks");
 
         @Override
         public Setup setup() {
@@ -2044,7 +2045,8 @@ public final class Screens {
         public final Mark switchAccountLogo = Mark.of(Pictures.SWITCH_ACCOUNT_LOGO);
         public final Button switchAccountClose = Button.of(Pictures.SWITCH_ACCOUNT_CLOSE).free();
         public final Button switchAccountFacebook = Button.of(Pictures.SWITCH_ACCOUNT_FACEBOOK).never("no Facebook account for this game");
-        public final Button switchAccountGoogle = Button.of(Pictures.SWITCH_ACCOUNT_GOOGLE).free();
+        public final Button switchAccountGoogle = Button.of(Pictures.SWITCH_ACCOUNT_GOOGLE)
+                .never("signs in with Google; only when the user's sign-in choice asks");
         public final Button switchAccountGuest = Button.of(Pictures.SWITCH_ACCOUNT_GUEST).never("starts a new guest account; the user's call");
 
         @Override

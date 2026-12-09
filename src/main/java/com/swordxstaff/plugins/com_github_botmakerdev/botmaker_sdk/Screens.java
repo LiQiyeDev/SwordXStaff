@@ -1768,6 +1768,7 @@ public final class Screens {
         public final Mark destinyFruitApple = Mark.of(Pictures.DESTINY_FRUIT_APPLE);
         public final Button destinyFruitSourceCommission = Button.of(Pictures.DESTINY_FRUIT_SOURCE_COMMISSION).free().locked(Pictures.DESTINY_FRUIT_SOURCE_LOCK);
         public final Button destinyFruitOutside = Button.beside(Pictures.DESTINY_FRUIT_APPLE, -1.09, 5.2);
+        public final Mark itemInfoOwned = Mark.of(Pictures.ITEM_INFO_OWNED);
 
         @Override
         public Setup setup() {

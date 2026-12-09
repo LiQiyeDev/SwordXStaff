@@ -1854,6 +1854,19 @@ public final class Screens {
 
     public static final ItemInfo ITEM_INFO = new ItemInfo();
 
+    public static final class Chat extends Screen {
+        @Override
+        public Setup setup() {
+            return Setup
+                    .named("Chat")
+                    .shot("screens/CHAT.png")
+                    .takes(Duration.ofMillis(8100L))
+                    .from(Screens.HOME.homeChat);
+        }
+    }
+
+    public static final Chat CHAT = new Chat();
+
     private Screens() {
     }
 }

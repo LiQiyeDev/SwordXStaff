@@ -15,6 +15,7 @@ import com.botmaker.sdk.api.plan.Keep;
 public final class Goals {
     public static final Goal GOOGLE_LINKED = Goal.of(Need.equalTo(Progress::googleBound, "Account Bound"))
             .keeps(Keep.into(Progress::boundGameId, Progress::gameId));
+    public static final Goal GOOGLE_SIGNED_IN = Goal.of(Need.when(Progress::gameId).sameAs(Progress::boundGameId));
 
     private Goals() {
     }

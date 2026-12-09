@@ -5,6 +5,9 @@ import com.botmaker.sdk.api.screens.Group;
 import com.botmaker.sdk.api.screens.GroupSetup;
 import com.botmaker.sdk.api.screens.Button;
 import com.swordxstaff.params.bot.Progress;
+import java.util.List;
+import com.botmaker.sdk.api.screens.Look;
+import com.botmaker.sdk.api.screens.State;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -75,6 +78,9 @@ public final class Groups {
     public static final IslandHud ISLAND_HUD = new IslandHud();
 
     public static final class StorageTabs extends Group {
+        public final Button storageTabGear = Button.of(Pictures.STORAGE_TAB_GEAR)
+                .looks(List.of(Look.of(Pictures.STORAGE_TAB_GEAR_SELECTED, State.SELECTED))).free();
+
         @Override
         public GroupSetup setup() {
             return GroupSetup.named("Storage tabs");

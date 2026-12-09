@@ -720,8 +720,6 @@ public final class Screens {
         public final Mark itemTitle = Mark.of(Pictures.ITEM_TITLE);
         public final Mark storageTabBag = Mark.of(Pictures.STORAGE_TAB_BAG);
         public final Button storageTypeFilter = Button.of(Pictures.STORAGE_TYPE_FILTER).free();
-        public final Button storageTabGear = Button.of(Pictures.STORAGE_TAB_GEAR).looks(List.of(Look.of(Pictures.STORAGE_TAB_GEAR_SELECTED, State.SELECTED)))
-                .free();
         public final Button storageTabGem = Button.of(Pictures.STORAGE_TAB_GEM).looks(List.of(Look.of(Pictures.STORAGE_TAB_GEM_SELECTED, State.SELECTED)))
                 .unlike(List.of(Pictures.STORAGE_TAB_POT)).free();
         public final Button storageTabPot = Button.of(Pictures.STORAGE_TAB_POT).looks(List.of(Look.of(Pictures.STORAGE_TAB_POT_SELECTED, State.SELECTED)))
@@ -745,7 +743,7 @@ public final class Screens {
                     .reached(Reached.SURVEYED)
                     .shot("screens/STORAGE_CHEST.png")
                     .takes(Duration.ofMillis(12100L))
-                    .has(List.of(Groups.BACK))
+                    .has(List.of(Groups.BACK, Groups.STORAGE_TABS))
                     .from(Screens.HOUSE.houseStorageChest);
         }
     }
@@ -1691,7 +1689,7 @@ public final class Screens {
                     .shot("screens/STORAGE_TAB_GEAR.png")
                     .tab()
                     .takes(Duration.ofMillis(4800L))
-                    .from(Screens.STORAGE_CHEST.storageTabGear);
+                    .from(Groups.STORAGE_TABS.storageTabGear);
         }
     }
 

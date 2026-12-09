@@ -1859,6 +1859,7 @@ public final class Screens {
     public static final class Chat extends Screen {
         public final Mark chatTabServerSelected = Mark.of(Pictures.CHAT_TAB_SERVER_SELECTED);
         public final Button chatSettings = Button.of(Pictures.CHAT_SETTINGS).free();
+        public final Button chatTabServerSelected2 = Button.of(Pictures.CHAT_TAB_SERVER_SELECTED);
 
         @Override
         public Setup setup() {

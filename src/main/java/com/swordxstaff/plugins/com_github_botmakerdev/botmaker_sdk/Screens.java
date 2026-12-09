@@ -1275,8 +1275,8 @@ public final class Screens {
         public final Scrolling island = Scrolling
                 .of(Area.ofFrame(0.0, 0.123, 1.0, 0.826),
                         Scroll.drag(Order.WEST, 360, Duration.ofMillis(400L)).most(30))
-                .axes(Axes.HORIZONTAL).views("screens/HOME@island").columns(8).tried()
-                .places(List.of(Inside.of(Pictures.HOUSE_STORAGE_CHEST, 0.26, 0.7, 0.13, 0.06).column(6).row(0)));
+                .axes(Axes.HORIZONTAL).views("screens/HOME@island").columns(4).tried()
+                .places(List.of(Inside.of(Pictures.HOME_GATE, 0.19, 0.68, 0.14, 0.06).column(2).row(0)));
         @Override
         public Setup setup() {
             return Setup

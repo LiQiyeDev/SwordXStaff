@@ -44,7 +44,7 @@ public final class Screens {
 
         @Override
         public Setup setup() {
-            return Setup.named("Consent").setupOnly().shot("screens/CONSENT.png");
+            return Setup.named("Consent").popup().setupOnly().shot("screens/CONSENT.png");
         }
     }
 

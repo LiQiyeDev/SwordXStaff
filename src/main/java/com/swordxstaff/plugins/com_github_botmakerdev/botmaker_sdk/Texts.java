@@ -27,6 +27,7 @@ public final class Texts {
     public static final Words BOTMAKER = Words.of("BotMaker");
     public static final Words CLOUDWOLD = Words.of("Cloudwold");
     public static final Words NO_CREDENTIALS_AVAILABLE = Words.of("No credentials available");
+    public static final Words SIGN_IN_WITH_EASE = Words.of("Sign in with ease");
 
     private Texts() {
     }

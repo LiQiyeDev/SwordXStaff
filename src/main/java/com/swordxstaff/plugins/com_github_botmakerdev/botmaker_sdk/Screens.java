@@ -193,7 +193,8 @@ public final class Screens {
                     .reached(Reached.SURVEYED)
                     .ready()
                     .shot("screens/TITLE.png")
-                    .takes(Duration.ofMillis(8700L));
+                    .takes(Duration.ofMillis(8700L))
+                    .after(Screens.STARTUP_LOADING);
         }
     }
 

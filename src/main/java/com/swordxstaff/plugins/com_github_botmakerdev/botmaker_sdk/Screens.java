@@ -124,17 +124,10 @@ public final class Screens {
         public final Mark consentTitleText = Mark.of(Pictures.CONSENT_TITLE_TEXT).absent();
         @Override
         public Setup setup() {
-            return Setup
-                    .named("Startup loading")
-                    .allCut()
-                    .loads(Duration.ofMillis(600000L))
-                    .notes("""
-                            A loading band: wallpaper, "Initializing resources..." and a progress bar; no input of its own.
-                            Title (or Game updated) follows it on its own; nothing to press while it loads.\
-                            """)
-                    .reached(Reached.SURVEYED)
-                    .shot("screens/LOADING_PATCH.png")
-                    .from(Screens.CONSENT.consentConfirm);
+            return Setup.named("Startup loading").allCut().loads(Duration.ofMillis(600000L)).notes("""
+                    A loading band: wallpaper, "Initializing resources..." and a progress bar; no input of its own.
+                    Title (or Game updated) follows it on its own; nothing to press while it loads.\
+                    """).reached(Reached.SURVEYED).shot("screens/LOADING_PATCH.png").start();
         }
     }
 
@@ -195,7 +188,6 @@ public final class Screens {
                     .reached(Reached.SURVEYED)
                     .ready()
                     .shot("screens/TITLE.png")
-                    .start()
                     .takes(Duration.ofMillis(8700L));
         }
     }

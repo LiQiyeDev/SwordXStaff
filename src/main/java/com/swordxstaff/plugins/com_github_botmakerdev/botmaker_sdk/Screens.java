@@ -2000,7 +2000,7 @@ public final class Screens {
         public final Button linkGoogle = Button.beside(Pictures.LINK_GOOGLE_ICON, 8.7, 0.0).free().tried();
         public final Readout googleBound = Readout.text(Area.of(Pictures.LINK_GOOGLE_ICON, 6.949, 0.128, 4.231, 0.769)).into(Progress::googleBound);
         public final Do linkGoogleAccount = Do.press(linkGoogle).serves(Goals.GOOGLE_LINKED).then(Bots.GOOGLE_CHOOSE_ACCOUNT)
-                .needs(Need.when(Progress::boundGameId).isUnset());
+                .ifShown(Texts.NO_CREDENTIALS_AVAILABLE).answeredBy(Bots.BOTMAKER_GOOGLE_SIGN_IN);
 
         @Override
         public Setup setup() {

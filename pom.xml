@@ -7,9 +7,9 @@
   <version>0.0.1-SNAPSHOT</version>
   <properties>
     <maven.compiler.release>25</maven.compiler.release>
-    <botmaker.call.GOOGLE_CHOOSE_ACCOUNT>com.github.LiQiyeDev:GoogleChooseAccount:0.0.1-SNAPSHOT</botmaker.call.GOOGLE_CHOOSE_ACCOUNT>
+    <botmaker.call.GOOGLE_CHOOSE_ACCOUNT>com.github.LiQiyeDev:GoogleChooseAccount:v0.1.1</botmaker.call.GOOGLE_CHOOSE_ACCOUNT>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <botmaker.call.BOTMAKER_GOOGLE_SIGN_IN>com.github.BotMakerDev:botmaker-google-sign-in:0.1.0-SNAPSHOT</botmaker.call.BOTMAKER_GOOGLE_SIGN_IN>
+    <botmaker.call.BOTMAKER_GOOGLE_SIGN_IN>com.github.LiQiyeDev:GoogleSignIn:v0.2.1</botmaker.call.BOTMAKER_GOOGLE_SIGN_IN>
   </properties>
   <dependencies>
     <dependency>

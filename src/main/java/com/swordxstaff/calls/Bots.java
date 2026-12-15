@@ -12,15 +12,14 @@ import com.botmaker.bot.params.ParamKey;
  */
 public final class Bots {
     /**
-     * com.github.BotMakerDev:botmaker-google-sign-in, pinned in the pom (0.1.0-SNAPSHOT).
+     * com.github.LiQiyeDev:GoogleSignIn, pinned in the pom (v0.2.1).
      */
-    public static final CalledBot BOTMAKER_GOOGLE_SIGN_IN = CalledBot
-            .from("com.github.BotMakerDev:botmaker-google-sign-in:0.1.0-SNAPSHOT");
+    public static final CalledBot BOTMAKER_GOOGLE_SIGN_IN = CalledBot.from("com.github.LiQiyeDev:GoogleSignIn:v0.2.1");
     /**
-     * com.github.LiQiyeDev:GoogleChooseAccount, pinned in the pom (0.0.1-SNAPSHOT).
+     * com.github.LiQiyeDev:GoogleChooseAccount, pinned in the pom (v0.1.1).
      */
     public static final CalledBot GOOGLE_CHOOSE_ACCOUNT = CalledBot
-            .from("com.github.LiQiyeDev:GoogleChooseAccount:0.0.1-SNAPSHOT");
+            .from("com.github.LiQiyeDev:GoogleChooseAccount:v0.1.1");
 
     private Bots() {
     }
@@ -30,7 +29,7 @@ public final class Bots {
     }
 
     /**
-     * A call of com.github.BotMakerDev:botmaker-google-sign-in:0.1.0-SNAPSHOT, with what its parameters let a caller set: written by BotMaker, never by hand.
+     * A call of com.github.LiQiyeDev:GoogleSignIn:v0.2.1, with what its parameters let a caller set: written by BotMaker, never by hand.
      */
     public static final class BotmakerGoogleSignIn {
         private Call call = Calls.bot(BOTMAKER_GOOGLE_SIGN_IN);
@@ -39,8 +38,7 @@ public final class Bots {
         }
 
         public BotmakerGoogleSignIn account(com.botmaker.sdk.api.signin.GoogleAccount v) {
-            call = call.set(new ParamKey(Coordinate.of("com.github.BotMakerDev", "botmaker-google-sign-in"), "ACCOUNT"),
-                    v);
+            call = call.set(new ParamKey(Coordinate.of("com.github.LiQiyeDev", "GoogleSignIn"), "ACCOUNT"), v);
             return this;
         }
 
@@ -54,7 +52,7 @@ public final class Bots {
     }
 
     /**
-     * A call of com.github.LiQiyeDev:GoogleChooseAccount:0.0.1-SNAPSHOT, with what its parameters let a caller set: written by BotMaker, never by hand.
+     * A call of com.github.LiQiyeDev:GoogleChooseAccount:v0.1.1, with what its parameters let a caller set: written by BotMaker, never by hand.
      */
     public static final class GoogleChooseAccount {
         private Call call = Calls.bot(GOOGLE_CHOOSE_ACCOUNT);
